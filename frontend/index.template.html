@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IP Boussole · Pilotage des dossiers</title>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('ipbox_theme')==='dark'?'dark':'light'}catch{document.documentElement.dataset.theme='light'}</script>
+  {{CSS}}
+</head>
+<body>
+<a class="skipLink" href="#content">Aller au contenu</a>
+<div class="shell">
+  <aside class="sidebar" id="workspaceNavigation" aria-label="Navigation principale">
+    <div class="brand">
+      <svg class="leytonLogo" role="img" aria-label="Leyton" xmlns="http://www.w3.org/2000/svg" width="108" height="44" viewBox="0 0 108 44" fill="none"><path d="M75.6864 27.6615C78.2755 27.9943 80.4396 26.6804 81.4604 24.9516C82.7045 22.8451 82.6536 20.5812 80.9854 18.3055L85.2004 14.7715C88.2415 18.2204 88.7548 22.7422 86.8374 26.8516C85.182 30.3994 81.3111 32.7679 76.9718 32.9493C71.737 33.1679 67.0929 30.3031 65.5267 25.5968C63.8978 20.702 65.6913 15.1976 70.3507 12.6176C74.161 10.5071 78.7536 10.5198 82.4028 12.6141L79.2689 16.9722C75.746 15.2643 72.0331 16.9411 70.9185 20.0975C69.7284 23.4669 71.8017 27.1625 75.6874 27.662L75.6864 27.6615Z" fill="#EB6739"></path><path d="M107.379 12.2625V31.7369L100.682 31.7139L95.2886 22.6459L95.3548 31.7353L89.2031 31.7007L89.2098 12.2839L95.7167 12.2767L101.259 21.8804L101.188 12.2997L107.379 12.2625Z" fill="#012D48"></path><path d="M27.8377 24.4674L21.1106 24.525L21.13 26.2686L28.7184 26.3175L28.7001 31.7353L14.8504 31.7394L14.832 12.3093L28.2159 12.2599L28.2592 17.7062L21.1091 17.7623L21.1565 19.3912L27.7888 19.4329L27.8377 24.4674Z" fill="#012D48"></path><path d="M50.484 12.3653L42.8304 23.8226L42.811 31.7352L36.301 31.7546L36.2454 23.841L28.9648 12.3526L36.749 12.273L39.9044 17.8962L42.9282 12.2445L50.484 12.3653Z" fill="#012D48"></path><path d="M60.0164 31.7159L53.4586 31.7327L53.4326 17.8453L48.5117 17.7658L52.2257 12.2665L64.7925 12.2894L64.8272 17.7862L60.0302 17.828L60.0164 31.7159Z" fill="#012D48"></path><path d="M13.1178 26.1202L13.1056 31.7123L0 31.7291L0.0163093 12.27L6.60784 12.2909L6.64454 26.0677L13.1178 26.1202Z" fill="#012D48"></path></svg>
+      <strong>IP Boussole</strong>
+    </div>
+    <nav id="mainNav">
+      <button class="nav active" data-view="home"><span class="navIcon">⌂</span><span>Mon espace</span></button>
+      <button class="nav" data-view="bi"><span class="navIcon">▥</span><span>Cartographie</span></button>
+    </nav>
+    <div class="localState"><i></i><div>Stockage local<strong>base et documents sur cet ordinateur</strong></div></div>
+  </aside>
+  <button class="navBackdrop" id="navigationBackdrop" type="button" hidden tabindex="-1" aria-label="Fermer la navigation"></button>
+  <main class="main">
+    <header class="topbar">
+      <button id="mobileMenu" class="iconBtn" aria-label="Ouvrir ou fermer la navigation" aria-expanded="false" aria-controls="workspaceNavigation">☰</button>
+      <div class="searchBox" role="search"><span aria-hidden="true">⌕</span><input id="globalSearch" type="search" aria-label="Rechercher une société, un SIE ou un inspecteur" placeholder="Rechercher une société, un SIE…" autocomplete="off"><kbd class="searchShortcut" aria-hidden="true">Ctrl K</kbd></div>
+      <button class="btn" type="button" data-action="nav-view" data-view-link="import">Ajouter des documents</button>
+      <button id="profileButton" class="profileBtn" data-action="profile-switch"><span id="profileName">Consultant</span><small id="profileRole"></small></button>
+      <button class="helpBtn" data-action="open-docs">Aide</button>
+      <div id="health" class="health"><i></i><span>Connexion…</span></div>
+    </header>
+    <div id="dataReliabilityBanner" class="dataReliabilityBanner" role="status" aria-live="polite" hidden><div><strong>Données partielles — chargement interrompu</strong><p data-reliability-description></p></div><button type="button" data-reliability-retry>Réessayer</button><button type="button" data-reliability-close aria-label="Masquer cet avertissement">×</button></div>
+    <section id="content" class="content" tabindex="-1" aria-label="Espace de travail"></section>
+  </main>
+</div>
+<div id="toast" class="toastStack"></div>
+<div id="jobTray" class="jobTray hidden"><div class="jobTrayHead"><div><b>Analyse des documents</b><small id="jobTraySummary">Aucune analyse en cours</small></div><button id="jobTrayToggle" class="jobTrayToggle" type="button">−</button></div><div id="jobTrayBody" class="jobTrayBody"></div></div>
+<div id="modal" class="modal hidden"><div class="modalBackdrop" data-action="close-modal"></div><div class="modalPanel wide"><button class="modalClose" data-action="close-modal" aria-label="Fermer la fenêtre">×</button><div id="modalBody"></div></div></div>
+{{JS}}
+</body>
+</html>

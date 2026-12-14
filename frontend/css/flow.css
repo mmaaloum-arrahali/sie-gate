@@ -1,0 +1,37 @@
+/* Plancher typographique : <small> hérite de « plus petit que son parent » (10 px dans un bloc de 12 px) */
+small{font-size:max(11px,.85em)}
+/* Parcours : enchaînement des dossiers, commandes segmentées, accès au dossier prioritaire. */
+.caseFlow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0 12px;padding:8px 12px;border:1px solid #dbe3f0;border-radius:12px;background:#f7f9fd}
+.caseFlowPos{font-size:12px;font-weight:700;color:#425978;margin-right:auto}
+.caseFlow .btn{max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.caseFlow .btn[disabled]{opacity:.45;cursor:default}
+.portfolioTools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.segLabel{font-size:12px;font-weight:700;color:#425978}
+.segmented{display:inline-flex;border:1px solid #c9d5e8;border-radius:10px;overflow:hidden;background:#fff}
+.segmented button{border:0;border-right:1px solid #dbe3f0;background:#fff;color:#2b3f5e;font-size:12px;font-weight:600;padding:6px 12px;cursor:pointer}
+.segmented button:last-child{border-right:0}
+.segmented button.active,.segmented button[aria-pressed="true"]{background:#2f5fc7;color:#fff}
+.segmented button:focus-visible{outline:2px solid #1b2a41;outline-offset:-2px}
+.portfolioTools .primaryCta{white-space:nowrap}
+/* Qualité : fiabilité du corpus */
+.corpusReliability{margin:10px 0 16px;padding:14px 16px;border:1px solid #dbe3f0;border-radius:14px;background:#fff}
+.corpusReliability .corpusNote{margin:4px 0 10px;font-size:12px;color:#425978}
+.corpusReliability ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.corpusReliability li{display:grid;grid-template-columns:minmax(220px,1.4fr) 90px 80px 2fr;gap:10px;align-items:center;font-size:12px;padding:6px 0;border-top:1px solid #eef2f8}
+.corpusReliability li:first-child{border-top:0}
+.corpusReliability .corpusLabel{font-weight:600;color:#1b2a41}
+.corpusReliability .corpusChip{justify-self:start;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700}
+.corpusReliability li.etabli .corpusChip{background:#e3f4ec;color:#1f6b4f}
+.corpusReliability li.a_traiter .corpusChip{background:#fdf1dc;color:#7a4b00}
+.corpusReliability small{color:#425978;font-size:12px}
+@media(max-width:900px){.corpusReliability li{grid-template-columns:1fr 70px}.corpusReliability small{grid-column:1/-1}}
+
+.corpusReliability .reconcile{margin-top:12px;padding-top:10px;border-top:1px solid #dbe3f0}
+.corpusReliability .reconcile h3{margin:0 0 4px;font-size:14px;color:#1b2a41}
+.corpusReliability .reconcile li{grid-template-columns:150px minmax(150px,1.2fr) 60px minmax(200px,1.2fr) 2fr;gap:10px}
+.corpusReliability .reconcile li.conflit .corpusChip{background:#fde8e6;color:#8f2d22}
+.corpusReliability .reconcile li.annee_a_verifier .corpusChip,.corpusReliability .reconcile li.annee_a_preciser .corpusChip{background:#fdf1dc;color:#7a4b00}
+.corpusReliability .reconcile li.comble .corpusChip{background:#e3f4ec;color:#1f6b4f}
+.corpusReliability .linkBtn{border:0;background:none;padding:0;color:#2f5fc7;font-weight:700;font-size:12px;text-align:left;cursor:pointer;text-decoration:underline}
+.corpusReliability .linkBtn:focus-visible{outline:2px solid #1b2a41;outline-offset:2px}
+@media(max-width:1000px){.corpusReliability .reconcile li{grid-template-columns:1fr 1fr}.corpusReliability .reconcile small{grid-column:1/-1}}

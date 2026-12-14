@@ -1,0 +1,238 @@
+/* Final layout layer for discovery choices and the adaptive RPC / CF forms. */
+:is(.guidedJourney,.missionIntake,.rpcPreparation,.discoveryAddDialog,.missionCompactSummary){
+  --discovery-bg:#fff;
+  --discovery-soft:#f6f8fc;
+  --discovery-line:#d9e3ee;
+  --discovery-text:#243d59;
+  --discovery-muted:#586f88;
+  --discovery-accent:#315f9b;
+  --discovery-tint:#edf4ff;
+  --discovery-focus:#7c9fcf;
+  min-width:0;
+}
+
+/* Reduce empty space while preserving distinct, readable steps. */
+.localLearningPanel.guidedJourney{padding:16px;margin:0 0 14px;border-radius:12px;line-height:1.5}
+.guidedJourney .guidedHeading{gap:9px}
+.guidedJourney .guidedHeading h2{line-height:1.4}
+.guidedJourney .guidedHeading p{margin-top:3px;line-height:1.5}
+.guidedJourney .guidedStepNumber{width:26px;height:26px;flex-basis:26px;border-radius:8px}
+.guidedJourney .guidedProgress{margin:10px 0 12px;gap:4px 0}
+.guidedJourney .guidedEntryChoices{gap:10px;margin-bottom:12px}
+.guidedJourney button.guidedEntryCard{
+  grid-template-columns:30px minmax(0,1fr);gap:2px 9px;
+  min-height:94px;padding:11px 12px;border-radius:9px;
+}
+.guidedJourney .guidedEntryCard>.guidedEntryIcon{width:30px;height:30px;border-radius:8px;font-size:17px}
+.guidedJourney .guidedEntryCard>strong{font-size:13px;line-height:1.45}
+.guidedJourney .guidedEntryCard>span:not(.guidedEntryIcon){font-size:12px;line-height:1.45}
+.guidedJourney .guidedEntryCard>small{margin-top:2px;line-height:1.45}
+.guidedJourney .guidedEntryCard[aria-pressed="true"]::after{right:11px;top:10px}
+.guidedJourney .guidedCriteria{gap:9px}
+.guidedJourney .guidedCriterion{padding:12px;border-radius:9px}
+.guidedJourney .guidedCriterion h3{font-size:13px;line-height:1.45}
+.guidedJourney .guidedCriterion>p{margin:3px 0 9px;line-height:1.5}
+.guidedJourney :is(.localGeographyFields,.localActivityFields){gap:9px;margin:9px 0 0;align-items:start}
+.guidedJourney .localGeographyFields{grid-template-columns:repeat(3,minmax(0,1fr))}
+.guidedJourney .localActivityFields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.guidedJourney :is(.localGeographyFields,.localActivityFields)>label{align-content:start;gap:5px}
+.guidedJourney :is(.localGeographyFields,.localActivityFields) label>span{font-weight:650;line-height:1.4}
+.guidedJourney :is(.localGeographyFields,.localActivityFields) :is(input,select){
+  min-height:40px;padding:8px 9px;border-radius:7px;line-height:1.45;
+}
+.guidedJourney :is(.localGeographyFields,.localActivityFields) select{overflow:hidden;text-overflow:ellipsis}
+.guidedJourney :is(.localGeographyFields,.localActivityFields) option{font-size:12px}
+.guidedJourney .guidedCrossToggle{min-height:34px;align-items:center;margin:0}
+.guidedJourney .guidedCrossToggle input{margin:0}
+.guidedJourney .guidedCriteriaStatus{margin-top:9px;padding:7px 9px;line-height:1.5}
+.guidedJourney .guidedEmptyPrompt{padding:10px 12px;line-height:1.5}
+.guidedJourney .guidedContinuation{gap:8px;margin-top:11px}
+.guidedJourney .guidedContinuation>span{font-size:11.5px;color:var(--guided-muted);line-height:1.5}
+.guidedJourney>.localLearningControls{margin:10px 0;padding-top:10px;gap:9px;align-items:start}
+.guidedJourney .localLearningControls label{gap:5px}
+.guidedJourney .localLearningControls select{min-height:40px;padding:8px 9px;line-height:1.45}
+.guidedJourney .localComparables{margin-top:12px}
+
+/* Populated choice counts stay next to the field they describe. */
+.guidedJourney :is(.discoveryChoiceSummary,.discoveryFacetHint,.discoveryFacetLoading){
+  margin:0;color:var(--guided-muted);font-size:11.5px;line-height:1.5;overflow-wrap:anywhere;
+}
+.guidedJourney .discoveryChoiceSummary{display:block}
+.guidedJourney .discoveryChoiceSummary :is(b,strong){color:var(--guided-accent);font-weight:650}
+.guidedJourney :is(.discoveryFacetHint,.discoveryFacetLoading){grid-column:1/-1}
+.guidedJourney .discoveryFacetHint{margin:7px 0 0}
+.guidedJourney .discoveryFacetLoading{padding:8px 10px;border:1px solid var(--guided-border);border-radius:7px;background:var(--guided-bg)}
+.guidedJourney .discoveryFacetLoading[aria-busy="true"]{border-style:dashed}
+.guidedJourney button.discoveryAdd{
+  display:inline-flex;align-items:center;justify-content:center;justify-self:start;gap:5px;
+  width:auto;max-width:100%;min-height:32px;margin:0;padding:4px 8px;
+  border:1px solid var(--guided-border);border-radius:6px;
+  background:var(--guided-bg);color:var(--guided-accent);font:inherit;font-size:11.5px;
+  font-weight:600;line-height:1.4;text-align:left;white-space:normal;cursor:pointer;box-shadow:none;
+}
+.guidedJourney button.discoveryAdd:hover{border-color:var(--guided-selected-border);background:var(--guided-selected)}
+.guidedJourney button.discoveryAdd:disabled{opacity:.6}
+.guidedJourney details.discoverMoreCriteria{
+  margin:0;padding:0;border:1px solid var(--guided-border);border-radius:8px;background:var(--guided-bg);
+}
+.guidedJourney details.discoverMoreCriteria>summary{
+  min-height:40px;padding:9px 11px;border-radius:7px;
+  color:var(--guided-accent);font-size:12px;font-weight:600;line-height:1.5;cursor:pointer;overflow-wrap:anywhere;
+}
+.guidedJourney details.discoverMoreCriteria[open]>summary{border-bottom:1px solid var(--guided-border);border-radius:7px 7px 0 0}
+.guidedJourney details.discoverMoreCriteria>.guidedCriterion{margin:0;border:0;border-radius:0 0 7px 7px;background:var(--guided-surface)}
+.guidedJourney details.discoverMoreCriteria>.guidedCrossToggle{margin:4px 11px}
+.guidedJourney details.discoverMoreCriteria>.guidedCrossToggle+.guidedCriterion{padding-top:6px}
+
+/* Existing mission fields keep native validation and native details behavior. */
+.missionIntake{max-width:1020px}
+.missionIntake .missionFormSection{padding:15px 17px;margin-bottom:11px;border-radius:10px;border-color:var(--discovery-line)}
+.missionIntake .missionFormSection>header{gap:9px;margin-bottom:11px}
+.missionIntake .missionFormSection>header>i{width:26px;height:26px;font-size:12px;background:var(--discovery-tint);color:var(--discovery-accent)}
+.missionIntake .missionFormSection h2{font-size:15px;line-height:1.4;color:var(--discovery-text)}
+:is(.missionIntake,.rpcPreparation) .missionStepTitle{
+  display:flex;align-items:center;gap:9px;margin:0 0 11px;color:var(--discovery-text);font-size:15px;line-height:1.4;
+}
+.missionIntake .missionFormSection>header>.missionStepTitle{margin:0}
+:is(.missionIntake,.rpcPreparation) .missionStepTitle>i{
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 26px;width:26px;height:26px;
+  border-radius:8px;background:var(--discovery-tint);color:var(--discovery-accent);font-size:12px;font-style:normal;font-weight:650;
+}
+.missionIntake .formGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px;margin-top:10px}
+.missionIntake fieldset.formGrid{margin-top:0}
+:is(.missionIntake,.rpcPreparation) .field{min-width:0;gap:5px}
+:is(.missionIntake,.rpcPreparation) .field>span{font-size:12px;line-height:1.45;font-weight:600;text-transform:none;letter-spacing:0;color:var(--discovery-muted)}
+:is(.missionIntake,.rpcPreparation) .field :is(input,select,textarea){
+  width:100%;min-width:0;min-height:40px;padding:8px 10px;border:1px solid var(--discovery-line);
+  border-radius:7px;background:var(--discovery-bg);color:var(--discovery-text);font:inherit;font-size:12px;line-height:1.5;
+}
+:is(.missionIntake,.rpcPreparation) .field textarea{min-height:72px;resize:vertical}
+:is(.missionIntake,.rpcPreparation) .field>small{font-size:11.5px;line-height:1.5;color:var(--discovery-muted);overflow-wrap:anywhere}
+.missionIntake .missionMode{gap:8px 16px;margin-bottom:10px;font-size:12px;color:var(--discovery-text)}
+.missionIntake .missionMode label{min-height:32px;cursor:pointer}
+.missionIntake .missionMode input{width:16px;height:16px;flex:0 0 16px}
+.missionIntake .missionFileField{gap:6px;margin-top:11px;padding:10px 12px;border-radius:8px;background:var(--discovery-soft);border-color:var(--discovery-line);font-size:12px;line-height:1.5;color:var(--discovery-text)}
+.missionIntake .missionFileField input{min-width:0;max-width:100%;font-size:12px}
+.missionIntake .missionFileField small{font-size:11.5px;line-height:1.5;color:var(--discovery-muted)}
+.missionIntake .missionFileField input::file-selector-button{min-height:32px;margin-right:8px;padding:5px 8px;border:1px solid var(--discovery-line);border-radius:6px;background:var(--discovery-bg);color:var(--discovery-text);font:inherit;cursor:pointer}
+:is(.missionIntake,.rpcPreparation) details.missionOptionalFields{
+  grid-column:1/-1;margin:9px 0 0;border:1px solid var(--discovery-line);border-radius:8px;background:var(--discovery-soft);
+}
+:is(.missionIntake,.rpcPreparation) details.missionOptionalFields>summary{min-height:40px;padding:9px 11px;color:var(--discovery-accent);font-size:12px;font-weight:600;line-height:1.5;cursor:pointer;overflow-wrap:anywhere}
+:is(.missionIntake,.rpcPreparation) details.missionOptionalFields[open]>summary{border-bottom:1px solid var(--discovery-line)}
+:is(.missionIntake,.rpcPreparation) details.missionOptionalFields>.formGrid{margin:0;padding:11px}
+:is(.missionIntake,.rpcPreparation) details.missionOptionalFields>.field{margin:11px}
+.missionCompactSummary{
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 10px;margin:0 0 11px;
+  padding:8px 10px;border:1px solid var(--discovery-line);border-radius:7px;background:var(--discovery-soft);
+  color:var(--discovery-muted);font-size:12px;line-height:1.5;overflow-wrap:anywhere;
+}
+.missionCompactSummary :is(b,strong){color:var(--discovery-text);font-weight:650}
+.missionCompactSummary small{font-size:11.5px;color:var(--discovery-muted)}
+.missionIntake .missionSubmit{gap:10px;margin:12px 0}
+.missionIntake .missionSubmit>p{margin:0;font-size:12px;line-height:1.5}
+.missionIntake :is(.btn,.textBtn){max-width:100%;font-size:12px;line-height:1.5;white-space:normal}
+.rpcPreparation .pageHead{margin-bottom:14px}
+.rpcPreparation .rpcContext{
+  grid-template-columns:minmax(0,1.6fr) minmax(105px,.5fr);gap:10px 12px;padding:14px 16px;
+  border-radius:10px;border-color:var(--discovery-line);background:var(--discovery-soft);
+}
+.rpcPreparation .rpcContext>.missionStepTitle,.rpcPreparation .rpcContext>.missionCompactSummary{grid-column:1/-1;margin-bottom:0}
+.rpcPreparation .rpcContextActions{gap:8px}
+.rpcPreparation details.rpcPreparationActions{margin-top:0}
+.rpcPreparation details.rpcPreparationActions>.rpcContextActions{padding:11px}
+.rpcPreparation .rpcContextActions>.btn{min-height:38px;font-size:12px;line-height:1.5;white-space:normal}
+.rpcPreparation .rpcContextStatus{font-size:11.5px;line-height:1.5;color:var(--discovery-muted)}
+.rpcPreparation .rpcKnowledgeHeading{margin-top:16px;gap:9px}
+.rpcPreparation .rpcKnowledgeHeading h2{font-size:16px;line-height:1.4}
+.ihHub .ihGovernance summary b{font-size:11.5px}
+.ihHub:has(.rpcPreparation[data-learning-expanded="false"])>:not(.rpcPreparation):not(.missionFrame){display:none}
+.guidedJourney:has(.comparableExplorer) .guidedCriteriaStatus{display:none}
+.guidedJourney .localLearningControls:has(label[hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}
+:is(.missionIntake,.rpcPreparation,.discoveryAddDialog) :is(button,input,select,textarea,summary):focus-visible{
+  outline:3px solid var(--discovery-focus);outline-offset:3px;
+}
+
+/* The add path is explicit and separate from the populated selectors. */
+.discoveryAddDialog,.discoveryAddDialog *{box-sizing:border-box;min-width:0}
+.discoveryAddDialog{
+  width:min(600px,calc(100vw - 32px));max-width:100%;max-height:calc(100dvh - 32px);margin:auto;
+  padding:20px;border:1px solid var(--discovery-line);border-radius:13px;
+  background:var(--discovery-bg);color:var(--discovery-text);font:inherit;font-size:12px;line-height:1.5;
+  overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;
+}
+dialog.discoveryAddDialog::backdrop{background:#11243c66;backdrop-filter:blur(2px)}
+.discoveryAddDialog h2{margin:0 30px 5px 0;padding:0;color:var(--discovery-text);font-size:19px;line-height:1.35;letter-spacing:-.2px}
+.discoveryAddDialog h3{margin:15px 0 8px;color:var(--discovery-text);font-size:13px;line-height:1.5}
+.discoveryAddDialog p{margin:5px 0 12px;color:var(--discovery-muted);font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.discoveryAddDialog label{display:grid;gap:5px;margin:11px 0;color:var(--discovery-text);font-size:12px;line-height:1.5}
+.discoveryAddDialog label>span{color:var(--discovery-muted);font-size:12px;font-weight:600;text-transform:none;letter-spacing:0}
+.discoveryAddDialog :is(input,select){width:100%;min-height:40px;padding:8px 10px;border:1px solid var(--discovery-line);border-radius:7px;background:var(--discovery-bg);color:var(--discovery-text);font:inherit;font-size:12px;line-height:1.5}
+.discoveryAddDialog small{font-size:11.5px;line-height:1.5;color:var(--discovery-muted);overflow-wrap:anywhere}
+.discoveryAddDialog :is(.formActions,footer){display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid var(--discovery-line)}
+.discoveryAddDialog :is(.btn,button){max-width:100%;font-size:12px;line-height:1.5;white-space:normal}
+.discoveryAddDialog .discoveryCatalogueResults{display:grid;gap:6px;margin:11px 0;padding:0;list-style:none;max-height:300px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.discoveryAddDialog .discoveryCatalogueResults>li{margin:0;padding:0;list-style:none}
+.discoveryAddDialog .discoveryCatalogueResults button{
+  display:flex;align-items:flex-start;gap:5px 9px;flex-wrap:wrap;width:100%;min-height:44px;margin:0;padding:10px 11px;
+  border:1px solid var(--discovery-line);border-radius:7px;background:var(--discovery-soft);color:var(--discovery-text);
+  font:inherit;font-size:12px;line-height:1.5;text-align:left;cursor:pointer;box-shadow:none;
+}
+.discoveryAddDialog .discoveryCatalogueResults button:hover{background:var(--discovery-tint);border-color:var(--discovery-focus)}
+.discoveryAddDialog .discoveryCatalogueResults button>:is(b,strong,code){color:var(--discovery-accent);font-family:inherit;font-size:12px;font-weight:650;overflow-wrap:anywhere}
+.discoveryAddDialog .discoveryCatalogueResults button>span:not(.count){flex:1 1 180px;overflow-wrap:anywhere}
+.discoveryAddDialog .discoveryCatalogueResults button>.count{flex:0 1 auto;max-width:100%;padding:2px 6px;border-radius:5px;background:var(--discovery-bg);color:var(--discovery-muted);font-size:11.5px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.discoveryAddDialog :is(.empty,[data-discovery-empty]){margin:9px 0;padding:12px;border:1px dashed var(--discovery-line);border-radius:8px;background:var(--discovery-soft);color:var(--discovery-muted);font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+
+html[data-theme="dark"] :is(.guidedJourney,.missionIntake,.rpcPreparation,.discoveryAddDialog,.missionCompactSummary){
+  --discovery-bg:#19273a;--discovery-soft:#1d2e44;--discovery-line:#3b506d;
+  --discovery-text:#dce7f6;--discovery-muted:#adc0d9;--discovery-accent:#b4d0ff;
+  --discovery-tint:#243d60;--discovery-focus:#779bd0;
+}
+html[data-theme="dark"] .guidedJourney button.discoveryAdd{background:var(--guided-bg)!important;border-color:var(--guided-border)!important;color:var(--guided-accent)!important}
+html[data-theme="dark"] .guidedJourney button.discoveryAdd:hover{background:var(--guided-selected)!important;border-color:var(--guided-selected-border)!important}
+html[data-theme="dark"] .guidedJourney details.discoverMoreCriteria{background:var(--guided-bg)!important;border-color:var(--guided-border)!important}
+html[data-theme="dark"] .guidedJourney details.discoverMoreCriteria>summary{color:var(--guided-accent)!important;border-color:var(--guided-border)!important}
+html[data-theme="dark"] .guidedJourney details.discoverMoreCriteria>.guidedCriterion{background:var(--guided-surface)!important}
+html[data-theme="dark"] :is(.missionIntake,.rpcPreparation) :is(.missionCompactSummary,.missionOptionalFields,.rpcContext,.missionFileField){background:var(--discovery-soft)!important;border-color:var(--discovery-line)!important;color:var(--discovery-text)}
+html[data-theme="dark"] :is(.missionIntake,.rpcPreparation) .missionStepTitle{color:var(--discovery-text)!important}
+html[data-theme="dark"] :is(.missionIntake,.rpcPreparation) .missionStepTitle>i{background:var(--discovery-tint)!important;color:var(--discovery-accent)!important}
+html[data-theme="dark"] .discoveryAddDialog{background:var(--discovery-bg)!important;border-color:var(--discovery-line)!important;color:var(--discovery-text)!important;color-scheme:dark}
+html[data-theme="dark"] .discoveryAddDialog :is(input,select,.discoveryCatalogueResults button){background:var(--discovery-soft)!important;border-color:var(--discovery-line)!important;color:var(--discovery-text)!important}
+html[data-theme="dark"] .discoveryAddDialog .discoveryCatalogueResults button:hover{background:var(--discovery-tint)!important;border-color:var(--discovery-focus)!important}
+
+@media(max-width:720px){
+  .localLearningPanel.guidedJourney{padding:14px}
+  .guidedJourney .localGeographyFields{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .guidedJourney .localGeographyFields>label:last-of-type{grid-column:auto}
+  .missionIntake .missionFormSection{padding:13px 14px}
+  .rpcPreparation .rpcContext{padding:13px 14px}
+}
+@media(max-width:560px){
+  .guidedJourney :is(.localGeographyFields,.localActivityFields),.missionIntake .formGrid,.rpcPreparation .rpcContext{grid-template-columns:minmax(0,1fr)}
+  .guidedJourney .guidedEntryChoices{grid-template-columns:minmax(0,1fr);gap:8px}
+  .guidedJourney button.guidedEntryCard{min-height:0;padding:10px 11px}
+  .guidedJourney .guidedEntryCard[aria-pressed="true"]::after{right:10px;top:9px}
+  .guidedJourney .guidedCriterion{padding:10px}
+  .guidedJourney .guidedProgress{margin:9px 0 11px;gap:4px 0}
+  .guidedJourney .guidedProgress li+li::before{margin:0 6px}
+  .guidedJourney .guidedContinuation{align-items:stretch}
+  .guidedJourney .guidedContinuation button{width:100%;justify-content:center}
+  .guidedJourney button.discoveryAdd{min-height:36px}
+  .missionIntake .field.span2{grid-column:auto}
+  .missionIntake .missionSubmit>.btn,.rpcPreparation .rpcContextActions>.btn{width:100%;justify-content:center}
+  .rpcPreparation .rpcContextActions{align-items:stretch}
+  .discoveryAddDialog{width:calc(100vw - 20px);max-height:calc(100dvh - 20px);padding:16px;border-radius:11px}
+  .discoveryAddDialog .discoveryCatalogueResults button>span:not(.count){flex-basis:140px}
+  .discoveryAddDialog :is(.formActions,footer)>.btn{flex:1 1 120px;justify-content:center}
+}
+@media(max-width:360px){
+  .localLearningPanel.guidedJourney{padding:11px}
+  .guidedJourney .guidedHeading{gap:7px}
+  .guidedJourney .guidedProgress li{gap:3px}
+  .guidedJourney .guidedProgress li+li::before{margin:0 4px}
+  .missionIntake .missionFormSection,.rpcPreparation .rpcContext{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .guidedJourney button.guidedEntryCard{transition:none}
+}

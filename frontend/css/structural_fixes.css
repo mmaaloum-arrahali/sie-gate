@@ -1,0 +1,8 @@
+/* Small, contextual evidence panel; full procedural documentation stays in Help. */
+.fiscalScopeProof{border:1px solid #dae4f2;border-radius:11px;padding:12px 14px;margin:10px 0;background:#f9fbfe}
+.fiscalScopeProof>summary{cursor:pointer;color:#214780;font-size:13px;font-weight:650}
+.fiscalScopeRow{display:grid;grid-template-columns:120px 130px 1fr;gap:10px;border-top:1px solid #edf0f5;padding:11px 0;align-items:start}
+.fiscalScopeRow>b,.fiscalScopeRow>span{font-size:12px;color:#3c5677}
+.fiscalScopeRow>p{margin:0;font-size:12px;line-height:1.55;color:#304763;white-space:normal}
+.fiscalScopeProof>small{color:#68758b;font-size:11px}
+@media(max-width:700px){.fiscalScopeRow{grid-template-columns:1fr 1fr}.fiscalScopeRow p{grid-column:1/-1}}

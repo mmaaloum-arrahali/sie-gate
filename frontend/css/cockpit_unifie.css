@@ -1,0 +1,15 @@
+/* Regroupement fonctionnel Cockpit / Qualité. */
+.biDrillPath,.amountBasisStrip,.biOpsStrip{display:none!important}
+#qualityOperationalFollowup .biOpsStrip{display:grid!important;margin:14px 0 22px}
+.biFinancialDeepDive{margin:8px 0 16px;border:1px solid var(--border,#dce4ee);border-radius:14px;padding:11px 14px;background:white}
+.biFinancialDeepDive>summary{font-weight:700;font-size:13px;cursor:pointer;color:#344b6e}
+.biFinancialDeepDive[open] .biNumberDetail{margin-top:15px}
+.scopeSignalInfo{border-radius:9px;background:#f1f5fb;padding:9px 12px;font-size:12px;line-height:1.5;margin-bottom:9px}
+.scopeSignal{border:1px solid #dae3f0;border-radius:12px;padding:12px;background:white}
+.scopeSignal small{color:#556981}.scopeSignal b{font-size:13px}.scopeSignal p{font-size:12px;line-height:1.5}
+.scopeSignal button{display:inline;background:none;border:0;color:#2156b8;cursor:pointer;font-weight:700}
+#qualityOperationalFollowup h2{margin:16px 0 5px;font-size:17px}
+.govResultSummary .govBatchAction{margin-left:auto}
+.processDicInfo{background:#f2f6fe;border:1px solid #c8d8f6;border-radius:13px;padding:14px;margin:12px 0}
+.processDicInfo ol{display:flex;gap:12px;flex-wrap:wrap;padding-left:20px;font-size:12px}
+.processDicInfo li{max-width:275px}

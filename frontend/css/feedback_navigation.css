@@ -1,0 +1,37 @@
+/* Focused decisions: make every key number navigable and preserve visual hierarchy. */
+.homeIntelTop>button{border:1px solid var(--line,#dde5ee);border-radius:11px;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;background:transparent;color:inherit;cursor:pointer;min-width:0}
+.homeIntelTop>button:hover,.homeIntelLegend button:hover,.homeIntelIssues button:hover{box-shadow:0 0 0 2px #d6e4fc}
+.homeIntelLegend button{border:0;background:transparent;display:flex;align-items:center;gap:5px;color:inherit;cursor:pointer;text-align:left;min-width:0;padding:5px;border-radius:7px}
+.homeIntelIssues{display:flex!important;flex-wrap:wrap;align-items:stretch;gap:8px}
+.homeIntelIssues>b,.homeIntelIssues>small{flex-basis:100%}
+.homeIntelIssues button{display:flex;align-items:center;gap:6px;border:1px solid #dde6f0;background:#f7f9fc;border-radius:8px;padding:7px 9px;color:inherit;cursor:pointer;font-size:12px;text-align:left}
+.biProcedureNotice{background:#f5f8fd;border-left:3px solid #7a96bb;padding:9px 12px;border-radius:6px;font-size:12px;line-height:1.5}
+.biProceduralBars{display:flex;flex-direction:column;gap:5px}
+.biProcedureRow{border:1px solid #e7ecf4;background:#fff;border-radius:8px;padding:9px 8px;display:grid;grid-template-columns:minmax(130px,1.5fr) minmax(35px,1fr) auto;align-items:center;gap:8px;text-align:left;color:inherit;cursor:pointer;font-size:12px}
+.biProcedureRow:hover{border-color:#6795d2;background:#f6faff}
+.biProcedureRow i{height:6px;border-radius:6px;background:#e9eff6;overflow:hidden}
+.biProcedureRow i em{display:block;height:100%;background:#4c83cd;border-radius:6px}
+.biProcedureRow b{white-space:nowrap}
+.fbModalHead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:9px;margin:12px 0}.fbModalHead small{font-weight:700}
+.fbFamilyList{display:grid;gap:8px;margin-top:12px;max-height:55vh;overflow-y:auto}
+.fbFamilyCard{border:1px solid #e3eaf3;border-radius:10px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;background:#fff}
+.fbFamilyCard>div:first-child{display:grid;gap:4px;min-width:0}.fbFamilyCard strong{font-size:13px}.fbFamilyCard small{font-size:11px;color:#52637c}
+.fbFamilyActions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.fbFamilyActions b{white-space:nowrap}
+.financeBreakdownOptional{margin:12px 0;border:1px solid #dce5ee;border-radius:12px;padding:12px}
+.financeBreakdownOptional>summary{cursor:pointer;font-size:13px;font-weight:700}
+.financeBreakdownOptional .breakdownGrid{margin-top:10px}
+.financeBreakdownOptional button.breakdownRow{width:100%;background:transparent;cursor:pointer;border:0;border-bottom:1px solid #e8edf4;text-align:left;display:flex;justify-content:space-between;gap:6px;padding:9px 5px;color:inherit;font-size:12px}
+.financeBreakdownOptional button.breakdownRow:hover{background:#eaf3fc}
+.fbProcedureTrace{margin:16px 0;padding:14px;border:1px solid #dbe6f2;border-radius:12px;background:#f9fbfe}
+.fbTraceGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:10px}
+.fbTraceCard{background:#fff;border:1px solid #e1e8f2;padding:12px;border-radius:9px}
+.fbTraceCard summary{cursor:pointer;display:flex;flex-direction:column;gap:4px}.fbTraceCard summary small{font-size:11px;color:#51627b}
+.fbTraceCard>div{padding-top:10px;font-size:12px;line-height:1.5}.fbPrAlert{padding:9px;background:#fff4e1;border-radius:5px}
+.fbStages{max-height:250px;overflow-y:auto;border-top:1px solid #e1e8f2;margin:12px 0}
+.fbStages div{display:flex;flex-direction:column;gap:3px;padding:7px 0;border-bottom:1px solid #e7ecf4}
+@media(max-width:600px){.fbFamilyCard{flex-direction:column;align-items:stretch}.fbFamilyActions{justify-content:flex-start}.biProcedureRow{grid-template-columns:minmax(120px,1.6fr) minmax(25px,1fr) auto;font-size:11px}.fbFamilyList{max-height:62vh}}
+/* La légende financière est une vraie navigation, pas une liste décorative. */
+.biMixLegend button{display:grid;grid-template-columns:9px 1fr auto;gap:8px;align-items:center;width:100%;padding:5px 4px;border:0;border-radius:6px;background:transparent;text-align:left;font-size:11px;color:#51627c;cursor:pointer}
+.biMixLegend button:hover,.biMixLegend button:focus-visible{background:#eaf3fc;outline-offset:1px}
+.biMixLegend button>i{width:8px;height:8px;border-radius:50%}
+.biMixLegend button b,.biMixLegend button em{min-width:0}

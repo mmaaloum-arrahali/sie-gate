@@ -1,0 +1,18 @@
+.existingDossierCheck{margin:12px 0;padding:14px;border:1px solid #cbdbea;border-radius:10px;background:#f7faff;color:#263e57;font-size:12px;line-height:1.55}
+.existingDossierCheck *{box-sizing:border-box;min-width:0}
+.existingDossierCheck p{margin:5px 0 9px;color:#53677b}
+.existingDossierCheck h4{margin:0;font-size:13px;color:inherit}
+.existingDossierCheck[data-existing-state="error"]{border-color:#dfc393;background:#fff9ec}
+.existingDossierGroup+.existingDossierGroup{margin-top:16px;padding-top:14px;border-top:1px solid #d5dfeb}
+.existingDossierSuggestions h4{color:#805b1e}
+.existingDossierCard{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:12px;background:#fff;border:1px solid #dbe4ee;border-radius:8px}
+.existingDossierCard+.existingDossierCard{margin-top:8px}
+.existingDossierIdentity{flex:1 1 220px;overflow-wrap:anywhere}
+.existingDossierIdentity strong{display:block;font-size:13px}
+.existingDossierIdentity p{margin:5px 0}
+.existingDossierIdentity small{color:#53677b}
+.existingDossierConfidence{display:inline-block;margin-top:4px;padding:2px 7px;border-radius:4px;color:#245989;background:#edf5ff;font-size:11.5px}
+.existingDossierSuggestions .existingDossierConfidence{color:#805b1e;background:#fff7e8}
+.existingDossierActions{display:flex;gap:7px;flex-wrap:wrap;align-items:center;justify-content:flex-end;flex:0 1 auto}
+.existingDossierActions button{white-space:normal;min-height:34px}
+@media(max-width:620px){.existingDossierCard{flex-direction:column}.existingDossierIdentity{flex-basis:auto}.existingDossierActions{justify-content:flex-start;width:100%}}

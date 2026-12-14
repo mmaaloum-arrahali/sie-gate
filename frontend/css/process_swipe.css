@@ -1,0 +1,51 @@
+/* Native horizontal scrolling keeps touch gestures compatible with page scroll. */
+.processSwipeHost{min-width:0;max-width:100%}
+.processSwipeToolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 0 10px}
+.processSwipeViews{display:flex;gap:3px;padding:3px;border:1px solid #d8e2ef;border-radius:9px;background:#f3f6fb}
+.processSwipeViews .btn{min-height:32px;padding:5px 12px;border-color:transparent;background:transparent;color:#405a7c;box-shadow:none}
+.processSwipeViews .btn[aria-pressed=true]{background:white;border-color:#c5d5ef;color:#264f9c;box-shadow:0 1px 3px #28426412}
+.processSwipeNavigation{display:flex;align-items:center;gap:9px}
+.processSwipeNavigation>.btn{min-width:36px;min-height:34px;padding:5px 9px;justify-content:center}
+.processSwipeStatus{font-size:12px;color:#3d5474;white-space:nowrap;min-width:84px;text-align:center;font-variant-numeric:tabular-nums}
+.processSwipeHost .processSwipeTrack,.biMilestonePanel .processSwipeHost .biMilestoneTrack.processSwipeTrack{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;overflow-y:hidden;max-width:100%;min-width:0;padding:4px 3px 13px;margin:0;border:0;scroll-snap-type:x mandatory;scroll-padding-left:3px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#9eb5d8 #edf2fa;touch-action:auto;cursor:grab}
+.processSwipeTrack>.compactStepGroup{flex:0 0 calc(100% - 42px);min-width:0;max-width:none;scroll-snap-align:start;scroll-snap-stop:normal;align-self:flex-start}
+.processSwipeTrack>.compactStepGroup>summary{align-items:flex-start;min-height:130px;flex-wrap:wrap}
+.processSwipeTrack>.compactStepGroup .compactStepSummary{flex:1 1 55%;min-width:0}
+.processSwipeTrack>.compactStepGroup .compactStepTags{max-width:100%;padding-left:36px;justify-content:flex-start}
+.processSwipeTrack>.compactStepGroup .compactExpandHint{margin-left:auto}
+.processSwipeTrack>.compactStepGroup .compactStepSummary p{white-space:normal}
+.processSwipeTrack>.compactStepGroup .compactStepOccurrences{padding-left:16px}
+.processSwipeTrack>.compactStepGroup .compactStepOccurrence{grid-template-columns:90px minmax(0,1fr)}
+.processSwipeTrack>.compactStepGroup .compactStepActions{grid-column:2;justify-content:flex-start}
+.biMilestonePanel .processSwipeHost .biMilestoneNode{flex:0 0 calc(100% - 42px);min-width:0;max-width:none;scroll-snap-align:start;position:relative}
+.biMilestonePanel .processSwipeHost .biMilestoneNode>i{position:static;outline:0}
+.processSwipeHost[data-process-view=list] .processSwipeTrack,.biMilestonePanel .processSwipeHost[data-process-view=list] .biMilestoneTrack.processSwipeTrack{display:grid;grid-template-columns:minmax(0,1fr);overflow:visible;scroll-snap-type:none;cursor:auto;padding:0;gap:10px}
+.processSwipeHost[data-process-view=list] .processSwipeTrack>.compactStepGroup{width:100%;max-width:none}
+.processSwipeHost[data-process-view=list] .processSwipeTrack>.compactStepGroup>summary{min-height:70px}
+.processSwipeHost[data-process-view=list] .processSwipeNavigation>.btn{display:none}
+.processSwipeHost[data-process-view=list] .biMilestoneNode{width:100%}
+.processSwipeHost .processSwipeTrack.processSwipeDragging,.biMilestonePanel .processSwipeHost .biMilestoneTrack.processSwipeTrack.processSwipeDragging{cursor:grabbing;scroll-snap-type:none;user-select:none;scroll-behavior:auto}
+.processSwipeTrack:focus-visible{outline:3px solid #315bd6;outline-offset:3px;border-radius:9px}
+@media(max-width:650px){
+ .processSwipeTrack>.compactStepGroup{flex-basis:calc(100% - 24px)}
+ .processSwipeTrack>.compactStepGroup>summary{padding:12px;gap:9px}
+ .processSwipeTrack>.compactStepGroup .compactStepTags{padding-left:0}
+ .processSwipeTrack>.compactStepGroup .compactStepOccurrence{grid-template-columns:minmax(0,1fr)}
+ .processSwipeTrack>.compactStepGroup .compactStepActions{grid-column:1}
+ .processSwipeToolbar{gap:8px}
+ .processSwipeStatus{min-width:76px;font-size:11px}
+ .processSwipeNavigation{gap:5px}
+}
+@media(prefers-reduced-motion:reduce){.processSwipeTrack{scroll-behavior:auto!important}}
+
+/* Native scrolling controls share the dossier palette. */
+.processSwipeHost{--swipe-surface:#f3f6fb;--swipe-selected:#fff;--swipe-text:#405a7c;--swipe-border:#74849b;--swipe-accent:#264f9c}
+html[data-theme=dark] .processSwipeHost{--swipe-surface:#213149;--swipe-selected:#294568;--swipe-text:#b6c7de;--swipe-border:#8097b5;--swipe-accent:#dce7f6}
+.processSwipeHost .processSwipeViews{background:var(--swipe-surface);border-color:var(--swipe-border)}
+.processSwipeHost .processSwipeViews .btn{background:transparent;color:var(--swipe-text)}
+.processSwipeHost .processSwipeViews .btn[aria-pressed=true]{background:var(--swipe-selected);border-color:var(--swipe-border);color:var(--swipe-accent)}
+.processSwipeHost .processSwipeStatus{color:var(--swipe-text)}
+html[data-theme=dark] #content .processSwipeHost .processSwipeViews{background:var(--swipe-surface)!important;border-color:var(--swipe-border)!important}
+html[data-theme=dark] #content .processSwipeHost .processSwipeViews .btn{background:transparent!important;color:var(--swipe-text)!important;border-color:transparent}
+html[data-theme=dark] #content .processSwipeHost .processSwipeViews .btn[aria-pressed=true]{background:var(--swipe-selected)!important;color:var(--swipe-accent)!important;border-color:var(--swipe-border)!important;box-shadow:none}
+html[data-theme=dark] #content .processSwipeHost .processSwipeStatus{color:var(--swipe-text)!important}

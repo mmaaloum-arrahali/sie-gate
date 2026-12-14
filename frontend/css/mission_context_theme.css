@@ -1,0 +1,120 @@
+/* Dataroom and SIE: retain the workspace palette, including legacy gradients.
+   The scoped !important rules also cover .themeSurface/.themeText added by
+   workspace_theme.js after rendering or after switching themes. */
+html[data-theme=dark] :is(.missionDataroomAdmin,.bulkAssignBar,.importFileRow,.sieSuggestionBox,.sieCandidate){
+  background:var(--panel)!important;
+  border-color:var(--line)!important;
+  color:var(--text);
+}
+html[data-theme=dark] .importStep{
+  background:#19273a!important;
+  border-color:#405673!important;
+  color:#b6c7de;
+}
+html[data-theme=dark] .importStep b{
+  background:#293e5a!important;
+  color:#d5e4fb!important;
+}
+html[data-theme=dark] .importStep.active{
+  background:#243d60!important;
+  border-color:#739bd0!important;
+  color:#e0edff;
+}
+html[data-theme=dark] .importStep.active b{
+  background:#3d63a8!important;
+  color:#fff!important;
+}
+html[data-theme=dark] .importStep span{color:inherit!important}
+html[data-theme=dark] #dropzone.rich{
+  background:linear-gradient(140deg,#1b304b,#19273a)!important;
+  border-color:#7897be!important;
+  color:var(--text);
+}
+html[data-theme=dark] #dropzone.rich .dropIcon{color:#a9c8ff!important}
+html[data-theme=dark] #dropzone.rich.drag{
+  background:#263f61!important;
+  border-color:#bdd6ff!important;
+  outline:2px solid #a9c8ff;
+  outline-offset:3px;
+}
+html[data-theme=dark] :is(#dropzone.rich .dropHint,.bulkAssignBar>span,.importFileRow label>span,.importFileRow .sourceFileNote,.importFileRow .editorMatchHint,.sieCandidate span){
+  color:#b6c7de!important;
+}
+html[data-theme=dark] .importFileRow .fileIdentity small{color:#afc2dd!important}
+html[data-theme=dark] .importFileRow .editorMatchHint b{color:#c6ddff!important}
+html[data-theme=dark] .sieLookup{
+  background:linear-gradient(130deg,#1c3049,#19273a)!important;
+  border-color:#405a7a!important;
+  color:var(--text);
+}
+html[data-theme=dark] .sieLookup>div>small{color:#aecfff!important}
+html[data-theme=dark] .sieLookup>div>span{color:#b6c7de!important}
+html[data-theme=dark] :is(#importStaging,.sieLookup,.sieSuggestionBox) :is(input,select,textarea){border-color:#718daf!important}
+html[data-theme=dark] .sieOfficialResult{
+  background:#19273a!important;
+  border-color:#405673!important;
+}
+html[data-theme=dark] .sieOfficialResult.officialCompetence{
+  background:linear-gradient(135deg,#19382f,#192d32)!important;
+  border-color:#619a82!important;
+}
+html[data-theme=dark] .sieOfficialResult>div>:is(span,small){color:#bbd0df!important}
+html[data-theme=dark] .sieSourceTag.official{
+  background:#204735!important;
+  border-color:#639a7b!important;
+  color:#b5ebcb!important;
+}
+html[data-theme=dark] .sieSourceTag.proximity{
+  background:#493b24!important;
+  border-color:#a68a56!important;
+  color:#ffdda0!important;
+}
+html[data-theme=dark] :is(#importResults .successBanner,.modalPanel:has(.sieOfficialList) .infoBanner.success){
+  background:#1c3a2f!important;
+  border-color:#619a7b!important;
+  color:#b5ebcb!important;
+}
+html[data-theme=dark] #importResults .warningBanner{
+  background:#493128!important;
+  border-color:#b48b6c!important;
+  color:#ffdbb4!important;
+}
+html[data-theme=dark] :is(.sieCandidate em,.sieCandidate:hover em){color:#b8d5ff!important}
+html[data-theme=dark] .sieCandidate:is(:hover,:focus-visible){background:#243d60!important;border-color:#739bd0!important}
+html[data-theme=dark] :is(#importStaging,#importResults,.missionSIE,.missionDataroomAdmin,.missionImportContext,.modalPanel:has(.sieOfficialList),.sieSuggestionBox) :is(button,a,input,select,textarea):focus-visible{
+  outline:3px solid #a9c8ff!important;
+  outline-offset:3px;
+}
+
+/* The older SIE map is still used by the territory explorer. */
+html[data-theme=dark] .sieMapShell{
+  background:#142238!important;
+  border-color:#405673!important;
+  color:var(--text);
+  box-shadow:none;
+}
+html[data-theme=dark] .sieMapShell :is(.sieMapFocus,.sieMapNavigator){background:#1b2d44!important;border-color:var(--line)!important}
+html[data-theme=dark] .sieMapShell :is(.sieMapFocus span,.sieMapFocus small,.sieMapLegend,.sieMapLegend small,.sieMapNavigator>div>span){color:#b6c7de!important}
+html[data-theme=dark] .sieMapShell .sieMapBg{fill:#142238}
+html[data-theme=dark] .sieMapShell .siePin text{fill:#e0edff;stroke:#142238}
+html[data-theme=dark] .sieMapShell .siePin.selected text{fill:#ffdda0}
+html[data-theme=dark] .sieMapShell .siePin circle:first-child{fill:#89aef0;stroke:#142238}
+html[data-theme=dark] .sieMapShell .siePin.approx circle:first-child{fill:#a5b7ce}
+html[data-theme=dark] .sieMapShell .siePin.selected circle:first-child{stroke:#ffd38c}
+html[data-theme=dark] .sieMapShell .siePin .pulse{stroke:#b7d0ff}
+html[data-theme=dark] .sieMapShell :is(.sieMapNavigator button,.sieMapNavigator button small){background:#21344d!important;color:#d5e4fb!important;border-color:#526d90!important}
+html[data-theme=dark] .sieMapShell .sieMapNavigator button:is(.active,:hover,:focus-visible){background:#2b4b74!important;border-color:#8eb2e3!important}
+html[data-theme=dark] .sieMapShell :is(.territoryLevelsUnified,.territoryUnitSection,.territoryRail,.biRegionRail){background:#192b41!important;border-color:#405673!important}
+html[data-theme=dark] .sieMapShell :is(.territoryUnitHead>span,.territoryRailHead>span,.territoryUnitHead small,.territoryRailHead small){color:#b6c7de!important}
+html[data-theme=dark] .sieMapShell button.territoryUnitCard{background:#21344d!important;color:#dce7f6!important;border-color:#526d90!important}
+html[data-theme=dark] .sieMapShell button.territoryUnitCard:is(:hover,.active){background:#2b4b74!important;border-color:#8eb2e3!important}
+html[data-theme=dark] .sieMapShell :is(.territoryCardTop b,.territoryCardAmount strong,.territoryCardMini i>b){color:#dce7f6!important}
+html[data-theme=dark] .sieMapShell :is(.territoryCardLevel,.territoryCardAmount small,.territoryCardMini small){color:#b6c7de!important}
+html[data-theme=dark] .sieMapShell .territoryCardTop em{background:#293e5a!important;color:#d5e4fb!important}
+html[data-theme=dark] .sieMapShell .territoryCardMini i.bad>b{color:#ffc1af!important}
+html[data-theme=dark] .sieMapShell .territoryCardMini i.good>b{color:#b5ebcb!important}
+@media(max-width:760px){
+  #importStaging .importFileRow{grid-template-columns:minmax(0,1fr)}
+  #importStaging .importFileRow .sourceFileNote{grid-column:1/-1}
+  #importStaging .importFileRow label:nth-of-type(4){grid-column:auto}
+}

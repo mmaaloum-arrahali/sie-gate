@@ -1,0 +1,201 @@
+:root {
+  --leyton-navy: #012d48;
+  --leyton-orange: #ec6839;
+  --page-gutter: clamp(12px, 2vw, 32px);
+}
+html:not([data-theme=dark]) {
+  --blue: var(--leyton-navy);
+  --text: var(--leyton-navy);
+  --line: #d6dfe3;
+  --bg: #f4f6f7;
+}
+.sidebar .brand {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+}
+.sidebar .leytonLogo { width: 84px; height: auto; max-width: 100%; }
+html[data-theme=dark] .leytonLogo path[fill="#012D48"] { fill: white; }
+#content.content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1560px;
+  margin-inline: auto;
+  padding-inline: var(--page-gutter);
+}
+#content :is(.moduleWorkspace,.workspaceStart,.biWorkspace,.missionLiveWorkspace) {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin-inline: auto;
+}
+html:not([data-theme=dark]) :is(.topbar,.consultantCaseHeader,.workspaceExplorer,.missionFormSection,.biGeoPanel,.compositionMap) {
+  background: white;
+  color: var(--leyton-navy);
+  border-color: var(--line);
+}
+.topbar { box-shadow: inset 0 -2px var(--leyton-orange); }
+html:not([data-theme=dark]) :is(.sidebar .nav.active,#content .consultantTabs button.active,.btn.primary,.topbar .primary) {
+  background: var(--leyton-navy);
+  border-color: var(--leyton-navy);
+  color: white;
+}
+#content .boussolePortfolioCard { border-top-color: var(--leyton-navy); }
+#content .boussolePortfolioCard[aria-expanded=true] { border-color: var(--leyton-orange); }
+#content :is(.missionFormSection,.consultantCaseHeader,.compositionMap,.biGeoPanel) {
+  border-radius: 12px;
+  padding: clamp(14px, 1.5vw, 24px);
+}
+:where(button,a,input,select,textarea):focus-visible { outline: 3px solid var(--leyton-orange); outline-offset: 2px; }
+
+/* Portfolio drill-down */
+#content .boussolePortfolioCard[aria-expanded=true] { outline: 2px solid var(--leyton-orange); outline-offset: -2px; }
+.compositionMap .compositionBranch { border: 1px solid var(--line); border-top: 3px solid var(--branch); padding: 14px; border-radius: 10px; min-width: 0; }
+.compositionBranch h3 b { font-variant-numeric: tabular-nums; }
+.branchExplorer nav { background: var(--bg); padding: 3px; border-radius: 8px; width: fit-content; max-width: 100%; margin: 12px 0; }
+.branchExplorer nav button { min-height: 32px; border: 0; }
+.branchExplorer nav button[aria-pressed=true] { background: var(--leyton-navy); color: white; }
+.compositionMap .branchBucket { --meter: #809ba9; position: relative; display: grid; grid-template-columns: 1fr auto 12px; align-items: center; padding: 9px 6px 12px; border: 0; min-height: 40px; }
+.branchBucket::after { content: ""; position: absolute; inset: auto 6px 3px; height: 3px; border-radius: 2px; background: linear-gradient(to right,var(--meter) var(--share),var(--line) var(--share)); }
+.compositionMap .branchBucket.favorable { --meter: #208453; }
+.compositionMap .branchBucket.adverse { --meter: #bd3838; }
+.compositionMap .branchBucket.ongoing { --meter: #c46210; }
+.branchBucket i { font-style: normal; }
+.branchBucket:hover,.branchBucket:focus-visible { background: var(--bg); }
+.branchMore summary { padding: 10px 6px; cursor: pointer; font-size: .9em; }
+.branchExplorer .compositionRegion { margin-top: 12px; border-top: 1px solid var(--line); }
+@media(max-width:720px) { .compositionBranches { grid-template-columns: 1fr; } }
+.boussolePortfolioCard .workspaceCfRates { display:grid; gap:6px; border-top:1px solid var(--line); padding-top:6px; }
+.workspaceCfRates small { display:block; color:var(--muted); font-weight:normal; }
+.boussolePortfolioCard .workspaceCfRates { background: var(--bg); padding: 8px 10px; border: 0; border-radius: 8px; }
+.workspaceCfRates em { font-style: normal; font-weight: 650; }
+.workspaceCfRates b { font-size: 1.12em; font-variant-numeric: tabular-nums; }
+.workspaceAgenda header,.calDialog footer {display:flex;align-items:center;justify-content:space-between;gap:12px}
+.calLayout {display:grid;grid-template-columns:minmax(235px,320px) 1fr;gap:20px;padding-block:12px}
+.calGrid {display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center;margin-top:8px}
+.calGrid button,.calLayout header button {position:relative;border:1px solid var(--line);background:var(--panel);color:inherit;padding:5px;border-radius:5px;cursor:pointer}
+.calGrid button[aria-pressed=true] {outline:2px solid var(--leyton-orange)}
+.calGrid b {margin-left:2px;font-size:10px;color:var(--blue)}
+.calAlerts {margin-top:8px}.workspaceAgenda summary{cursor:pointer}
+.calDialog {border:1px solid var(--line);border-radius:12px;color:var(--text);background:var(--panel);width:min(440px,92vw)}
+.calDialog form,.calDialog label {display:grid;gap:6px}.calDialog form{gap:12px}.calDialog label:has([type=checkbox]){display:block}
+.calDialog::backdrop {background:#012d4866}
+@media(max-width:720px){.calLayout{grid-template-columns:1fr}}
+.planBody {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
+.planRows {max-height:400px;overflow:auto}.planRow {width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;gap:12px;border:0;border-bottom:1px solid var(--line);padding:9px;background:transparent;color:inherit;cursor:pointer}
+.planRow small {display:block}.planRow[aria-pressed=true]{background:var(--bg);box-shadow:inset 3px 0 var(--leyton-orange)}
+.planMonth {max-width:350px;margin-block:12px}.planMonth header button {background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer}
+.planDetail {align-self:start;border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--panel)}.planDetail dl {display:grid;grid-template-columns:auto 1fr;gap:8px 16px}.planDetail dd {margin:0;font-weight:600}.planTag {display:inline-block;font-size:.85em;border-radius:5px;padding:3px 7px}.planTag.done{color:#135e38;background:#e2f4e9}.planTag.late{color:#982a31;background:#ffedef}.planTag.active{color:#874000;background:#fff0da}.planTag.neutral{color:var(--text);background:var(--bg)}
+@media(max-width:760px){.planBody{grid-template-columns:1fr}.planRows{max-height:200px}}
+.workspaceAgenda .planMonth {max-width:none}
+.planMonth .calGrid {grid-template-columns:repeat(7,minmax(0,1fr))}
+.planMonth .calGrid button {min-height:44px;text-align:left;align-content:start;min-width:0}
+.planMonth .calEntry {display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:3px 0 0;padding:2px 4px}
+.planToolbar,.planQuick {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.planToolbar {justify-content:space-between;margin-top:16px}.planToolbar select,.planQuick button {color:inherit;background:var(--panel);border:1px solid var(--line);padding:7px 10px;border-radius:8px}
+.planQuick button {cursor:pointer}.planQuick button[aria-pressed=true]{background:var(--leyton-navy);color:white}
+.planQuick b {font-variant-numeric:tabular-nums}.planQuick button[data-plan-period=late] b{color:#b43939}.planQuick button[aria-pressed=true] b{color:white}
+.calGrid button[aria-current=date]{box-shadow:inset 0 -3px var(--leyton-navy)}
+.planDetail {position:sticky;top:74px}.planDetail h3{line-height:1.35}
+@media(max-width:760px){.planDetail{position:static}}
+#content .boussolePortfolio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#content .pfCard{border:1px solid var(--line);border-radius:16px;display:grid;gap:12px;align-content:start;padding:clamp(14px,2vw,24px)}
+.pfHeading,.pfTotal,.pfChips,.pfBar{display:flex;align-items:center;gap:8px}.pfHeading b{font-size:18px}.pfHeading>span{margin-left:auto}.pfHeading i{border-radius:10px;padding:8px;background:#e1f2ef;color:#08665f;display:flex}
+.pfTotal{justify-content:space-between}.pfTotal>span:last-child{text-align:right}.pfTotal small{display:block}.pfTotal b>span{font-size:21px!important}
+.pfBar{gap:2px;height:7px;border-radius:8px;overflow:hidden}.pfBar i{height:100%}.pfCard .en_cours{background:#e58b48}.pfCard .cloture{background:#7794a6}.pfCard .non_qualifie{background:#c3cbd1}
+.pfStates>span{display:grid;grid-template-columns:9px 1fr auto minmax(85px,auto);align-items:center;gap:8px;font-weight:400;padding:3px 0}.pfStates>span>span{text-align:right}.pfStates i,.pfChip:before{width:8px;height:8px;border-radius:50%;display:inline-block}
+.pfChips{flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}.pfChip{background:var(--bg);padding:5px 8px;border-radius:6px}.pfChip:before{content:"";background:#8997a4;margin-right:5px}.pfChip[data-tone=good]:before{background:#18815f}.pfChip[data-tone=bad]:before{background:#c04755}
+@media(max-width:750px){#content .boussolePortfolio{grid-template-columns:1fr}}
+
+/* Four procedure summaries share one row on a desktop. */
+@media(min-width:1200px){
+ #content .boussolePortfolio{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ #content .pfCard{padding:14px;gap:8px}
+ .pfHeading b{font-size:16px}.pfHeading i{padding:5px}
+ .pfStates>span{grid-template-columns:7px 1fr auto auto;gap:5px}
+ #content .pfCard[data-workspace-process=none]{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;padding:8px 14px}
+ .pfCard[data-workspace-process=none] .pfHeading>span,.pfCard[data-workspace-process=none] .pfBar{display:none}
+ .pfCard[data-workspace-process=none] .pfTotal{gap:14px}
+ #content .pfCard[data-workspace-process=none] .pfTotal strong,#content .pfCard[data-workspace-process=none] .pfTotal b>span{font-size:16px!important}
+ .pfCard[data-workspace-process=none] .pfChips{border:0;padding:0}
+}
+#content .workspacePortfolio .workspaceRows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+#content .workspacePortfolio .workspaceRow{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--panel);gap:8px 12px}
+.workspacePortfolio .workspaceRowState,.workspacePortfolio .workspaceNext{grid-column:2}
+#content .workspacePortfolio .workspaceNext{width:100%;margin-top:auto;justify-content:space-between;border-top:1px solid var(--line);color:var(--blue)}
+.workspacePortfolio .workspaceCompany{font-weight:700;text-align:left}.workspacePortfolio .workspaceExplorerHead .workspaceKicker{display:none}
+.biCompactHead,.biCompactHead>div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 10px}
+#content .biCompactHead h1{font-size:clamp(20px,2vw,26px);margin:0}
+#content:has(.biCompactHead) .missionFrame{padding-block:4px;margin-bottom:8px}
+#content:has(.biCompactHead) .biLensNav{margin:8px 0;padding:3px;box-shadow:none}
+#content:has(.biCompactHead) .biLensNav button{min-height:36px;padding:5px 8px}
+#content:has(.biCompactHead) .biLensNav button small{display:none}
+#biFilterDrawer[hidden]{display:none}
+#biFilterDrawer .biFilterPanel{margin:6px 0;padding:10px 12px}
+#biFilterDrawer .biFilterTitle{justify-content:flex-end;margin:0 0 4px}
+.biToolShelf[hidden]{display:none}.biToolShelf{margin:8px 0;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--panel)}.biToolShelf header{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.biToolShelf .sieLookup{margin-top:8px}
+@media(min-width:1100px){#content:has(.biCompactHead) .biLensNav{grid-template-columns:repeat(7,minmax(0,1fr))}}
+
+.procedureReview{width:min(540px,94vw);padding:clamp(18px,4vw,32px)}
+.procedureReview form{gap:18px}.procedureReview h2,.procedureReview p{margin:0}
+.procedureReview select,.procedureReview textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--text);font:inherit}
+.procedureReview .reviewScope{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.procedureReview [role=alert]:empty{display:none}
+
+dialog.procedureReview[open]{background:#fff;color:#17364c;border:1px solid #c5d4e0;border-radius:16px;box-shadow:0 18px 70px #09243d45;max-height:90vh;overflow:auto}
+dialog.procedureReview form>header{border-bottom:1px solid #d7e1ea;padding-bottom:14px}
+dialog.procedureReview header small{font-weight:650;color:#436481}
+dialog.procedureReview h2{font-size:1.45rem;margin-top:4px}
+dialog.procedureReview select,dialog.procedureReview textarea{background:#fff;color:#17364c;border-color:#9fb2c2}
+dialog.procedureReview::backdrop{background:rgba(12,31,48,.48)}
+html[data-theme=dark] dialog.procedureReview,html[data-theme=dark] dialog.procedureReview :is(select,textarea){background:#182c3c;color:#f1f5f8}
+@media(max-width:480px){.procedureReview .reviewScope{grid-template-columns:1fr}}
+
+.motifBar{display:block;width:100%;text-align:left;background:transparent;color:inherit;border:0;border-bottom:1px solid var(--line);padding:.75rem;cursor:pointer}
+.motifBar span{display:flex;justify-content:space-between;gap:1rem}.motifBar i{display:block;margin-top:.45rem;height:8px;border-radius:8px;background:linear-gradient(to right,#bd505d var(--refused),#cc9140 var(--refused))}
+
+.missionHistory{border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.missionHistory summary{cursor:pointer}.missionHistoryLine{list-style:none;border-inline-start:2px solid #69a7ab;margin:12px 8px;padding-inline-start:20px}
+.missionHistoryLine li{position:relative;margin-block:12px}.missionHistoryLine li::before{content:"";position:absolute;inset-inline-start:-25px;top:.5em;width:8px;height:8px;border-radius:50%;background:#20727a}
+.missionHistoryLine small{display:block;margin-inline-start:1em}.missionHistorySource{padding-block:6px}
+/* Shared form layout. Fields size to their contents even beside a longer fieldset. */
+.formGrid { align-items:start; }
+.formGrid > :is(.field,fieldset,.formGrid,details) { min-inline-size:0; }
+.formGrid > :is(.span2,fieldset.formGrid,details.formDisclosure) { grid-column:1 / -1; }
+.formGrid .field { align-content:start; }
+.formGrid .field :is(input:not([type=checkbox],[type=radio]),select,textarea),
+.calDialog form :is(input:not([type=checkbox],[type=radio]),select,textarea) {
+  box-sizing:border-box; width:100%; min-width:0; max-width:100%;
+}
+.formGrid .field > span:first-child { text-transform:none; letter-spacing:normal; font-size:.88rem; font-weight:600; }
+.formSections { display:grid; gap:1.25rem; margin-block:1.25rem; }
+.formSection { min-inline-size:0; margin:0; border:1px solid var(--line); border-radius:12px; padding:12px clamp(12px,2vw,22px) 18px; }
+.formSection > legend { color:var(--text); font-size:1rem; font-weight:700; padding-inline:6px; }
+.formSection > .formGrid,.formGrid #fmAffiliation { margin:0; }
+.formSections .formGrid { gap:14px 18px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.formDisclosure { min-width:0; border-top:1px solid var(--line); padding-block:8px 0; }
+.formDisclosure > summary { width:fit-content; cursor:pointer; font-weight:600; padding-block:4px; }
+.formDisclosure[open] > summary { margin-bottom:8px; }
+.modalPanel:has(.formGrid) > .modalClose { position:relative; top:auto; right:auto; }
+#modalBody > .formActions, .calDialog footer { justify-content:flex-end; flex-wrap:wrap; gap:8px; }
+#modalBody > .formActions { border-top:1px solid var(--line); padding-top:14px; }
+.calDialog form > label { align-content:start; }
+.calDialog [role=alert]:empty { display:none; }
+@media(max-width:700px){
+  .modalPanel .formGrid, .formSections .formGrid, .calDialog .reviewScope { grid-template-columns:minmax(0,1fr); }
+  .formGrid .inlineLookup { flex-wrap:wrap; }
+  .formSections { gap:14px; }
+}
+.calDialog .reviewScope { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; align-items:start; }
+@media(max-width:520px){ .calDialog .reviewScope { grid-template-columns:minmax(0,1fr); } }
+.administrativeSummary { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:12px; margin-block:12px; }
+.administrativeSummary article { padding:14px 16px; border:1px solid var(--line); border-radius:12px; background:var(--panel); }
+.administrativeSummary h4 { margin:0 0 6px; font-size:.85rem; color:var(--muted); }
+.administrativeSummary p { margin:6px 0 0; }
+.administrativeSummary details { margin-top:6px; }
+.administrativeSummary summary,.contextFacts summary { cursor:pointer;color:var(--blue); }
+.administrativeSummary ul,.contextFacts ul { padding-inline-start:1.2rem; }
+.contextFacts > section { border-top:1px solid var(--line); padding-block:8px; }
+.contextFacts h5 { font-size:1rem;margin:4px 0; }
+.contextFacts blockquote { margin:6px 0; padding-left:10px;border-left:2px solid var(--line); }

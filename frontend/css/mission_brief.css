@@ -1,0 +1,36 @@
+/* Shared dossier brief, followed by comparisons and the existing stage tools. */
+:is(.missionIntake,.missionRPCForm){max-width:1160px;margin:0 auto;min-width:0}
+.missionBrief{min-width:0}
+.missionBrief .missionMode{margin-bottom:14px}
+.missionBrief [data-intake-existing],.missionBrief [data-rpc-existing]{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+.missionBrief [data-intake-existing]>.field,.missionBrief [data-rpc-existing]>.field{flex:1 1 320px}
+.missionBriefGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:17px 0 13px;align-items:start}
+.missionBriefGrid>.field{min-width:0}
+.missionBriefGrid>.field:nth-last-child(-n+2){grid-column:auto}
+.missionBrief .field>span{font-size:12px;line-height:1.45;text-transform:none;letter-spacing:0;font-weight:600}
+.missionBrief :is(input,select){width:100%;min-width:0;min-height:41px;font:inherit;font-size:13px;box-sizing:border-box}
+.missionBrief .missionMode input{width:auto;min-height:auto}
+.missionBriefExistingNote{margin:9px 0;color:#556e88;font-size:12px;line-height:1.5}
+.missionBrief>.missionOptionalFields{margin-top:12px}
+.missionComparisonYear>small{font-size:11px;line-height:1.5;color:#60768f;text-transform:none}
+.missionRPCForm>section.missionFormSection{margin-bottom:15px}
+.missionRPCForm fieldset{margin:0;padding:0;border:0;min-width:0}
+.missionRPCForm .formGrid{margin-top:0}
+.missionRPCForm .rpcContextActions{margin-top:12px}
+.missionRPCForm .missionFileField{margin-top:0}
+.missionRPCForm .rpcContextStatus{margin:0;flex:1 1 280px}
+[data-mission-comparison-slot]:empty{display:none}
+html[data-theme=dark] .missionBrief :is(input,select){border-color:#718daf!important}
+html[data-theme=dark] .missionBriefExistingNote,html[data-theme=dark] .missionComparisonYear>small{color:#b6c7de!important}
+html[data-theme=dark] :is(.missionIntake,.missionRPCForm) .missionFileField{background:#192d44!important;border-color:#7897be!important;color:#dce7f6!important}
+html[data-theme=dark] :is(.missionIntake,.missionRPCForm) .missionFileField>small{color:#b6c7de!important}
+html[data-theme=dark] :is(.missionIntake,.missionRPCForm) .missionFileField.drag{background:#263f61!important;border-color:#bdd6ff!important;outline-color:#a9c8ff}
+html[data-theme=dark] :is(.missionIntake,.missionRPCForm) :is(input,select,textarea,button,summary):focus-visible{outline:3px solid #a9c8ff!important;outline-offset:3px}
+@media(max-width:900px){.missionBriefGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.missionBriefGrid{grid-template-columns:minmax(0,1fr);gap:12px}.missionRPCForm .missionFormSection{padding:17px}.missionBrief [data-intake-existing]>.field,.missionBrief [data-rpc-existing]>.field{flex-basis:100%}}
+
+.missionIntentChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.missionIntentChoices button{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-height:100px;padding:18px;border:1px solid #d4dfed;background:#f6f9fd;color:#305476;border-radius:13px;text-align:left;cursor:pointer;font:inherit}.missionIntentChoices strong{font-size:15px;line-height:1.4}.missionIntentChoices span{font-size:12px;line-height:1.6;color:#4e647a}.missionIntentChoices button[aria-pressed=true]{background:#edf4ff;border:2px solid #6a91cc;padding:17px}.missionIntentChoices button:focus-visible{outline:3px solid #b28b26;outline-offset:3px}.missionPathHint{font-size:12px;line-height:1.65;color:#627995;margin:0 0 14px}.missionResponsePlan>summary{font-size:14px;font-weight:600;cursor:pointer;min-height:40px;padding:10px 0}.missionResponsePlan .field{margin:12px 0}.missionReceivedQuestions textarea,.missionProactiveObjective textarea{min-height:110px;resize:vertical}
+html[data-theme=dark] .missionIntentChoices button{background:#20354f;color:#dfebfc;border-color:#415d7e}html[data-theme=dark] .missionIntentChoices button[aria-pressed=true]{background:#2d4b72;border-color:#89abe7}html[data-theme=dark] .missionIntentChoices span,html[data-theme=dark] .missionPathHint{color:#bed0e8}
+@media(max-width:650px){.missionIntentChoices{grid-template-columns:minmax(0,1fr);gap:9px}.missionIntentChoices button{min-height:80px;padding:13px}.missionIntentChoices button[aria-pressed=true]{padding:12px}.missionIntentChoices strong{font-size:13px}}
+
+.missionBrief .discoveryAdd{align-self:start;justify-self:start;display:inline-flex;width:auto;max-width:100%;padding:3px 0;border:0!important;border-radius:3px;background:transparent!important;box-shadow:none;color:#365e93!important;font:inherit;font-size:11.5px!important;text-align:left;min-height:27px;cursor:pointer}.missionBrief .discoveryAdd:hover{text-decoration:underline}.missionBrief .discoveryChoiceSummary{font-size:11.5px;line-height:1.5}.missionBrief .field{gap:5px}html[data-theme=dark] .missionBrief .discoveryAdd{color:#bed7ff!important}

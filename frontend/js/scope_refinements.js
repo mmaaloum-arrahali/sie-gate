@@ -1,0 +1,18 @@
+/* Bi-perimetre et accueil : aucune nouvelle dépendance, UI limitée au corpus filtré. */
+(function(){
+ const escLocal=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const fmtMoney=n=>new Intl.NumberFormat('fr-FR',{maximumFractionDigits:0}).format(Number(n||0));
+ IPBox.extend('homeBiSnapshot',function(bi){
+  const k=bi?.kpis||{},a=Number(k.active||0),s=Number(k.secured||0),r=Number(k.redressed||0),total=a+s+r;
+  const parts=[['Actif',a,'active'],['Remboursement / admission',s,'secured'],['Refusé / redressé',r,'adverse']];
+  const totalFamilies=Number(k.families||0),issue=bi?.issue_kpis||{};
+  const regs=[...(bi?.regions||[])].filter(x=>x.region&&x.region!=='Non localisé').sort((a,b)=>Number(b.amounts?.tracked||0)-Number(a.amounts?.tracked||0)).slice(0,5);
+  const max=Math.max(1,...regs.map(x=>Number(x.amounts?.tracked||0)));
+  return `<aside class="homeInsight homeIntelVisual"><div class="homeInsightHead"><div><div class="eyebrow">Portefeuille · vue consolidée</div><h2>Situation financière & documentaire</h2></div><button class="btn secondary small" data-action="go-bi">Explorer la BI →</button></div>
+  <div class="homeIntelTop"><button data-action="home-issue-list" data-outcome="all"><small>Dossiers suivis</small><b>${totalFamilies}</b><span>${Number(k.pdf_families||0)} avec PDF rattaché</span></button><button data-action="home-finance-list" data-metric="tracked"><small>Enjeu IS suivi</small><b>${moneyCompact(k.tracked||0)}</b><span>Ne pas additionner au résultat IP BOX</span></button></div>
+  <div class="homeIntelBar" role="img" aria-label="Ventilation de l'enjeu d'IS suivi">${parts.filter(x=>x[1]>0).map(([l,v,cls])=>`<span class="${cls}" style="width:${100*v/Math.max(1,total)}%" title="${escLocal(l)} : ${fmtMoney(v)} €"></span>`).join('')}</div>
+  <div class="homeIntelLegend">${parts.map(([l,v,cls])=>`<button type="button" class="${cls}" data-action="home-finance-list" data-metric="${cls==='adverse'?'adverse':cls}"><i></i><small>${escLocal(l)}</small><b>${moneyCompact(v)} ↗</b></button>`).join('')}</div>
+  <details class="homeIntelExtra"><summary>Issues et répartition par région</summary><div class="homeIntelIssues"><b>Statut actuel · distinct de l'historique des recours</b><button data-action="home-issue-list" data-outcome="defavorable"><strong>${issue.rejected||0}</strong> issue(s) actuellement défavorable(s) ↗</button><button data-action="home-issue-list" data-outcome="favorable"><strong>${issue.validated||0}</strong> favorable(s) / partiel(s) ↗</button><button data-action="home-issue-list" data-outcome="active"><strong>${(bi?.families||[]).filter(x=>x.outcome==='en_cours').length}</strong> sans décision terminale, hors recours TA ↗</button><button data-action="home-proc-list" data-proc-key="ta"><strong>${bi?.procedure_indicators?.counts?.ta||0}</strong> au TA/CAA · position antérieure à vérifier ↗</button><small>Un recours au TA révèle un litige après une position administrative contestée ; cela ne signifie pas que seuls ${issue.rejected||0} dossiers ont déjà connu un rejet. La situation et l'historique sont séparés.</small></div>
+  ${regs.length?`<div class="homeIntelRegions"><b>Répartition de l’enjeu IS par région</b>${regs.map(x=>`<button data-action="go-bi-region" data-region="${escLocal(x.region)}"><span>${escLocal(x.region)}</span><i><em style="width:${Math.round(100*Number(x.amounts?.tracked||0)/max)}%"></em></i><strong>${moneyCompact(x.amounts?.tracked||0)}</strong></button>`).join('')}</div>`:''}</details></aside>`;
+ },{id:'scope_refinements',mode:'replace'});
+})();

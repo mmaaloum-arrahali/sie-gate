@@ -1,0 +1,14 @@
+.ocrQualityReview{border:1px solid #d8e3ee;background:#f8fafd;border-radius:9px;padding:11px 13px;margin:13px 0;color:#3d5673;font-size:12px;line-height:1.5}
+.ocrQualityReview>summary,.ocrFieldSources>summary{cursor:pointer;font-weight:550;overflow-wrap:anywhere}
+.ocrPageReadings{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:12px}
+.ocrPageReading{display:grid;gap:3px;border:1px solid #dce5ef;border-radius:7px;background:#fff;padding:9px;min-width:0;overflow-wrap:anywhere}
+.ocrPageReading.weak{background:#fffaf0;border-color:#dec594}.ocrPageReading small{color:#6e7d91}
+.reviewInfoItem{min-width:0;display:flex;flex-direction:column;gap:6px}.reviewInfoItem>.reviewInfoField{flex:1}
+.ocrFieldSources{font-size:12px;border:1px solid #d9e3ee;border-radius:7px;padding:8px 10px;background:#f8fafd;color:#496280;line-height:1.5}
+.ocrFieldSource{padding:9px 0;border-top:1px solid #dce5ef}.ocrFieldSource p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.6;margin:6px 0}
+.ocrFieldSource .btn{white-space:normal;max-width:100%}
+.ocrFinancialReview{border:1px solid #d9e4f0;border-radius:9px;padding:13px;margin:14px 0;background:#fafcff;min-width:0}
+.ocrFinancialReview .sectionHead{flex-wrap:wrap}.ocrFinancialReview h3{font-size:14px}.ocrFinancialReview p{font-size:12px;line-height:1.5;color:#5e7390}
+.ocrFinancialReview article{border-top:1px solid #dde6f1;padding:11px 0;font-size:12px;line-height:1.5;overflow-wrap:anywhere}.ocrFinancialReview article>div{display:flex;gap:12px;flex-wrap:wrap;color:#34587e}.ocrFinancialReview article p{white-space:pre-wrap}
+.ocrReread{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:10px 0;font-size:11px;color:#647b95;line-height:1.5}
+@media(max-width:480px){.ocrPageReadings{grid-template-columns:minmax(0,1fr)}}

@@ -1,0 +1,25 @@
+/* Présentation contrôlée : ne confond jamais texte de suivi et motif prouvé. */
+.annualTrustView{border:1px solid #dce6f1;border-radius:16px;background:#fff;margin:14px 0;overflow:hidden}
+.annualTrustHeader{padding:16px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center;background:#f3f7fe;border-bottom:1px solid #e5eaf3}
+.annualTrustHeader b{font-size:15px}.annualTrustHeader p{margin:4px 0 0;font-size:12px;color:#526881;line-height:1.5}
+.annualTrustView .annualConsolidatedScroll{margin:0;width:100%;overflow-x:auto}
+.annualTrustView .annualConsolidated{min-width:940px;width:100%;border-collapse:collapse;table-layout:auto}
+.annualTrustView .annualConsolidated th,.annualTrustView .annualConsolidated td{padding:12px 10px;white-space:normal;vertical-align:top;border-bottom:1px solid #e8edf5}
+.annualTrustView .annualConsolidated th{background:#fafcff;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#5a6e84;text-align:left}
+.annualTrustView .annualConsolidated td{font-size:12px;line-height:1.5;color:#1c2e4a}
+.annualTrustView .annualConsolidated td small{display:block;margin-top:5px;color:#61738b;font-size:11px;line-height:1.4}
+.annualTrustView .annualConsolidated td .btn{font-size:11px;padding:5px 7px;max-width:180px;overflow:hidden;text-overflow:ellipsis}
+.annualReasons,.annualProof,.annualProcedure{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.annualProcedure{flex-direction:row;flex-wrap:wrap}.annualMotif{padding:4px 7px;border-radius:7px;line-height:1.45;font-size:11px;max-width:220px}
+.annualMotif.confirmed{background:#eaf5ef;border:1px solid #cbe8d8;color:#12663b}.annualMotif.candidate{background:#fff8e9;border:1px solid #f1deab;color:#815a16}
+.annualTrustView .warningBanner{margin:12px 16px}
+
+/* Lecture consultant : une carte lisible et éditable par exercice. */
+.annualDecisionCards{background:linear-gradient(180deg,#fff 0%,#f8faff 100%)}.annualDecisionCards .annualTrustHeader{background:linear-gradient(135deg,#123b70,#245da5);color:#fff;border:0}.annualDecisionCards .annualTrustHeader p{color:#dbe8fb}.annualDecisionCards .annualTrustHeader small{font-size:10px;letter-spacing:.1em;font-weight:800}.annualDecisionGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;padding:16px}.annualDecisionCard{display:grid;gap:14px;padding:16px;border:1px solid #dce5f1;border-radius:16px;background:#fff;box-shadow:0 8px 20px rgba(28,58,102,.06)}.annualDecisionCard>header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid #e7edf6}.annualDecisionCard>header small,.annualDecisionProcedure>small,.annualDecisionEvidence>section>small{display:block;font-size:10px;letter-spacing:.08em;color:#70829a;font-weight:800;text-transform:uppercase}.annualDecisionCard .annualYear{display:block;font-size:25px;line-height:1;color:#163969;margin-top:4px}.annualDecisionCard .inlineFinanceEdit{white-space:nowrap}.annualDecisionProcedure{display:grid;gap:7px}.annualDecisionProcedure p{margin:0;color:#63758d;font-size:12px}.annualDecisionMetrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0}.annualDecisionMetrics>div{padding:10px;border-radius:11px;background:#f6f8fc;border:1px solid #e6ebf3}.annualDecisionMetrics dt{font-size:10px;color:#71829a;font-weight:700}.annualDecisionMetrics dd{margin:4px 0 0;color:#1d3657;font-size:12px;font-weight:700}.annualDecisionMetrics dd small{display:block;margin-top:3px;color:#6e8097;font-weight:400}.annualDecisionEvidence{display:grid;grid-template-columns:1fr 1fr;gap:9px}.annualDecisionEvidence>section{min-width:0;padding:11px;border-radius:11px;background:#fbfcfe;border:1px solid #e5eaf2}.annualDecisionEvidence .annualReasons,.annualDecisionEvidence .annualProof{margin-top:7px}.annualDecisionEvidence .annualGap{display:block;margin-top:7px}.annualDecisionCards .annualSourceDisclosure{margin-top:0;background:#fff}
+@media(max-width:760px){.annualDecisionGrid{grid-template-columns:1fr;padding:12px}.annualDecisionMetrics,.annualDecisionEvidence{grid-template-columns:1fr}.annualDecisionCard>header{align-items:flex-start;flex-direction:column}.annualDecisionCard .inlineFinanceEdit{width:100%}}
+.annualSourceDisclosure{padding:12px 18px;border-top:1px solid #e5eaf3}.annualSourceDisclosure summary{cursor:pointer;font-size:12px;color:#446197;font-weight:700}.annualSourceDisclosure p{font-size:12px;line-height:1.5;color:#536783;margin:10px 0}
+.annualAmountMeter{display:block;width:100%;height:12px;accent-color:#296898}
+.annualDecisionGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));align-items:start;gap:20px}
+.annualDecisionCard{padding:clamp(16px,2vw,28px);gap:18px}
+.annualDecisionMetrics{grid-template-columns:repeat(auto-fit,minmax(min(100%,125px),1fr))}
+.annualDecisionEvidence .moduleJump{display:block;margin-top:10px}

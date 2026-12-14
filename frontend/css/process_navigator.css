@@ -1,0 +1,22 @@
+.processNavigator,.processDocumentScope,.navigatorAllDocs{--navigator-surface:#f8fafd;--navigator-text:#304f76;--navigator-muted:#526780;--navigator-border:#74849b;--navigator-selected:#e8f0fd}
+html[data-theme=dark] :is(.processNavigator,.processDocumentScope,.navigatorAllDocs){--navigator-surface:var(--panel);--navigator-text:var(--text);--navigator-muted:#b6c7de;--navigator-border:#8097b5;--navigator-selected:#294568}
+.processNavigator{border:1px solid var(--navigator-border);border-radius:10px;background:var(--navigator-surface);padding:15px;margin:14px 0 18px;min-width:0}
+.processNavigator h3{margin:0;font-size:15px;color:var(--navigator-text)}.processNavigator header p{font-size:12px;line-height:1.5;color:var(--navigator-muted);margin:5px 0 12px}
+.processNavigatorFilters{display:grid;grid-template-columns:minmax(120px,.8fr) minmax(100px,.6fr) minmax(0,2fr);gap:9px}
+.processNavigatorFilters label{display:grid;gap:5px;font-size:12px;min-width:0;color:var(--navigator-muted)}
+.processNavigatorFilters select{width:100%;max-width:100%;min-width:0;padding:8px;border:1px solid var(--navigator-border);border-radius:7px;background:#fff;font:inherit;color:var(--navigator-text);min-height:39px}
+.processNavigatorStatus{display:flex;flex-wrap:wrap;gap:6px 12px;margin:12px 0;font-size:12px;line-height:1.5;color:var(--navigator-muted);overflow-wrap:anywhere}
+.processNavigatorStatus b{color:var(--navigator-text)}.processNavigator .formActions{margin:0;flex-wrap:wrap}.processNavigator .btn{max-width:100%;white-space:normal}
+.moduleWorkspace .moduleProcessDisclosure.navigatorSelected{border-color:#7da1d1;box-shadow:0 0 0 2px #e8f0fd}
+.processDocumentScope{border:1px solid var(--navigator-border);border-radius:9px;background:var(--navigator-surface);padding:13px;margin:13px 0}
+.processDocumentScope h3{font-size:14px}.processDocumentScope p{font-size:12px;line-height:1.5;color:var(--navigator-muted)}
+.processScopedDocument{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--navigator-border)}
+.processScopedDocument>b{font-size:12px;overflow-wrap:anywhere;min-width:0}.processScopedDocument>div{display:flex;gap:6px;flex-wrap:wrap;flex-shrink:0}
+.navigatorAllDocs{margin:16px 0}.navigatorAllDocs>summary{font-size:13px;font-weight:550;padding:10px 0;color:var(--navigator-muted);cursor:pointer}
+@media(max-width:720px){.processNavigatorFilters{grid-template-columns:repeat(2,minmax(0,1fr))}.processNavigatorChoice{grid-column:1/-1}.processScopedDocument{display:block}.processScopedDocument>div{margin-top:8px}.processNavigator{padding:11px}}
+
+html[data-theme=dark] #content .familyWorkspace :is(.processNavigator,.processDocumentScope){background:var(--navigator-surface)!important;border-color:var(--navigator-border)!important}
+html[data-theme=dark] #content .familyWorkspace .processNavigatorFilters label{color:var(--navigator-muted)!important}
+html[data-theme=dark] #content .familyWorkspace :is(.processNavigatorStatus,.processNavigator header p,.processDocumentScope p){color:var(--navigator-muted)!important}
+html[data-theme=dark] #content .familyWorkspace .processNavigatorFilters select{border-color:var(--navigator-border)!important}
+html[data-theme=dark] #content .familyWorkspace .moduleProcessDisclosure.navigatorSelected{border-color:var(--path-accent,#a9c8ff)!important;box-shadow:0 0 0 2px var(--path-selected,#294568)}

@@ -1,0 +1,131 @@
+/* Component tokens keep source/selected states independent of legacy theme adaptation. */
+.familyWorkspace,.rpcPathNavigation{--path-selected:var(--blue-soft);--path-border:#74849b;--path-accent:var(--blue);--path-muted:var(--muted)}
+html[data-theme=dark] :is(.familyWorkspace,.rpcPathNavigation){--path-selected:#294568;--path-border:#8097b5;--path-accent:#a9c8ff;--path-muted:#b6c7de}
+.processPathWorkspace{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:14px;min-width:0}
+.processPathOutline{padding:clamp(10px,2vw,16px);min-width:0;background:var(--panel,var(--paper));border:1px solid var(--path-border,var(--line));border-radius:12px}
+.processPathTree{font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.processPathProcedure>header,.processPathMeta,.processPathActions{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.processPathProcedure>header{justify-content:space-between;margin-block-end:10px}
+.processPathProcedure h4,.processPathProcedure h5{font-size:inherit;color:var(--text,var(--ink));margin:0;font-weight:700}
+.processPathProcedure>header span,.processPathMeta,.processPathActors{color:var(--muted);font-size:12px}
+.processPathProcedure>header span{background:var(--soft,var(--bg));border-radius:6px;padding:2px 8px}
+.processPathProcedure+.processPathProcedure{border-top:1px solid var(--path-border,var(--line));margin-top:16px;padding-top:16px}
+.processPathContinuation{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:12px;margin-block-end:6px}
+.processPathContinuation>span{color:var(--blue);font-weight:700}
+.processPathDiagram{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0;list-style:none;margin:0 0 12px;padding:0}
+.processPathDiagram li{position:relative;min-width:0;color:var(--muted)}
+.processPathDiagram li+li::before{content:"";position:absolute;inset-block-start:17px;inset-inline-end:calc(100% - 16px);width:100%;border-block-start:2px solid var(--path-border,var(--line))}
+.processPathDiagram li[data-proof=marker]::before{border-block-start-style:dashed}
+.processPathDiagram button{position:relative;display:grid;gap:2px;align-content:start;width:100%;height:100%;padding:9px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--text,var(--ink));font:inherit;text-align:start;cursor:pointer;overflow-wrap:anywhere}
+.processPathDiagram button:is(:hover,[aria-current]){background:var(--path-selected,var(--blue-soft));border-color:var(--path-border,var(--line))}
+.processPathDiagram button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.processPathDiagram button:disabled{cursor:default}
+.processDiagramNode{position:relative;width:15px;height:15px;margin-bottom:4px;border:2px solid var(--muted);border-radius:50%;background:var(--panel,var(--paper))}
+[data-proof=source] .processDiagramNode,[data-proof=decision] .processDiagramNode{border-color:var(--blue);background:var(--blue)}
+[data-proof=decision] .processDiagramNode{box-shadow:0 0 0 3px var(--path-selected,var(--blue-soft))}
+[data-proof=marker] .processDiagramNode{border-style:dashed}
+.processDiagramPhase{font-weight:700}
+.processDiagramProof{color:var(--muted);font-size:11px}
+.familyWorkspace .casePdfNote{display:grid;gap:8px;background:var(--panel,var(--paper));border-color:var(--path-border,var(--line));border-inline-start:3px solid var(--blue)}
+.casePdfNote small{display:block;overflow-wrap:anywhere}
+.casePdfNote p,.stepPdfNotes p{white-space:pre-line;overflow-wrap:anywhere}
+.casePdfNoteActions{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.stepPdfNotes{margin-top:9px;padding:7px 10px;border:1px solid var(--path-border,var(--line));border-radius:8px;background:var(--panel,var(--paper))}
+.stepPdfNotes>summary{cursor:pointer;font-weight:650}
+.stepPdfNotes>div{padding-block:8px}
+@media(max-width:620px){
+ .processPathDiagram{grid-auto-flow:row}
+ .processPathDiagram li+li::before{inset-block-start:auto;inset-block-end:calc(100% - 16px);inset-inline:17px auto;width:0;height:100%;border:0;border-inline-start:2px solid var(--path-border,var(--line))}
+ .processPathDiagram li[data-proof=marker]::before{border-inline-start-style:dashed}
+ .processPathDiagram button{padding-inline-start:34px}
+ .processDiagramNode{position:absolute;inset-block-start:10px;inset-inline-start:9px}
+}
+.processPathDecision,.processPathMilestone{min-width:0;border:1px solid var(--path-border,var(--line));border-radius:10px;padding:10px 12px}
+.processPathDecision{background:var(--path-selected,var(--blue-soft));border-inline-start:3px solid var(--blue);margin-bottom:10px}
+.processPathDecision h5{font-size:16px}
+.processPathMeta{justify-content:space-between;margin-bottom:4px}
+.processPathMeta span{font-weight:650;color:var(--path-accent,var(--blue))}
+.processPathMilestones{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:8px}
+.processPathMilestone{background:var(--bg);display:flex;flex-direction:column;align-items:stretch}
+.processPathTree p{margin:5px 0;line-height:1.55}
+.processPathActors{display:block}
+.processPathActions{margin-top:auto;padding-top:8px}
+.processPathJump{max-width:100%;text-align:start;white-space:normal;overflow-wrap:anywhere;background:transparent;border:1px solid transparent;border-radius:6px;color:var(--path-accent,var(--blue));cursor:pointer;padding:4px 7px;font:inherit;font-weight:650}
+.processPathJump:is(:hover,[aria-current]){background:var(--path-selected,var(--blue-soft));border-color:var(--path-border,var(--line))}
+.processPathJump:focus-visible,.compactStepOccurrence:focus{outline:2px solid var(--blue);outline-offset:-2px;border-radius:6px}
+.processPathJump:disabled{opacity:.65;cursor:default}
+.processPathAll{margin-top:10px;border-top:1px solid var(--path-border,var(--line));padding-top:6px}
+.processPathAll>summary,.processPathGroup>summary{cursor:pointer;padding:5px 3px;color:var(--text,var(--ink));font-weight:650}
+.processPathGroup{margin-top:3px;padding-inline:8px}
+.processPathGroup>summary span{font-weight:400;color:var(--muted);margin-inline-start:5px}
+.processPathGroup ol{list-style:none;margin:0;padding:0 8px;border-inline-start:1px solid var(--path-border,var(--line))}
+.processPathGroup li{margin-bottom:4px}
+.processPathGroup li p{color:var(--muted);padding-inline-start:7px}
+.processPathEvidenceGap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;padding:8px 12px;border:1px solid var(--path-border,var(--line));border-radius:8px;background:var(--bg)}
+.processPathUnlinked{margin-block:12px;padding:10px 14px;border:1px solid var(--path-border,var(--line));background:var(--panel,var(--paper));border-radius:10px;color:var(--text,var(--ink))}
+.processPathUnlinked>summary{font-weight:650;cursor:pointer}
+.processPathUnlinked ul{list-style:none;margin:8px 0 0;padding:0}
+.processPathUnlinked li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;border-block-start:1px solid var(--path-border,var(--line));padding:8px 0;overflow-wrap:anywhere}
+.processPathUnlinked li small{display:block;color:var(--muted)}
+.processPathUnlinked li .processPathActions{padding-top:0;margin:0}
+.processPathWorkspace>.compactTimeline{min-width:0;max-width:100%;margin:0!important}
+.moduleWorkspace .compactStepGroup.processPathTarget{border-color:#789fce;box-shadow:0 0 0 2px #e3edfb}
+.missionStagePath{display:block;white-space:normal;overflow-wrap:anywhere;color:var(--path-muted,var(--muted));font-size:11px;line-height:1.5;margin-top:6px}
+.familyWorkspace .consultantBreadcrumb{flex-wrap:wrap;white-space:normal;overflow:visible}
+.familyWorkspace .consultantBreadcrumb b,.familyWorkspace .consultantBreadcrumb button{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere;max-width:100%;min-width:0}
+.rpcPathNavigation{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}
+.rpcPathNavigation>button{display:flex;align-items:flex-start;gap:8px;text-align:left;padding:10px;border:1px solid #dbe5f0;border-radius:8px;background:#f8fafd;font:inherit;color:#345372;cursor:pointer;min-width:0;line-height:1.5}
+.rpcPathNavigation>button>i{font-size:11px;font-style:normal;background:#e6eefb;border-radius:50%;display:flex;align-items:center;justify-content:center;width:23px;height:23px;flex:0 0 23px;color:#335d94}
+.rpcPathNavigation b{display:block;font-size:12px;overflow-wrap:anywhere}.rpcPathNavigation small{display:block;font-size:11px;color:#4e647a;overflow-wrap:anywhere}
+.rpcPathNavigation>button:disabled{opacity:.6;cursor:default}.rpcPathNavigation>button:hover:enabled{background:#eef4fc;border-color:#a7c1e2}
+.rpcPathNavigation>button:focus-visible{outline:2px solid #6c95ca;outline-offset:2px}
+@media(max-width:720px){.processPathWorkspace{gap:10px}.rpcPathNavigation{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+html[data-theme=dark] #content .familyWorkspace .familyPageTabs{background:var(--panel);border-color:var(--path-border,var(--line))}
+html[data-theme=dark] #content .familyWorkspace .familyPageTabs button{background:transparent;color:var(--muted)}
+html[data-theme=dark] #content .familyWorkspace .familyPageTabs button:is(:hover,:focus-visible){background:var(--soft);color:var(--text)}
+html[data-theme=dark] #content .familyWorkspace .familyPageTabs button:is(.active,[aria-selected=true]){background:var(--path-selected,var(--blue-soft))!important;color:var(--text)!important;box-shadow:inset 0 -2px var(--blue)}
+html[data-theme=dark] #content .familyWorkspace .compactTimelineIntro{background:var(--soft);color:var(--text)}
+html[data-theme=dark] #content .familyWorkspace .compactStepGroup{background:var(--panel);color:var(--text);border-color:var(--path-border,var(--line))}
+html[data-theme=dark] #content .familyWorkspace .compactStepGroup:is([open],[aria-current],.processPathTarget){background:var(--panel);border-color:var(--blue);box-shadow:none}
+html[data-theme=dark] #content .familyWorkspace .compactStepGroup>summary{background:transparent;color:var(--text)}
+html[data-theme=dark] #content .familyWorkspace .compactStepGroup>summary:is(:hover,:focus-visible){background:var(--soft)}
+html[data-theme=dark] #content .familyWorkspace .compactStepOccurrences{background:var(--soft);border-color:var(--path-border,var(--line))}
+html[data-theme=dark] #content .familyWorkspace .compactStepOccurrence{border-color:var(--path-border,var(--line))}
+html[data-theme=dark] #content .familyWorkspace :is(.compactStepPeriod,.compactStepDate,.compactExpandHint,.compactStepDocuments span){color:var(--muted)}
+html[data-theme=dark] #content .familyWorkspace :is(.compactStepMarker,.compactCount){background:var(--path-selected,var(--blue-soft));color:var(--text)}
+html[data-theme=dark] #content .familyWorkspace .processSwipeTrack{scrollbar-color:#607fa7 var(--bg)}
+html[data-theme=dark] #content .familyWorkspace .processSwipeTrack::-webkit-scrollbar-track{background:var(--bg)}
+html[data-theme=dark] #content .familyWorkspace .processSwipeTrack::-webkit-scrollbar-thumb{background:#607fa7}
+
+/* Legacy adaptation marks light surfaces and source dots; restore semantic fills locally. */
+html[data-theme=dark] #content .familyWorkspace :is(.processPathOutline,.processPathMilestone,.processPathEvidenceGap,.processPathUnlinked,.stepPdfNotes,.casePdfNote,.compactStepGroup){border-color:var(--path-border)!important}
+html[data-theme=dark] #content .familyWorkspace .processPathMilestone{background:var(--bg)!important}
+html[data-theme=dark] #content .familyWorkspace :is(.processPathDecision,.processPathDiagram button[aria-current],.processPathJump[aria-current],.compactStepMarker,.compactCount){background:var(--path-selected)!important;color:var(--text)!important;border-color:var(--path-border)!important}
+html[data-theme=dark] #content .familyWorkspace .processPathDecision{border-inline-start-color:var(--path-accent)!important}
+html[data-theme=dark] #content .familyWorkspace .processDiagramNode{background:var(--panel)!important;border-color:var(--path-border)!important}
+html[data-theme=dark] #content .familyWorkspace :is([data-proof=source],[data-proof=decision]) .processDiagramNode{background:var(--path-accent)!important;border-color:var(--path-accent)!important}
+html[data-theme=dark] #content .familyWorkspace :is(.processPathMeta span,.processPathJump){color:var(--path-accent)!important}
+html[data-theme=dark] #content .familyWorkspace :is(.processPathMeta time,.processDiagramProof,.processPathActors,.processPathGroup>summary span){color:var(--path-muted)!important}
+html[data-theme=dark] #content .familyWorkspace .compactStepGroup:is([open],.processPathTarget){border-color:var(--path-accent)!important}
+html[data-theme=dark] #content .familyWorkspace .familyPageTabs button:is(.active,[aria-selected=true]){background:var(--path-selected)!important}
+html[data-theme=dark] .rpcPathNavigation>button{background:var(--panel)!important;border-color:var(--path-border)!important;color:var(--text)!important}
+html[data-theme=dark] .rpcPathNavigation>button>i{background:var(--path-selected)!important;color:var(--path-accent)!important}
+html[data-theme=dark] .rpcPathNavigation small{color:var(--path-muted)!important}
+
+#content .familyWorkspace .compactStepGroup{border-color:var(--path-border)}
+#content .familyWorkspace .compactStepGroup:is([open],.processPathTarget){border-color:var(--path-accent)}
+
+/* A phase contains one disclosure per canonical stage and its dated occurrences. */
+.processPathStage{min-width:0;margin-block:8px;border:1px solid var(--path-border,var(--line));border-radius:8px;background:var(--panel,var(--paper));overflow:hidden}
+.processPathStage>summary{cursor:pointer;padding:9px 10px;color:var(--text,var(--ink));font-weight:650;overflow-wrap:anywhere}
+.processPathStage>summary span{font-size:12px;font-weight:400;color:var(--path-muted,var(--muted));margin-inline-start:5px}
+.processPathStage>summary:is(:hover,:focus-visible){background:var(--path-selected,var(--blue-soft))}
+.processPathStage>summary:focus-visible{outline:2px solid var(--path-accent,var(--blue));outline-offset:-2px}
+.processPathStage>.processPathMilestones{padding:0 9px 9px}
+.processPathStage .processPathDecision{margin:0}
+.processPathStage .processPathMilestone,.processPathStage .processPathDecision{min-width:0}
+html[data-theme=dark] #content .familyWorkspace .processPathStage{background:var(--panel)!important;border-color:var(--path-border)!important}
+html[data-theme=dark] #content .familyWorkspace .processPathStage>summary{color:var(--text)!important}
+html[data-theme=dark] #content .familyWorkspace .processPathStage>summary span{color:var(--path-muted)!important}
+html[data-theme=dark] #content .familyWorkspace .processPathStage>summary:is(:hover,:focus-visible){background:var(--path-selected)!important}

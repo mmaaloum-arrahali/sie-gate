@@ -1,0 +1,55 @@
+.biFranceMap svg [data-bi-map-region]:focus-visible path{stroke:#1641a5;stroke-width:4;filter:brightness(1.08)}
+#bi-national-city-markers[hidden],#bi-national-city-picker[hidden]{display:none}
+.biMapTop:has(.biCityVisibility){flex-wrap:wrap;align-items:center;gap:12px}
+.biCityVisibility{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:40px;max-width:100%;margin:0 0 0 auto;flex:0 1 auto;cursor:pointer;font:inherit;font-size:13px;font-weight:500;line-height:1.4;color:#29425f}
+.biCityVisibility input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:1}
+.biCityVisibilityTrack{position:relative;display:block;flex:0 0 34px;width:34px;height:20px;border-radius:12px;background:#a0aec0;border:1px solid #8292a6;box-sizing:border-box;pointer-events:none}
+.biCityVisibilityTrack:after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #20385130}
+.biCityVisibility input:checked+.biCityVisibilityTrack{background:#315eaa;border-color:#315eaa}
+.biCityVisibility input:checked+.biCityVisibilityTrack:after{left:16px}
+.biCityVisibility input:focus-visible+.biCityVisibilityTrack{outline:3px solid #85b4ef;outline-offset:3px}
+.biCityMarker{cursor:pointer;outline:none}
+.biCityMarker circle{fill:#102f66;stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke}
+.biCityMarker .biCityMarkerHit{fill:transparent;stroke:transparent;pointer-events:all}
+.biCityMarker:hover circle:not(.biCityMarkerHit),.biCityMarker:focus-visible circle:not(.biCityMarkerHit){fill:#2563eb;stroke:#fff;stroke-width:3;r:7px}
+.biCityMarker:focus-visible .biCityMarkerHit{stroke:#1641a5;stroke-width:2}
+.biRegionPreview{position:fixed;z-index:1200;width:286px;max-width:calc(100vw - 24px);max-height:calc(100vh - 24px);overflow:auto;box-sizing:border-box;background:#10253f;color:#fff;border:1px solid #56708d;border-radius:14px;box-shadow:0 12px 32px #10253f38;padding:16px;pointer-events:none}
+.biRegionPreview[hidden]{display:none}
+.biRegionPreview>strong{display:block;font-size:15px;margin-bottom:12px}
+.biRegionPreview dl{margin:0;display:grid;gap:8px}
+.biRegionPreview dl div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.biRegionPreview dt{font-size:12px;color:#dbe7f5}
+.biRegionPreview dd{margin:0;text-align:right;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums}
+.biRegionPreview>small{display:block;color:#dbe7f5;font-size:11px;margin-top:13px}
+.biNationalCities{border-top:1px solid #e0e7ef;margin-top:18px;padding-top:18px}
+.biNationalCitiesHead{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;margin-bottom:12px}
+.biNationalCitiesHead h3{margin:0 0 5px;font-size:15px}
+.biNationalCitiesHead p{margin:0;color:#5b6d83;font-size:12px}
+.biNationalCitiesHead label{display:grid;gap:4px;font-size:11px;color:#52647c;min-width:190px}
+.biNationalCitiesHead input{width:100%;min-height:36px;box-sizing:border-box;border:1px solid #cfdae6;border-radius:8px;padding:7px 10px;font:inherit;font-size:12px;background:#fff;color:#10253f}
+.biNationalCityList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;max-height:264px;overflow:auto;padding:2px 4px 4px 2px}
+.biNationalCity{display:flex;gap:10px;align-items:center;justify-content:space-between;text-align:left;min-height:52px;border:1px solid #dae4ef;border-radius:9px;background:#f8fbff;padding:9px 11px;color:#183451;cursor:pointer;font:inherit}
+.biNationalCity[hidden]{display:none}
+.biNationalCity span{min-width:0;display:grid;gap:3px}
+.biNationalCity b{font-size:12px;overflow-wrap:anywhere}
+.biNationalCity small{font-size:10px;color:#5b6d83;overflow-wrap:anywhere}
+.biNationalCity em{font-size:10px;font-style:normal;white-space:nowrap;color:#52647c}
+.biNationalCity:hover{background:#edf4ff;border-color:#9db9e2}
+.biNationalCity:focus-visible,.biNationalCitiesHead input:focus-visible{outline:3px solid #84b2ef;outline-offset:2px}
+.biCitySearchCount,.biNationalCitiesEmpty{display:block;color:#5b6d83;font-size:11px;margin-top:8px}
+@media(max-width:620px){.biNationalCitiesHead{display:grid;gap:10px}.biNationalCitiesHead label{min-width:0}.biNationalCityList{grid-template-columns:1fr;max-height:284px}.biRegionPreview{width:270px}}
+
+.biGeoHeader,.biGeoHeader>div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.biGeoHeader h3{margin:0}.biGeoKpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}.biGeoKpis>div{padding:12px;background:#f2f6fc;border-radius:9px;min-width:0}.biGeoKpis small,.biGeoKpis b{display:block;overflow-wrap:anywhere}.biGeoKpis b{font-size:17px;margin-top:4px}.biGeographicMap svg{width:100%;height:460px;max-height:none!important}.biGeographicMap .frRegion path{stroke:#fff;stroke-width:1;vector-effect:non-scaling-stroke;fill:#dce8fa}.biGeographicMap .frRegion:hover path{fill:#aec8ee}.biCityName{fill:#163861;stroke:white;paint-order:stroke;pointer-events:none;font-weight:600}.biCityMarker:hover .biCityName,.biCityMarker:focus .biCityName{fill:#174eae;font-weight:800}.biGeographicMap .biCityMarker:hover circle:not(.biCityMarkerHit){r:revert}.caseCommentCard{padding:15px;margin:10px 0;border:1px solid #dfe7f1;border-radius:10px;background:#fff}.caseCommentCard p{white-space:pre-line}.commentMotives{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.commentMotives span{padding:5px 8px;border-radius:6px;background:#edf3ff;font-size:12px}.caseCommentCard details summary{font-size:12px;color:#315bd6;cursor:pointer}.caseCommentCard details .btn{margin:8px 5px 0 0}@media(max-width:600px){.biGeoKpis{grid-template-columns:repeat(2,minmax(0,1fr))}.biGeographicMap svg{height:380px}.biNationalCity{flex-wrap:wrap}.biNationalCity em{white-space:normal}}
+
+.biGeographicMap .bi-l1 path{fill:#eaf0fa}.biGeographicMap .bi-l2 path{fill:#cbdcf5}.biGeographicMap .bi-l3 path{fill:#91b4e5}.biGeographicMap .bi-l4 path{fill:#527fbe}
+
+.biInsightGrid .scopeSignal.validated{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:11px}.scopeSignal.validated>small{flex-basis:100%}.scopeSignal.validated p{margin:0}.biCommentMotives>summary{cursor:pointer;color:#315bd6;font-size:13px;padding:12px 0}
+
+.biCityLeader{stroke:#8a9cb5;stroke-width:.6;vector-effect:non-scaling-stroke;pointer-events:none}.biCityName{pointer-events:visiblePainted}
+
+/* Light, compact previews and map controls. */
+.biRegionPreview{background:#fff;color:#243b55;border:1px solid #dce5ef;border-radius:10px;width:248px;padding:12px 14px;box-shadow:0 5px 18px #18314b18}.biRegionPreview>strong{font-size:14px;margin-bottom:8px}.biRegionPreview dl{gap:5px}.biRegionPreview dt,.biRegionPreview>small{color:#596c80}.biRegionPreview dd{font-weight:600}.biRegionPreview>small{margin-top:8px}
+#content:has(.biGeoPanel) .biKpisExtended{display:none}
+#content .biGeoKpis{gap:0;margin:12px 0;border:1px solid #e2e8ef;border-radius:9px;background:#f9fbfd}#content .biGeoKpis>div{background:transparent;padding:9px 12px;border-right:1px solid #e2e8ef;border-radius:0}#content .biGeoKpis>div:last-child{border-right:0}#content .biGeoKpis b{font-size:15px;margin-top:2px;font-weight:600}
+.biMapZoomTools{display:flex;align-items:center;gap:6px;justify-content:flex-end;margin:6px 0}.biMapZoomTools button{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:34px;min-width:36px;padding:6px 9px;border:1px solid #d3dee9;border-radius:7px;color:#345373;background:#fff;cursor:pointer}.biMapZoomTools button:hover{background:#f1f5fa}.biMapZoomTools button:focus-visible{outline:2px solid #668ac0;outline-offset:2px}.biMapZoomTools button:disabled{opacity:.45;cursor:default}.biMapZoomTools button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7}.biMapZoomLevel{font-size:12px;color:#64778a;min-width:44px;text-align:right}.biMapMagnified{cursor:grab}.biMapMagnified:active{cursor:grabbing}.biFinanceDetails{border-bottom:1px solid #e4eaf1;padding:0 0 12px;margin-bottom:12px}.biFinanceDetails>summary{cursor:pointer;font-size:13px;color:#3c5a7b}
+@media(max-width:600px){#content .biGeoKpis>div:nth-child(2){border-right:0}#content .biGeoKpis>div:nth-child(-n+2){border-bottom:1px solid #e2e8ef}}

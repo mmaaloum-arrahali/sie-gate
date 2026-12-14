@@ -1,0 +1,16 @@
+.contextUpload,.contextUpload .formGrid{max-width:100%}
+.contextUpload #cxUploadStatus{margin-top:12px;font-size:13px;color:#345681}
+.knowledgeModeSwitch{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.knowledgeModeSwitch .active{background:#234ecb;color:white;border-color:#234ecb}
+.acceptanceStats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:14px 0 24px}
+.acceptanceStats article{padding:15px;border:1px solid #dce3ef;border-radius:12px;background:#fff;display:flex;flex-direction:column;gap:5px}
+.acceptanceStats article small{font-size:12px;color:#556680}.acceptanceStats article b{font-size:27px;color:#10265b}.acceptanceStats article span{font-size:12px;line-height:1.5;color:#5a6981}
+.acceptanceSies{display:grid;gap:8px;margin:12px 0 20px}.acceptanceSies article{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:12px 14px;border:1px solid #e0e5f0;border-radius:10px;background:#fff}
+.acceptanceSies article small{display:block;color:#526580;margin-top:5px;font-size:12px;line-height:1.6}
+.acceptanceFamilies{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin-top:10px}.acceptanceFamily{text-align:left;display:grid;gap:5px;border:1px solid #dbe2f1;background:#fff;padding:12px;border-radius:10px;cursor:pointer;color:#183261}.acceptanceFamily span{font-size:12px;color:#5c6c85}.acceptanceFamily em{font-size:11px;color:#2d59c5;font-style:normal}
+.relatedActors{border:1px solid #dbe4f1;border-radius:11px;padding:12px;margin:14px 0;background:#f8faff}.relatedActors summary{font-size:14px;font-weight:700;cursor:pointer}.relatedActors p{font-size:12px;color:#556780}.relatedActorLinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.referenceHint{background:#f4f7fd;padding:9px;border-radius:8px;color:#516587}
+.qualityDoneList{margin-top:16px;padding:10px;border:1px solid #e2e8f2;border-radius:10px}.qualityDoneList summary{cursor:pointer}
+[hidden]{display:none!important}
+@media(max-width:720px){.acceptanceSies article{align-items:stretch;flex-direction:column}.acceptanceStats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.regionMini{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;border:1px solid #dae4f4;background:#f7faff;border-radius:12px;padding:12px 14px;margin:14px 0}.regionMini div{display:grid;gap:5px}.regionMini small{font-size:12px;line-height:1.5;color:#576784}.regionMini em{font-size:11px;font-style:normal;color:#74839b}

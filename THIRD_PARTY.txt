@@ -1,0 +1,6 @@
+Composant embarqué : pypdf 5.9.0
+Licence : BSD-3-Clause
+Usage : extraction locale de la couche texte des PDF.
+Projet : https://pypdf.readthedocs.io/
+
+Les composants OCR (PyMuPDF / RapidOCR) ne sont pas embarqués dans ce ZIP ; outils/ACTIVER_ANALYSE_SCANS.bat peut les installer séparément si l'utilisateur le souhaite.

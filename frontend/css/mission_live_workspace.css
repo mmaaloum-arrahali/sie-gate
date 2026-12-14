@@ -1,0 +1,235 @@
+/* The real dossier form and its live comparison panel share one workspace. */
+.missionLiveWorkspace{
+  --live-bg:#fff;
+  --live-soft:#f5f8fc;
+  --live-text:#263e57;
+  --live-muted:#566c83;
+  --live-line:#d7e2ee;
+  --live-accent:#285f9f;
+  --live-exact:#176b63;
+  --live-exact-bg:#eaf7f3;
+  --live-exact-line:#81b8aa;
+  --live-near:#365d8b;
+  --live-near-bg:#edf3fb;
+  --live-near-line:#c0d3e8;
+  --live-sticky-top:84px;
+  display:grid;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);
+  align-items:start;
+  gap:22px;
+  width:100%;
+  max-width:1400px;
+  margin:0 auto;
+  min-width:0;
+}
+.missionLiveWorkspace,.missionLiveWorkspace *{box-sizing:border-box}
+.missionLiveWorkspace>[hidden],.missionLiveWorkspace [hidden]{display:none!important}
+.missionLiveWorkspace>.missionLiveForm{
+  width:100%;
+  max-width:none;
+  min-width:0;
+  margin:0;
+}
+.missionLiveWorkspace .missionFormSection{padding:20px;margin-bottom:16px}
+.missionLiveWorkspace .missionFormSection>header{margin-bottom:16px}
+.missionLiveWorkspace .missionBriefGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+.missionLiveWorkspace .missionBriefGrid>.field{grid-column:auto}
+.missionLiveWorkspace .missionBriefGrid :is(input,select){font-size:12px}
+.missionLiveWorkspace .missionFormSection :is(.field>small,.missionFileField small,.missionComparisonYear>small){font-size:11.5px}
+.missionLiveWorkspace .missionIntentChoices{gap:10px}
+.missionLiveWorkspace .missionIntentChoices button{min-height:100px;padding:13px}
+.missionLiveWorkspace .missionIntentChoices button[aria-pressed=true]{padding:12px}
+.missionLiveWorkspace .missionIntentChoices strong{font-size:13px}
+.missionLiveWorkspace .missionSubmit{gap:10px;margin-top:12px}
+.missionLiveWorkspace .missionSubmit>p{flex-basis:200px}
+.missionLiveWorkspace .missionLiveCompanion{
+  position:sticky;
+  top:var(--live-sticky-top);
+  align-self:start;
+  min-width:0;
+  max-width:100%;
+  max-height:calc(100vh - var(--live-sticky-top) - 16px);
+  max-height:calc(100dvh - var(--live-sticky-top) - 16px);
+  overflow-y:auto;
+  overflow-x:hidden;
+  scrollbar-gutter:stable;
+  scrollbar-width:thin;
+  scrollbar-color:#8ea7c0 transparent;
+  padding:18px 14px 16px 18px;
+  border:1px solid var(--live-line);
+  border-radius:13px;
+  background:var(--live-bg);
+  color:var(--live-text);
+  scroll-margin-top:var(--live-sticky-top);
+  scroll-padding-block:12px;
+}
+.missionLiveCompanion:focus-visible{outline:3px solid var(--live-accent);outline-offset:3px}
+.missionLiveCompanion::-webkit-scrollbar{width:8px}
+.missionLiveCompanion::-webkit-scrollbar-thumb{border:2px solid var(--live-bg);border-radius:8px;background:#8ea7c0}
+.missionLiveCompanion :is(.localLearningPanel,.missionComparison,[data-local-results],[data-mission-comparables]){min-width:0;max-width:100%}
+.missionLiveCompanion .localLearningPanel{margin:0;padding:0;border:0;background:transparent;box-shadow:none}
+.missionLiveCompanion .missionComparisonHeading{align-items:flex-start;gap:10px;margin:0 0 13px}
+.missionLiveCompanion .missionStepBadge{width:30px;height:30px;flex-basis:30px;border-radius:8px;font-size:17px}
+.missionLiveCompanion .missionComparisonHeading h2{margin:0 0 4px;font-size:16px;line-height:1.4;color:var(--live-text);overflow-wrap:anywhere}
+.missionLiveCompanion .missionComparisonHeading p{font-size:12px;line-height:1.55;color:var(--live-muted)}
+.missionLiveCompanion .missionComparisonAxes{gap:6px;margin-bottom:14px}
+.missionLiveCompanion .missionComparisonAxes button{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:start;
+  align-content:start;
+  gap:5px;
+  min-height:69px;
+  padding:9px 8px;
+  border:1px solid var(--live-line);
+  border-radius:8px;
+  background:var(--live-soft);
+  color:var(--live-text);
+}
+.missionLiveCompanion .missionComparisonAxes button>i{display:none}
+.missionLiveCompanion .missionComparisonAxes button>span{min-width:0}
+.missionLiveCompanion .missionComparisonAxes strong{font-size:11.5px;line-height:1.45;overflow-wrap:anywhere}
+.missionLiveCompanion .missionComparisonAxes small{display:block;font-size:11.5px;line-height:1.4;margin-top:4px;color:var(--live-muted)}
+.missionLiveCompanion .missionComparisonAxes button>b{font-size:17px;line-height:1.2;color:var(--live-accent);font-variant-numeric:tabular-nums}
+.missionLiveCompanion .missionComparisonAxes button[aria-pressed=true]{padding:8px 7px;border:2px solid var(--live-accent);background:var(--live-near-bg)}
+.missionLiveCompanion .missionComparisonPrompt{padding:18px 13px;color:var(--live-muted);background:var(--live-soft);border-color:var(--live-line)}
+.missionLiveCompanion .missionComparisonPrompt p{margin-bottom:0}
+.missionLiveCompanion .localComparables.comparableExplorer{margin:0;font-size:12px}
+.missionLiveCompanion .localComparables.comparableExplorer .comparableHeader{gap:8px;margin-bottom:10px}
+.missionLiveCompanion .comparableExplorer .comparableHeader>div{flex:1 1 170px}
+.missionLiveCompanion .comparableExplorer .comparableHeader p{font-size:11.5px;margin-top:2px}
+.missionLiveCompanion .comparableExplorer .comparableHeader>button{min-height:32px;padding:5px 8px;font-size:11.5px;flex-shrink:1}
+.missionLiveCompanion .comparableExplorer .comparableFilterChips{gap:5px;margin-bottom:9px}
+.missionLiveCompanion .comparableExplorer .comparableFilterChips>span{padding:3px 6px;border-radius:5px}
+.missionLiveCompanion .comparableExplorer .comparableFilterChips>span>b{font-size:11.5px}
+.missionLiveCompanion .comparableExplorer .comparableMetrics{gap:5px;margin-bottom:12px}
+.missionLiveCompanion .comparableExplorer .comparableMetric{display:block;padding:8px 7px;border-radius:7px;line-height:1.4}
+.missionLiveCompanion .comparableExplorer .comparableMetric>b{display:inline-block;margin-right:4px;font-size:15px}
+.missionLiveCompanion .comparableExplorer .comparableMetric>span{font-size:11.5px;font-weight:500}
+.missionLiveCompanion .comparableExplorer .comparableMetric>small{margin-top:3px;font-size:11.5px}
+.missionLiveCompanion .localComparables.comparableExplorer .comparableGrid{grid-template-columns:minmax(0,1fr);gap:10px}
+.missionLiveCompanion .localComparables.comparableExplorer article.localComparable.comparableCard{gap:9px;padding:12px!important;border-radius:9px;border-top-width:2px}
+.missionLiveCompanion .localComparables.comparableExplorer article.comparableCard>.comparableCardHead{grid-template-columns:30px minmax(0,1fr) auto;gap:8px}
+.missionLiveCompanion .comparableExplorer .comparableAvatar{width:30px;height:30px;flex-basis:30px;border-radius:8px;font-size:11.5px}
+.missionLiveCompanion .localComparables.comparableExplorer button.localEvidenceLink.comparableCompany{font-size:14px;line-height:1.4}
+.missionLiveCompanion .localComparables.comparableExplorer .comparableCardHead>.comparableBadge{grid-column:3;grid-row:1;padding:2px 5px;white-space:normal;text-align:center;font-size:11.5px}
+.missionLiveCompanion .localComparables.comparableExplorer article.comparableCard>.comparableIdentity{gap:5px}
+.missionLiveCompanion .comparableExplorer .comparableIdentity>:is(.comparableLocation,.comparableActivity){display:grid;grid-template-columns:56px minmax(0,1fr);align-items:baseline;gap:7px}
+.missionLiveCompanion .comparableExplorer .comparableIdentity small{font-size:11.5px;line-height:1.5}
+.missionLiveCompanion .comparableExplorer .comparableIdentity b{font-size:11.5px;font-weight:550;line-height:1.5}
+.missionLiveCompanion .comparableRelevance{padding:8px 10px;margin:0;border-radius:7px;background:var(--live-soft);border-color:var(--live-line);color:var(--live-text)}
+.missionLiveCompanion .comparableRelevance>div>b{font-size:17px}
+.missionLiveCompanion .comparableRelevance strong{font-size:11.5px}
+.missionLiveCompanion .comparableRelevance meter{height:7px;margin:5px 0}
+.missionLiveCompanion .comparableRelevance details>summary{padding:2px 0;font-size:11.5px}
+.missionLiveCompanion .comparableRelevance details p{gap:4px 8px;font-size:11.5px}
+.missionLiveCompanion .comparableRelevance .relevanceMethod{color:var(--live-muted);border-color:var(--live-line)}
+.missionLiveCompanion .comparableExplorer .comparableMatches>span{padding:2px 5px;font-size:11.5px}
+.missionLiveCompanion .comparableExplorer .comparableYears{font-size:11.5px}
+.missionLiveCompanion .localComparables.comparableExplorer article.comparableCard>.comparableEvidence{gap:4px;padding-top:8px;margin-top:1px}
+.missionLiveCompanion .comparableExplorer .comparableEvidenceState{padding:2px 6px}
+.missionLiveCompanion .localComparables.comparableExplorer details.comparableDetails>summary{padding:6px 8px}
+.missionLiveCompanion .localComparables.comparableExplorer .comparableCardActions>button{min-height:32px;padding:5px 9px;font-size:11.5px;flex:1 1 140px}
+.missionLiveCompanion .localComparables.comparableExplorer details.comparableMore{margin-top:10px}
+.missionLiveCompanion .localComparables.comparableExplorer details.comparableMore>summary{padding:8px 10px;font-size:11.5px}
+.missionLiveCompanion .comparableExplorer .comparableLimit{padding:8px 9px;font-size:11.5px;gap:7px}
+.missionLiveCompanion .localLearningPanel details.localComparableLearnings{margin-top:13px;padding-top:12px;border-top:1px solid var(--live-line)}
+.missionLiveCompanion .localLearningPanel details.localComparableLearnings>summary{font-size:11.5px;padding:8px 10px;background:var(--live-soft);color:var(--live-accent);border-color:var(--live-line)}
+.missionLiveCompanion .localComparableLearningsBody{padding:10px}
+.missionLiveCompanion .localComparableLearningsBody :is(p,small,span,summary,button){font-size:11.5px;line-height:1.55;overflow-wrap:anywhere}
+.missionLiveCompanion .rejectionMotifsCompact :is(.rejectionMotifsCounts>span,.rejectionMotifsAxis,.rejectionMotifsExpand,.rejectionMotifsMethod,.rejectionMotifsEmpty,.rejectionMotifsGroup>h4 span,.rejectionMotifObservation small,.rejectionMotifObservation p,.rejectionMotifReferences,.rejectionMotifActions a,.rejectionMotifActions button){font-size:11.5px;line-height:1.5}
+.missionLiveCompanion :is(.rejectionMotifsEmpty,.rejectionMotifsMethod){font-size:11.5px;line-height:1.5}
+.missionLiveCompanion :is(.rejectionMotifsEmpty,.rejectionMotifsMethod){color:var(--live-muted)}
+
+/* Factual affinity is visually separate from document and proof status. */
+.missionLiveCompanion .localComparables.comparableExplorer article.comparableCard>.comparableAffinity{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.missionLiveCompanion .comparableAffinityItem{
+  display:grid;
+  align-content:start;
+  gap:3px;
+  min-width:0;
+  padding:7px 8px;
+  border:1px solid var(--live-line);
+  border-left-width:3px;
+  border-radius:6px;
+  background:var(--live-soft);
+  color:var(--live-muted);
+  font-size:11.5px;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+.missionLiveCompanion .comparableAffinityItem :is(span,small,strong,b){font-size:11.5px;line-height:1.5;color:inherit}
+.missionLiveCompanion .comparableAffinityItem strong{font-weight:650}
+.missionLiveCompanion :is(.comparableAffinityItem,.comparableMatches>span)[data-affinity=exact]{background:var(--live-exact-bg);border-color:var(--live-exact-line);color:var(--live-exact);font-weight:650}
+.missionLiveCompanion :is(.comparableAffinityItem,.comparableMatches>span)[data-affinity=near]{background:var(--live-near-bg);border-color:var(--live-near-line);color:var(--live-near)}
+.missionLiveCompanion :is(.comparableAffinityItem,.comparableMatches>span)[data-affinity=different]{border-style:dashed;background:var(--live-soft);color:var(--live-muted)}
+.missionLiveCompanion :is(.comparableAffinityItem,.comparableMatches>span)[data-affinity=missing]{background:var(--live-bg);color:var(--live-muted)}
+.missionLiveJump{display:none}
+
+html[data-theme=dark] .missionLiveWorkspace{
+  --live-bg:#19293d;
+  --live-soft:#1e3047;
+  --live-text:#deebfa;
+  --live-muted:#b1c4dc;
+  --live-line:#405873;
+  --live-accent:#a9cbff;
+  --live-exact:#a4e5d6;
+  --live-exact-bg:#203d3d;
+  --live-exact-line:#669b91;
+  --live-near:#c3d9fa;
+  --live-near-bg:#243c5e;
+  --live-near-line:#58799f;
+}
+html[data-theme=dark] .missionLiveCompanion.themeSurface{background:var(--live-bg)!important;border-color:var(--live-line)!important}
+html[data-theme=dark] .missionLiveCompanion :is(.missionComparisonAxes button,.missionComparisonPrompt,.comparableRelevance).themeSurface{background:var(--live-soft)!important;border-color:var(--live-line)!important}
+html[data-theme=dark] .missionLiveCompanion .missionComparisonAxes button[aria-pressed=true]{background:var(--live-near-bg)!important;border-color:var(--live-accent)!important}
+html[data-theme=dark] .missionLiveCompanion :is(.missionComparisonHeading h2,.missionComparisonAxes strong,.comparableRelevance strong,.comparableRelevance>div>b).themeText{color:var(--live-text)!important}
+html[data-theme=dark] .missionLiveCompanion :is(.missionComparisonHeading p,.missionComparisonAxes small,.comparableRelevance .relevanceMethod).themeText{color:var(--live-muted)!important}
+html[data-theme=dark] .missionLiveCompanion .comparableAffinityItem.themeSurface{background:var(--live-soft)!important;border-color:var(--live-line)!important}
+html[data-theme=dark] .missionLiveCompanion :is(.comparableAffinityItem,.comparableMatches>span)[data-affinity=exact]{background:var(--live-exact-bg)!important;border-color:var(--live-exact-line)!important;color:var(--live-exact)!important}
+html[data-theme=dark] .missionLiveCompanion :is(.comparableAffinityItem,.comparableMatches>span)[data-affinity=near]{background:var(--live-near-bg)!important;border-color:var(--live-near-line)!important;color:var(--live-near)!important}
+html[data-theme=dark] .missionLiveCompanion .comparableAffinityItem :is(span,small,strong,b).themeText{color:inherit!important}
+
+@media(min-width:1600px){.missionLiveWorkspace{gap:26px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media(max-width:1150px){
+  .missionLiveWorkspace{grid-template-columns:minmax(0,1fr);max-width:960px;gap:16px}
+  .missionLiveWorkspace .missionLiveCompanion{position:static;max-height:none;overflow:visible;scrollbar-gutter:auto;padding:18px;border-radius:12px}
+  .missionLiveWorkspace .missionBriefGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .missionLiveJump{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;max-width:100%;margin:0 0 14px;padding:7px 11px;border:1px solid var(--live-near-line,#c0d3e8);border-radius:7px;background:var(--live-near-bg,#edf3fb);color:var(--live-accent,#285f9f);font:inherit;font-size:12px;font-weight:600;text-decoration:none;white-space:normal;cursor:pointer}
+  .missionLiveJump:focus-visible{outline:3px solid var(--live-accent,#285f9f);outline-offset:3px}
+  html[data-theme=dark] .missionLiveJump{background:#243c5e!important;border-color:#58799f!important;color:#c3d9fa!important}
+}
+@media(max-width:600px){
+  .missionLiveWorkspace{gap:13px}
+  .missionLiveWorkspace .missionFormSection{padding:17px 14px}
+  .missionLiveWorkspace .missionBriefGrid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .missionLiveWorkspace .missionIntentChoices{grid-template-columns:minmax(0,1fr)}
+  .missionLiveWorkspace .missionIntentChoices button{min-height:78px}
+  .missionLiveWorkspace .missionLiveCompanion{padding:15px 11px}
+  .missionLiveCompanion .missionComparisonAxes button{min-height:75px;grid-template-columns:minmax(0,1fr);padding:8px 6px;gap:4px}
+  .missionLiveCompanion .missionComparisonAxes button[aria-pressed=true]{padding:7px 5px}
+  .missionLiveCompanion .missionComparisonAxes small{display:none}
+  .missionLiveCompanion .missionComparisonAxes button>b{font-size:17px}
+  .missionLiveCompanion .comparableExplorer .comparableHeader>div{flex-basis:100%}
+  .missionLiveCompanion .comparableExplorer .comparableHeader>button{width:100%;min-height:38px}
+  .missionLiveCompanion .comparableExplorer .comparableMetric>b{display:block;margin:0 0 2px}
+  .missionLiveCompanion .comparableExplorer .comparableMetric>small{line-height:1.4}
+  .missionLiveCompanion .localComparables.comparableExplorer article.localComparable.comparableCard{padding:10px!important}
+  .missionLiveCompanion .localComparables.comparableExplorer article.comparableCard>.comparableCardHead{grid-template-columns:28px minmax(0,1fr)}
+  .missionLiveCompanion .localComparables.comparableExplorer .comparableCardHead>.comparableBadge{grid-column:2;grid-row:auto;justify-self:start}
+  .missionLiveCompanion .localComparables.comparableExplorer .comparableCardActions>button{min-height:38px}
+}
+@media(max-width:380px){
+  .missionLiveCompanion .comparableExplorer .comparableMetrics{grid-template-columns:minmax(0,1fr)}
+  .missionLiveCompanion .comparableExplorer .comparableMetric{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 7px}
+  .missionLiveCompanion .comparableExplorer .comparableMetric>b{margin:0}
+  .missionLiveCompanion .comparableExplorer .comparableMetric>small{grid-column:2}
+  .missionLiveCompanion .localComparables.comparableExplorer article.comparableCard>.comparableAffinity{grid-template-columns:minmax(0,1fr)}
+}
+@media print{
+  .missionLiveWorkspace{display:block;max-width:none}
+  .missionLiveWorkspace .missionLiveCompanion{position:static;max-height:none;overflow:visible;margin-top:20px}
+  .missionLiveJump{display:none}
+}
+
+.missionLiveWorkspace.is-complete{display:none}

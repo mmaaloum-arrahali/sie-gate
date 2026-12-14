@@ -1,0 +1,32 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const read=name=>fs.readFileSync(path.join(__dirname,'../frontend/js',name),'utf8');
+let html='';
+const context={API:{profile:()=>({role:'manager'})},console,state:{biFilters:{},biLens:'territories'},document:{addEventListener(){}},IPBox:{extend(){}},esc:x=>String(x??''),fmt:String,$:()=>({set innerHTML(v){html=v}})};
+context.window=context;
+vm.createContext(context);vm.runInContext(read('bi.js'),context);
+for(const name of ['pageHead','biFiltersHtml','biScopeSummary','biKpis','biDetailedNumbers','biVisualSummary','biSmartRules','biQualification','biPostureTable','sieLookupPanel'])context[name]=()=>'';
+context.biIntegratedMap=()=>'<div data-test="map"></div>';
+context.biMilestoneTimeline=()=>'<div data-test="journeys"></div>';
+const payload={families:[{family_id:'A'}],kpis:{tracked:100}};
+context.renderBIBody(payload);
+assert.ok(html.indexOf('biLensNav')<html.indexOf('data-test="map"'),'Analysis choices precede the long territory content');
+assert.ok(html.includes('data-lens="journeys"'),'Milestones have a direct analysis entry');
+context.state.biLens='decisions';context.renderBIBody(payload);
+assert.ok(html.includes('sgAnnualHost'));
+assert.ok(!html.includes('data-test="map"'),'Decisions do not require traversing the map first');
+context.state.biLens='journeys';context.renderBIBody(payload);
+assert.ok(html.includes('data-test="journeys"'));
+assert.ok(!html.includes('data-test="map"'));
+const filters=context.biFiltersHtml; // Primary filters are tested using the real renderer below.
+vm.runInContext(read('bi.js'),context);
+const filterHtml=context.biFiltersHtml({filter_options:{years:['2023']}});
+assert.ok(filterHtml.indexOf('data-bi-filter="year"')<filterHtml.indexOf('biMoreFilters'),'Fiscal year is immediately accessible');
+assert.equal((filterHtml.match(/data-bi-filter="year"/g)||[]).length,1,'The fiscal-year filter is not duplicated');
+
+const c={console,state:{worklist:Array.from({length:31},(_,i)=>({family_id:String(i),company:'Dossier '+i,years:['2023']}))},localStorage:{getItem(){return null}},document:{addEventListener(){}},esc:String,IPBox:{extend(name,impl){c[name]=impl}},applyTransverseFilters:x=>x,portfolioGroupedHtml:()=>'',badge:x=>x,currentStatusLabel:()=>'',moneyCompact:String,$:()=>({set innerHTML(v){html=v}})};c.window=c;
+vm.createContext(c);vm.runInContext(read('ux_v2.js'),c);c.refreshCaseList();
+assert.equal((html.match(/class="casePagination/g)||[]).length,2,'Paging is accessible above and below the long list');
+assert.ok(html.indexOf('casePagination')<html.indexOf('caseTableShell'));
+assert.ok(html.includes('1–30 sur 31'));
+c.state.casePage=1;c.refreshCaseList();assert.ok(html.includes('31–31 sur 31'));
+console.log('UI workspace: analysis ordering, dedicated milestones, accessible year, upper/lower pagination OK');

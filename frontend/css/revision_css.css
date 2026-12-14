@@ -1,0 +1,21 @@
+
+/* Connected actor dossier/document workflows */
+.actorQuickAccess{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin:14px 0 18px;padding:16px;border:1px solid #c7d9f6;border-radius:12px;background:#f1f6ff}
+.actorQuickAccess>div{flex:1;min-width:210px;display:flex;flex-direction:column;gap:5px}
+.actorQuickAccess b{font-size:14px}.actorQuickAccess small{color:#566b8c;font-size:12px}
+#actorDossierAccess,#actorDocumentAccess{scroll-margin-top:16px}
+.dossierSectionActions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.govFilters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end;margin:14px 0;padding:14px;background:#f4f7fd;border:1px solid #dce4f0;border-radius:12px}
+.govFilters label{display:flex;flex-direction:column;gap:5px;color:#314462;font-weight:600;font-size:12px}
+.govFilters select,.govFilters input{height:37px;width:100%;border:1px solid #cdd9e7;background:#fff;border-radius:7px;padding:5px 9px;color:#172a43;font:inherit;font-weight:400;font-size:13px}
+.govFilters .btn{height:37px}.govResultSummary{padding:9px 2px 14px;color:#526680;font-size:13px}
+.govIssueScope{display:block;margin:5px 0;color:#667892}.govPagination{display:flex;justify-content:center;align-items:center;gap:16px;margin:15px 0 8px}.govPagination span{color:#50647f;font-size:13px}
+.actorDossier,.actorDocument{transition:border-color .15s,background .15s}
+.actorDossier:hover,.actorDocument:hover{background:#eef4ff;border-color:#7ba4ee}
+@media(max-width:720px){.actorQuickAccess{align-items:stretch}.actorQuickAccess>div{flex:1 1 100%}.govFilters{grid-template-columns:1fr 1fr}.govFilters label:first-child{grid-column:1/-1}}
+
+.actorDossierActions{display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left}
+.actorDossierActions>div:first-child{display:flex;flex-direction:column;gap:5px;min-width:0}
+.actorDossierButtons{display:flex;align-items:center;gap:7px;flex-wrap:wrap;flex-shrink:0}
+.actorDossierActions .btn{font-size:12px}
+@media(max-width:680px){.actorDossierActions{flex-direction:column;align-items:stretch}.actorDossierButtons{justify-content:flex-start}}

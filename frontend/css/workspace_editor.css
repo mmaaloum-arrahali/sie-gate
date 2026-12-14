@@ -1,0 +1,24 @@
+.editorNotice{border:1px solid #c8d9f0;background:#f2f7fe;color:#2c4773;border-radius:12px;margin:12px 0;padding:12px 16px;font-size:13px}
+.editorDialog{max-width:1000px}.editorSection{border:1px solid #d9e3f2;border-radius:12px;padding:16px;margin:18px 0;background:#fff}
+.editorSectionHeader{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;gap:12px}.editorSectionHeader h3{margin:0}
+.editorYearList{display:grid;gap:7px}.editorYear{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #edf1f7;padding:10px 0}
+.editorYear small,.editorNote small{display:block;color:#6b7d93;font-size:12px;margin:4px 0}.editorNote{background:#f8fafd;border:1px solid #e4eaf4;padding:12px;margin:8px 0;border-radius:9px}.editorNote p{white-space:pre-wrap;line-height:1.5}.editorActions{display:flex;flex-wrap:wrap;gap:8px}
+.editorMatchHint{grid-column:1/-1;font-size:12px;line-height:1.5;color:#516681;margin-top:5px}.importFileRow .editorMatchHint b{color:#274f89}
+@media(max-width:750px){.editorYear,.editorSectionHeader{align-items:flex-start;flex-direction:column}}
+.digibotManaged{padding:14px 16px;margin:15px 0;border:1px solid #b8c9e8;background:#f6f9ff;border-radius:12px}.digibotManaged small{display:block;max-width:680px;color:#60748c;margin-top:6px;line-height:1.5}.digibotManagedButtons{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}.digibotManagedStatus{font-size:12px}
+.editorNotesPreview{display:flex;flex-direction:column;gap:5px;margin-top:9px;font-size:12px}.editorNotesPreview>div{padding-top:5px;border-top:1px solid #dde7f8}.editorNotesPreview small{color:#617897}
+/* Editing is attached to the real dossier data, not duplicated in the identity header. */
+.inlineFinanceEdit{display:block!important;width:max-content;margin-top:8px;font-size:12px!important}
+.caseCommentWorkspace{background:var(--surface,#fff);border:1px solid #d9e3f2;border-radius:14px;padding:16px 18px;margin:16px 0}
+.caseCommentHead{display:flex;justify-content:space-between;gap:14px;align-items:center;margin-bottom:12px}
+.caseCommentHead h3{margin:0;font-size:16px}
+.caseCommentHead p{color:#60718a;margin:4px 0 0;font-size:12px}
+.caseCommentEntries{display:grid;gap:8px}
+.caseCommentItem{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;background:#f8faff;border:1px solid #e3eaf5;border-radius:9px}
+.caseCommentItem>div{flex:1;min-width:0}
+.caseCommentItem b{font-size:12px}
+.caseCommentItem p{font-size:13px;white-space:pre-wrap;line-height:1.5;margin:5px 0 0;overflow-wrap:anywhere}
+.caseCommentItem small{color:#687d96;display:block;margin-top:5px}
+.caseCommentItem button{flex-shrink:0}
+.familyWorkspace .dossierSectionActions{display:flex;gap:7px;flex-wrap:wrap}
+@media(max-width:720px){.caseCommentItem{flex-wrap:wrap}.caseCommentHead{align-items:flex-start;flex-direction:column}}

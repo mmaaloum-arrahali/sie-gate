@@ -1,0 +1,27 @@
+(function(root){
+ 'use strict';
+ if(!root.IPBox)return;
+ const E=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function mount(){
+  if(state.view!=='import'||API.profile().role!=='admin'||document.querySelector('.trackerSync'))return;
+  const host=document.querySelector('#dataQualityPanel');if(!host)return;
+  host.insertAdjacentHTML('afterend',`<section class="trackerSync"><header><div><h2>Mettre à jour les suivis</h2><p>Déposez la dernière version ONELAW ou LEYTON. Vérifiez les changements avant de les appliquer.</p></div><span class="badge">Administration</span></header><label class="trackerDrop"><b>Glisser le classeur ici ou choisir un fichier</b><input type="file" accept=".xlsx,.xlsm" data-tracker-file><span data-tracker-name>Un classeur à la fois</span></label><div class="formActions"><button type="button" class="btn secondary" data-tracker-preview disabled>Analyser les changements</button><button type="button" class="btn" data-tracker-apply disabled>Appliquer cette mise à jour</button></div><p data-tracker-status role="status" aria-live="polite"></p><div data-tracker-report></div><details><summary>Historique des synchronisations</summary><div data-tracker-history>Chargement…</div></details></section>`);
+  const panel=document.querySelector('.trackerSync'),input=panel.querySelector('input'),preview=panel.querySelector('[data-tracker-preview]'),apply=panel.querySelector('[data-tracker-apply]'),status=panel.querySelector('[data-tracker-status]'),report=panel.querySelector('[data-tracker-report]');
+  let file=null,plan=null,busy=false,serial=0;
+  function choose(files){if(busy)return;serial++;file=files.length===1?files[0]:null;plan=null;report.innerHTML='';apply.disabled=true;preview.disabled=!file;status.textContent=files.length>1?'Choisissez un seul classeur.':'';panel.querySelector('[data-tracker-name]').textContent=file?.name||'Un classeur à la fois'}
+  input.onchange=()=>choose([...input.files]);
+  const zone=panel.querySelector('.trackerDrop');zone.ondragover=e=>{e.preventDefault();zone.classList.add('dragover')};zone.ondragleave=()=>zone.classList.remove('dragover');zone.ondrop=e=>{e.preventDefault();zone.classList.remove('dragover');choose([...e.dataTransfer.files])};
+  async function history(){try{const data=await API.call('/api/trackers/status',{cacheTtl:0});if(panel.isConnected)panel.querySelector('[data-tracker-history]').innerHTML=data.files.map(f=>`<p><b>${E(f.filename)}</b> · ${Number(f.record_count)} lignes · ${E(f.imported_at)} UTC</p>`).join('')||'<p>Aucune synchronisation réalisée depuis cet espace.</p>'}catch(e){if(panel.isConnected)panel.querySelector('[data-tracker-history]').textContent=e.message}}
+  async function run(commit){if(!file||busy||commit&&!plan?.can_apply)return;const token=++serial;busy=true;input.disabled=preview.disabled=apply.disabled=true;status.textContent=commit?'Application et recalcul des vues…':'Comparaison de la nouvelle version…';
+   try{const data=new FormData();data.append('file',file,file.name);if(commit)data.append('token',plan.token);const result=await API.call('/api/trackers/'+(commit?'apply':'preview'),{method:'POST',body:data,timeout:120000});if(token!==serial||!panel.isConnected)return;plan=result;
+    const labels={added:'Ajouts',updated:'Modifications',unchanged:'Inchangés',conflicts:'Conflits',retained:'Lignes absentes conservées'};
+    report.innerHTML=`<div class="trackerCounts">${Object.entries(labels).map(([key,label])=>`<div><b>${Number(result.summary[key])}</b><span>${label}</span></div>`).join('')}</div><p>Les corrections des consultants et les pièces restent conservées. Les lignes absentes ne sont pas supprimées.</p><details><summary>Examiner les lignes (${result.rows.length})</summary>${result.rows.slice(0,100).map(x=>`<article><b>${E(x.company)} · ${E(x.year)}</b><span>${E(labels[x.action])} · ${E(x.source)} · ligne ${Number(x.line)}${x.changes.length?' · '+E(x.changes.join(', ')):''}</span>${x.action==='unchanged'?'':`<details><summary>Voir les valeurs</summary><dl>${(x.action==='added'?Object.keys(x.after||{}).filter(k=>x.after[k]):x.changes).map(k=>`<dt>${E(k)}</dt><dd>${x.before?.[k]?`<del>${E(x.before[k])}</del> → `:''}<strong>${E(x.after?.[k]||'(vide)')}</strong></dd>`).join('')}</dl></details>`}</article>`).join('')}${result.rows.length>100?'<p>100 premières lignes affichées ; les compteurs couvrent tout le fichier.</p>':''}</details>`;
+    status.textContent=commit?'Mise à jour appliquée et historisée.':result.can_apply?'Aperçu prêt. Vous pouvez appliquer cette version.':'Des identités sont ambiguës : corrigez les doublons dans le classeur puis relancez l’analyse.';
+    if(commit){if(result.financial_refresh)status.textContent+=' '+result.financial_refresh.updated+' montant(s) automatique(s) actualisé(s), '+result.financial_refresh.protected+' arbitrage(s) conservé(s), '+result.financial_refresh.to_review+' point(s) financier(s) à revoir.';plan=null;API.invalidate();state.options=null;root.dispatchEvent(new CustomEvent('ipbox:data-change'));await history()}
+   }catch(e){if(panel.isConnected){status.textContent=e.message;plan=null}}
+   finally{busy=false;if(panel.isConnected){input.disabled=false;preview.disabled=!file;apply.disabled=!plan?.can_apply}}
+  }
+  preview.onclick=()=>void run(false);apply.onclick=()=>void run(true);void history();
+ }
+ root.IPBox.extend('renderImport',async function(next,...args){const result=await next(...args);mount();return result},{id:'tracker_sync',mode:'around'});
+})(window);

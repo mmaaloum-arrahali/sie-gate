@@ -1,0 +1,164 @@
+/* Progressive entry shared by the RPC and CF / DIC journeys. */
+.localLearningPanel.guidedJourney{
+  --guided-bg:#fff;
+  --guided-surface:#f7f9fc;
+  --guided-border:#d9e3ee;
+  --guided-text:#243d59;
+  --guided-muted:#586f88;
+  --guided-accent:#315f9b;
+  --guided-selected:#edf4ff;
+  --guided-selected-border:#7c9fcf;
+  --guided-success:#24715d;
+  --guided-success-bg:#eef8f3;
+  box-sizing:border-box;
+  min-width:0;
+  margin:0 0 18px;
+  padding:20px;
+  border:1px solid var(--guided-border);
+  border-radius:14px;
+  background:var(--guided-bg);
+  color:var(--guided-text);
+  font-size:13px;
+  line-height:1.55;
+  box-shadow:0 3px 14px #27456806;
+}
+.guidedJourney *{box-sizing:border-box;min-width:0}
+.guidedJourney[hidden],.guidedJourney [hidden],.rpcPreparation [hidden]{display:none!important}
+.guidedJourney :is(p,small,label,button,input,select,summary){font-size:12px;line-height:1.55}
+.guidedJourney :is(p,small){color:var(--guided-muted)}
+.guidedJourney p{margin:5px 0 0}
+.guidedJourney small{display:block;font-size:11.5px}
+.guidedJourney .guidedHeading{display:flex;align-items:flex-start;gap:11px;margin:0}
+.guidedJourney .guidedHeading h2{margin:0;line-height:1.45;color:var(--guided-text)}
+.guidedJourney .guidedHeading p{max-width:76ch;margin-top:4px}
+.guidedJourney .guidedStepNumber{
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px;
+  width:28px;height:28px;margin-top:1px;border-radius:9px;
+  background:var(--guided-selected);color:var(--guided-accent);font-size:12px;font-weight:750;
+}
+.guidedJourney .guidedProgress{
+  display:flex;align-items:center;flex-wrap:wrap;gap:6px 0;
+  margin:15px 0 18px;padding:0;list-style:none;
+  color:var(--guided-muted);font-size:11.5px;line-height:1.5;
+}
+.guidedJourney .guidedProgress li{display:flex;align-items:center;gap:8px;font-size:11.5px}
+.guidedJourney .guidedProgress li+li::before{content:'›';margin:0 9px;color:var(--guided-muted);font-size:15px;font-weight:400}
+.guidedJourney .guidedProgress :is([aria-current="step"],.active){color:var(--guided-accent);font-weight:700}
+.guidedJourney .guidedEntryChoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 16px}
+.guidedJourney button.guidedEntryCard{
+  position:relative;display:grid;grid-template-columns:34px minmax(0,1fr);gap:3px 11px;
+  align-content:start;width:100%;min-height:118px;margin:0;padding:15px;
+  border:1px solid var(--guided-border);border-radius:11px;
+  background:var(--guided-bg);color:var(--guided-text);text-align:left;font-family:inherit;
+  cursor:pointer;box-shadow:none;transition:border-color .15s ease,background-color .15s ease,box-shadow .15s ease;
+}
+.guidedJourney .guidedEntryCard>.guidedEntryIcon{
+  grid-column:1;grid-row:1/4;display:flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:10px;
+  background:var(--guided-surface);color:var(--guided-accent);font-size:19px;line-height:1;
+}
+.guidedJourney .guidedEntryCard>:is(strong,span:not(.guidedEntryIcon),small){grid-column:2;overflow-wrap:anywhere}
+.guidedJourney .guidedEntryCard>strong{padding-right:13px;color:var(--guided-text);font-size:14px;font-weight:700;line-height:1.5}
+.guidedJourney .guidedEntryCard>span:not(.guidedEntryIcon){color:var(--guided-muted);font-size:12px}
+.guidedJourney .guidedEntryCard>small{margin-top:4px;color:var(--guided-accent);font-size:11.5px;font-weight:600}
+.guidedJourney .guidedEntryCard:hover{border-color:var(--guided-selected-border);box-shadow:0 2px 9px #315f9b0b}
+.guidedJourney .guidedEntryCard[aria-pressed="true"]{border-color:var(--guided-selected-border);background:var(--guided-selected);box-shadow:inset 0 0 0 1px var(--guided-selected-border)}
+.guidedJourney .guidedEntryCard[aria-pressed="true"]::after{content:'✓';position:absolute;right:13px;top:14px;color:var(--guided-accent);font-size:13px;font-weight:750;line-height:1.5}
+.guidedJourney .guidedEntryCard[aria-pressed="true"]>.guidedEntryIcon{background:var(--guided-bg)}
+.guidedJourney .guidedCriteria{display:grid;gap:12px}
+.guidedJourney .guidedCriterion{padding:15px;border:1px solid var(--guided-border);border-radius:10px;background:var(--guided-surface)}
+.guidedJourney .guidedCriterion h3{margin:0;color:var(--guided-text);font-size:13px;font-weight:700;line-height:1.5}
+.guidedJourney .guidedCriterion>p{margin:3px 0 11px}
+.guidedJourney .guidedSecondary{background:var(--guided-bg);border-style:dashed}
+.guidedJourney .localGeographyFields{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:11px 0 0}
+.guidedJourney .localActivityFields{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:11px 0 0}
+.guidedJourney :is(.localGeographyFields,.localActivityFields) label{display:grid;gap:5px;margin:0;color:var(--guided-muted);font-size:12px}
+.guidedJourney :is(.localGeographyFields,.localActivityFields) label>span{color:var(--guided-muted);font-size:12px;font-weight:600}
+.guidedJourney :is(.localGeographyFields,.localActivityFields) :is(input,select){
+  width:100%;max-width:100%;min-height:39px;margin:0;padding:8px 10px;
+  border:1px solid var(--guided-border);border-radius:7px;
+  background:var(--guided-bg);color:var(--guided-text);font:inherit;font-size:12px;
+}
+.guidedJourney :is(input,select):disabled{opacity:.65;cursor:not-allowed}
+.guidedJourney .localActivityFields>small{grid-column:1/-1;margin:0}
+.guidedJourney .localActivityFields>small:empty{display:none}
+.guidedJourney .guidedCrossToggle{display:flex;align-items:flex-start;gap:8px;width:fit-content;margin:1px 0;color:var(--guided-muted);font-size:12px;cursor:pointer}
+.guidedJourney .guidedCrossToggle input{flex:0 0 16px;width:16px;height:16px;min-height:0;margin:2px 0 0;padding:0;accent-color:var(--guided-accent);cursor:pointer}
+.guidedJourney .guidedCriteriaStatus{margin:12px 0 0;padding:9px 11px;border:1px solid var(--guided-border);border-radius:8px;background:var(--guided-surface);color:var(--guided-muted);font-size:12px;overflow-wrap:anywhere}
+.guidedJourney[data-ready="true"] .guidedCriteriaStatus{background:var(--guided-success-bg);border-color:#b9d9cb;color:var(--guided-success)}
+.guidedJourney .guidedEmptyPrompt{margin:0;padding:13px 15px;border:1px dashed var(--guided-border);border-radius:9px;background:var(--guided-surface);color:var(--guided-muted);font-size:12px}
+.localLearningPanel .localResultNotice{display:block;padding:16px;margin:12px 0;border:1px solid var(--guided-border,#c5d3e6);border-radius:10px;background:var(--guided-surface,#f5f8fd);color:var(--guided-text,#233c59);font-size:13px;line-height:1.65}
+.localLearningPanel .localResultNotice>strong{display:block;font-size:14px;color:inherit}
+.localLearningPanel .localResultNotice p{margin:7px 0;font-size:13px;color:inherit;overflow-wrap:anywhere}
+.localLearningPanel .localResultNotice ol{margin:9px 0;padding-left:22px;font-size:13px;color:inherit}
+.localLearningPanel .localResultNotice button{min-height:38px;margin-top:6px;white-space:normal}
+html[data-theme="dark"] .localLearningPanel .localResultNotice{background:#1d2e44!important;border-color:#3b506d!important;color:#dce7f6!important}
+html[data-theme="dark"] .localLearningPanel .localResultNotice :is(strong,p,ol,li,b){color:#dce7f6!important}
+.guidedJourney .guidedContinuation{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:14px}
+.guidedJourney .guidedContinuation>p{flex:1 1 230px;margin:0}
+.guidedJourney .guidedContinuation button{min-height:39px;margin:0;font-size:12px;font-weight:600}
+.guidedJourney button:disabled{opacity:.5;cursor:not-allowed;box-shadow:none}
+.guidedJourney :is(button,input,select,summary):focus-visible{outline:3px solid var(--guided-selected-border);outline-offset:3px}
+.guidedJourney>.localLearningControls{margin:15px 0 12px;padding-top:14px;border-top:1px solid var(--guided-border)}
+.guidedJourney :is(.localLearningControls,.localComparables) :is(p,small,button,select){font-size:12px}
+.guidedJourney .localComparables{margin:17px 0 12px}
+.guidedJourney .localComparables h3{font-size:14px;line-height:1.5}
+.guidedJourney .localComparable{padding:11px 0!important}
+.guidedJourney .localComparableActions{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:8px}
+.guidedJourney .localComparableActions button{min-height:33px;font-size:12px}
+.ihHub[data-exploration-ready="false"]>:not(.rpcPreparation):not(.missionFrame){display:none}
+
+html[data-theme="dark"] .localLearningPanel.guidedJourney{
+  --guided-bg:#19273a;
+  --guided-surface:#1d2e44;
+  --guided-border:#3b506d;
+  --guided-text:#dce7f6;
+  --guided-muted:#adc0d9;
+  --guided-accent:#b4d0ff;
+  --guided-selected:#243d60;
+  --guided-selected-border:#779bd0;
+  --guided-success:#a8dec6;
+  --guided-success-bg:#1b3b35;
+  background:var(--guided-bg);border-color:var(--guided-border);color:var(--guided-text);box-shadow:none;
+}
+/* The legacy theme adapter marks light surfaces; retain the journey's states. */
+html[data-theme="dark"] .guidedJourney :is(.guidedEntryCard,.guidedSecondary).themeSurface{background:var(--guided-bg)!important;border-color:var(--guided-border)!important}
+html[data-theme="dark"] .guidedJourney :is(.guidedCriterion,.guidedCriteriaStatus,.guidedEmptyPrompt,.guidedEntryIcon,.guidedStepNumber).themeSurface{background:var(--guided-surface)!important;border-color:var(--guided-border)!important}
+html[data-theme="dark"] .guidedJourney .guidedEntryCard[aria-pressed="true"]{background:var(--guided-selected)!important;border-color:var(--guided-selected-border)!important}
+html[data-theme="dark"] .guidedJourney .guidedEntryCard[aria-pressed="true"]>.guidedEntryIcon{background:var(--guided-bg)!important}
+html[data-theme="dark"] .guidedJourney[data-ready="true"] .guidedCriteriaStatus{background:var(--guided-success-bg)!important;border-color:#3c6a5b!important;color:var(--guided-success)!important}
+html[data-theme="dark"] .guidedJourney :is(.guidedStepNumber,.guidedEntryIcon,.guidedEntryCard>small).themeText{color:var(--guided-accent)!important}
+html[data-theme="dark"] .guidedJourney .guidedProgress :is([aria-current="step"],.active){color:var(--guided-accent)!important}
+html[data-theme="dark"] #content .guidedJourney .guidedEntryCard>small{color:var(--guided-accent)}
+html[data-theme="dark"] .guidedJourney .guidedCriterion h3{color:var(--guided-text)}
+html[data-theme="dark"] .guidedJourney :is(.guidedEntryCard>span:not(.guidedEntryIcon),.guidedCriterion>p,.guidedCrossToggle){color:var(--guided-muted)}
+
+@media(max-width:720px){
+  .localLearningPanel.guidedJourney{padding:16px;margin-bottom:15px;border-radius:12px}
+  .guidedJourney .guidedEntryChoices{gap:9px}
+  .guidedJourney button.guidedEntryCard{grid-template-columns:28px minmax(0,1fr);gap:4px 9px;padding:12px;min-height:124px}
+  .guidedJourney .guidedEntryCard>.guidedEntryIcon{width:28px;height:28px;border-radius:8px;font-size:17px}
+  .guidedJourney .guidedEntryCard>strong{font-size:13px}
+  .guidedJourney .guidedEntryCard[aria-pressed="true"]::after{right:9px;top:11px}
+  .guidedJourney .guidedCriterion{padding:12px}
+  .guidedJourney .localGeographyFields{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guidedJourney .localGeographyFields>label:last-of-type{grid-column:1/-1}
+}
+@media(max-width:480px){
+  .localLearningPanel.guidedJourney{padding:14px}
+  .guidedJourney .guidedHeading{gap:9px}
+  .guidedJourney .guidedProgress{margin:13px 0 15px}
+  .guidedJourney .guidedProgress li{gap:4px}
+  .guidedJourney .guidedProgress li+li::before{margin:0 7px}
+  .guidedJourney .guidedEntryChoices{grid-template-columns:minmax(0,1fr)}
+  .guidedJourney button.guidedEntryCard{grid-template-columns:32px minmax(0,1fr);min-height:0;padding:12px}
+  .guidedJourney .guidedEntryCard>.guidedEntryIcon{width:32px;height:32px}
+  .guidedJourney .guidedEntryCard>small{margin-top:2px}
+  .guidedJourney :is(.localGeographyFields,.localActivityFields){grid-template-columns:minmax(0,1fr)}
+  .guidedJourney .localGeographyFields>label:last-of-type{grid-column:auto}
+  .guidedJourney .guidedContinuation{align-items:stretch;gap:9px}
+  .guidedJourney .guidedContinuation button{width:100%;justify-content:center}
+  .guidedJourney .localComparableActions{align-items:stretch}
+  .guidedJourney .localComparableActions button{flex:1 1 140px;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){.guidedJourney button.guidedEntryCard{transition:none}}

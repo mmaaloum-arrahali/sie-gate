@@ -1,0 +1,24 @@
+/* Audit: a persistent scope and explicit indicator definitions. */
+.biScopeBar{position:sticky;top:68px;z-index:15;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 16px;background:#fff;border:1px solid #b4c8e5;box-shadow:0 4px 12px #17233a12;padding:12px 15px;max-width:100%;color:#243d60}
+.biScopeHeadline{min-width:0;display:flex;gap:3px 14px;flex-wrap:wrap;align-items:baseline}
+.biScopeHeadline>b{font-size:14px}.biScopeHeadline>span{font-size:12px}.biScopeHeadline>small{display:block;flex-basis:100%;font-size:11px}
+.biScopeChips{grid-column:1/-1;display:flex;gap:5px;overflow-x:auto;max-width:100%;padding:2px 0}
+.biScopeChip{flex-shrink:0;max-width:100%;white-space:normal;text-align:left}
+.biScopeDates{grid-column:1;display:flex;gap:4px 18px;flex-wrap:wrap;font-size:11px;color:#475970}
+.biScopeBar>.biScopeIntegrity{grid-column:2;grid-row:1;font-size:11px;align-self:start}
+.biScopeBar .biLocalDecisionScope{grid-column:1/-1;margin:2px 0 0;font-size:11px;color:#365178;line-height:1.4}
+button.biKpi{font:inherit;text-align:left;width:100%;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start}
+.biKpi .biIndicatorBase{font-size:11px;color:#40536e;margin-top:6px}.biKpi .biIndicatorAction{font-size:11px;color:#1f4e9a;margin-top:auto;padding-top:5px;text-decoration:underline}
+.biIndicatorDefinitions{margin:8px 0 14px;padding:9px 13px;border:1px solid #d4dfed;background:#fff;border-radius:10px;font-size:12px}
+.biIndicatorDefinitions summary{cursor:pointer;color:#294a77;font-weight:700;min-height:24px}
+.biIndicatorDefinitions dl{margin:8px 0}.biIndicatorDefinitions dl>div{display:grid;grid-template-columns:135px minmax(0,1fr);gap:10px;padding:6px 0;border-top:1px solid #e6ebf2}
+.biIndicatorDefinitions dt{font-weight:700}.biIndicatorDefinitions dd{margin:0;line-height:1.5;color:#40536e}
+.sgMetric small{display:block;font-size:11px;line-height:1.4;color:#3f5675;margin-top:5px;font-weight:400;white-space:normal}
+.biScopeBar button:focus-visible,.biKpi:focus-visible,.sgMetric:focus-visible,.biIndicatorDefinitions summary:focus-visible{outline:3px solid #205bb7;outline-offset:3px}
+@media(max-width:760px){
+ .biScopeBar{top:68px;display:block;padding:9px 10px;max-height:44vh;overflow:auto;scrollbar-width:thin}
+ .biScopeHeadline{display:flex;gap:2px 8px}.biScopeHeadline>b{font-size:12px}.biScopeHeadline>span{font-size:11px}.biScopeHeadline>small{display:none}
+ .biScopeChips{margin-top:3px}.biScopeBar>.biScopeIntegrity{display:none}
+ .biScopeDates{display:block;font-size:10px}.biScopeDates span{display:block}.biScopeBar .biLocalDecisionScope{font-size:10px}
+ .biIndicatorDefinitions dl>div{grid-template-columns:1fr;gap:2px}.biKpi .biIndicatorBase{overflow-wrap:anywhere}
+}

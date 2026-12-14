@@ -1,0 +1,64 @@
+.workspaceThemeToggle{display:flex;align-items:center;justify-content:center;flex:0 0 34px;width:34px;min-height:36px;border:1px solid #dce5f3;border-radius:9px;background:#fff;color:#57759e;font:20px/1 var(--sg-font);cursor:pointer}.workspaceThemeToggle:focus-visible{outline:3px solid #89aade;outline-offset:3px}
+html[data-theme=dark]{color-scheme:dark;--bg:#101a29;--panel:#19273a;--card:#19273a;--text:#dce7f6;--muted:#a5b7ce;--line:#31425b;--soft:#213149;--blue:#89aef0;--shadow:0 6px 22px #0002;background:#101a29}
+html[data-theme=dark] body,html[data-theme=dark] .main,html[data-theme=dark] .content,html[data-theme=dark] .shell{background:var(--bg);color:var(--text)}
+html[data-theme=dark] :is(.sidebar,.topbar,.card,.section,.modalPanel,.missionFormSection,.workspaceExplorer,.workspaceMetric,.workspaceOverview,.workspaceDocumentation,.workspaceAdmin,.consultantPanel,.consultantCaseHeader,.documentLibraryCard,.dossierDetails,.processThreadCard,.moduleSupplement,.moduleSourceRecords,.processNavigator,.rpcPreparation,.missionSIE,.ihHub,.ihSection,.ihEvidence,.ihGovernance,.sgLearning,.sgMatrixTable,.biActorDirectory,.biGeoPanel,.biMapDirectory,.biFinancialDeepDive,.analysisAdvanced,.biMilestonePanel,.learningCompare,.ihAnnualMatrix,.annualTrustView,.missionPortfolio,.moduleDecisionTools,.moduleQualityActions,.localLearningPanel,.consultantResponsibility){background:var(--panel);color:var(--text);border-color:var(--line);box-shadow:none}
+html[data-theme=dark] .sidebar :is(.brand strong,.nav,.connectedShortcuts button,.localState,.localState strong),html[data-theme=dark] .brand>div>span{color:var(--muted)}
+html[data-theme=dark] .sidebar .nav.active,html[data-theme=dark] .sidebar .nav:hover,html[data-theme=dark] .connectedShortcuts button.selected,html[data-theme=dark] .connectedShortcuts button:hover{background:#243957;color:#b7d0ff;border-color:#35577d}
+html[data-theme=dark] :is(.searchBox,.connectedCommandButton,.workspaceThemeToggle,.profileBtn,.helpBtn,.iconBtn,.missionSwitcher>summary,.missionSwitcher>div){background:#1b2b42;color:var(--text);border-color:var(--line)}
+html[data-theme=dark] :is(input,select,textarea){background:#142238!important;color:#dce7f6!important;border-color:#405673!important;caret-color:#c7dbff}html[data-theme=dark] input::placeholder,html[data-theme=dark] textarea::placeholder{color:#9eafc6;opacity:1}
+html[data-theme=dark] #content :is(h1,h2,h3,h4,b,strong),html[data-theme=dark] :is(.workspaceSectionTitle h2,.workspaceExplorer h2,.workspaceInsights h2){color:var(--text)}
+html[data-theme=dark] #content :is(p,small,.muted,.tiny,.eyebrow,.field>span,.ihField>span,.workspaceRowIdentity>span,.workspaceRowIdentity>small,.workspaceMetric>span:not(.workspaceMetricIcon),.workspaceExplorerHead p,.workspaceResultsBar p,.workspaceLocalNote,.workspaceOverview header>span,.workspaceDocumentation p,.missionCardBody>span,.workspaceFilters label>span,.workspaceWelcome p){color:var(--muted)}
+html[data-theme=dark] :is(.btn.secondary,.btn.ghost,.textBtn,.workspaceTextBtn,.workspaceCompany,.workspaceNext,.workspaceListFooter button,.connectedDossierActions button,.connectedReturn,.moduleJump,.ihTextAction,.ihClear,.missionSwitchItem){background:#21344d;color:#b6d0fa;border-color:#3b526f}
+html[data-theme=dark] :is(.btn:not(.secondary):not(.ghost),.nav.active,.consultantTabs button.active,.ihModes button.active,.biLensNav button.active,.atlasTabs button[aria-selected=true]){background:#3d63a8;color:#fff;border-color:#557dc4}
+html[data-theme=dark] :is(.missionCard.control,.missionCard.learning,.missionCard.support,.homeFocus,.homeInsight,.ihHero){background:linear-gradient(130deg,#1c3049,#19273a);color:var(--text);border-color:#3a5273}
+html[data-theme=dark] .missionCardBody>em,html[data-theme=dark] .missionCard.support .missionCardBody>em{color:#a9c8fa}
+html[data-theme=dark] :is(.workspaceMetricIcon,.missionIcon,.workspaceMetric.teal .workspaceMetricIcon,.workspaceMetric.amber .workspaceMetricIcon,.workspaceMetric.slate .workspaceMetricIcon){background:#253b57;color:#c2d9ff;border-color:#3b536f}
+html[data-theme=dark] :is(.workspaceRow,.workspaceResultsBar,.workspaceListFooter,.workspaceQueues,.connectedDossierActions,.workspaceOverview,.workspaceDocumentation,.modulePaneHeader,.consultantIdentityStrip,.consultantTabs,.biLensNav,.biFilters,.biMoreFilters,.biFilterPanel,.ihFilters,.ihModes,.atlasOverview,.atlasLaneHeader,.ihStats article,.sgHeading,.sgMatrixTwin article,.annualTrustView table td,.ihAnnualMatrix td,.biTable td,.biTable th,.sgMatrixTable th,.sgMatrixTable td){background-color:var(--panel);border-color:var(--line);color:var(--text)}
+html[data-theme=dark] :is(.workspaceQueues button,.workspaceLaneChart button,.workspaceMulti,.missionFrame,.missionHome,.atlasTabs button,.atlasStep,.biLensNav button,.consultantTabs button,.ihModes button,.ihPath button,.ihField,.biFilterTitle){color:#afc4e4}
+html[data-theme=dark] :is(.workspaceQueues button[aria-pressed=true],.workspaceQueues button:hover,.workspaceQueues button>span,.workspaceBadges span,.softTag,.badge,.pill,.motifChip,.workspaceLane,.workspaceLane.CF,.workspaceLane.RPC,.workspaceLane.TA,.workspaceLane.DIC){background:#293e5a;color:#d5e4fb;border-color:#3d5575}
+html[data-theme=dark] .workspaceProof.ready{color:#9bdbbf}html[data-theme=dark] .workspaceProof.missing,html[data-theme=dark] .workspacePriority{color:#e2bf88}
+html[data-theme=dark] :is(.workspaceLaneChart i,.workspaceMetricBar,.atlasStepBar,.workspaceDonut::before){background:#24344b}html[data-theme=dark] .workspaceDonut{background:conic-gradient(#78a997 var(--coverage),#2b3b51 0)}html[data-theme=dark] .workspaceDonut>b{color:#b9e3d3}
+html[data-theme=dark] :is(.biMapCanvas,.biMapCard,.biLayeredMap,.biNationalCityList,.biMapTooltip,.biEntityPreview,.biEntityLocation,.biUnlocatedInset,.biScopePreview,.biGeoPanel,.biLayerControls){background:#142238;color:var(--text);border-color:#3b506d}html[data-theme=dark] .biMapCanvas svg text{fill:#c7d8ef}html[data-theme=dark] .biMapCanvas :is(.biCityLabel,.biEntityLabel){stroke:#17263a}
+html[data-theme=dark] :is(.hmCorner,.hmHead,.hmRegion){background:#1c2d44;color:#b8cae2}html[data-theme=dark] .hmCell{color:#d9e6f8;border-color:#344a67;background:#24374f}html[data-theme=dark] .hmCell.hm1{background:#2a4363}html[data-theme=dark] .hmCell.hm2{background:#365986}html[data-theme=dark] .hmCell.hm3{background:#4670a6}html[data-theme=dark] .hmCell.hm4{background:#527fc1}
+html[data-theme=dark] :is(.connectedPalette,.digibotAssistant,.assistantHeader,.assistantComposer,.connectedPalette footer){background:#17263a;color:var(--text);border-color:#354a68}
+html[data-theme=dark] :is(.assistantScope,.assistantMessage>p,.assistantComposer>div,.assistantBrief textarea,.assistantActions button,.assistantSuggestions button,.assistantHeader button,.assistantBrief button,.assistantBrief a,.connectedPaletteResults button>i,.digibotLauncher){background:#20324b;color:#c7d9f4;border-color:#395374}
+html[data-theme=dark] .assistantMessage.user>p{background:#294774;color:#dfebff}html[data-theme=dark] .assistantMessage.stale>p{background:#1b2a3e;color:#a6b6ce}
+html[data-theme=dark] :is(.assistantHeader h2,.assistantScope>strong,.assistantEmpty h3,.connectedPaletteResults b){color:#dce8fa}html[data-theme=dark] :is(.assistantHeader p,.assistantScope>span,.assistantScope p,.assistantScope small,.assistantMessage>small,.assistantEmpty p,.assistantComposer label,.assistantComposer>small,.assistantBrief,.assistantBrief>p,.connectedPalette small,.connectedPalette footer,.connectedPalette label>b,.assistantNotice){color:#a9bdd9}
+html[data-theme=dark] .connectedPaletteResults>button{color:#d3e2f8}html[data-theme=dark] .connectedPaletteResults>button:hover,html[data-theme=dark] .connectedPaletteResults>button:focus-visible{background:#283f60}
+html[data-theme=dark] :is(.infoBanner,.warningBanner,.successBanner,.missionImportContext,.processDocumentScope,.digibotReadyStrip,.localAiPanel,.aiConnection,.aiNoFinding,.aiFinding,.aiResultSummary,.ocrReadingQuality,.ocrFieldSources,.workspaceIntakeResult,.atlasDossierList,.matrixDossierDetails,.documentResearchPanel){background:#1d3048;color:#c3d5ef;border-color:#3a5575}
+html[data-theme=dark] :is(dialog,.modalPanel) :is(h1,h2,h3,h4,b,strong){color:#dce8fa}html[data-theme=dark] :is(dialog,.modalPanel) :is(p,small,label){color:#b1c1d8}html[data-theme=dark] .pdfViewer,html[data-theme=dark] .digibotDocumentView iframe{background:#fff}
+html[data-theme=dark] :is(.localLearningControls label,.documentResearchPanel label,.consultantResponsibility>span,.atlasDossierList label,.matrixDossierDetails label){color:#b2c6e3}
+html[data-theme=dark] .themeSurface{background:var(--panel)!important;border-color:var(--line)!important}html[data-theme=dark] .themeText{color:var(--text)!important}html[data-theme=dark] .workspaceDonut::before{background:var(--panel)}html[data-theme=dark] .workspaceDonut>b{color:#b9e3d3!important}
+@media(max-width:600px){.workspaceThemeToggle{flex-basis:30px;width:30px;min-height:32px;font-size:18px}.topbar{gap:6px}}
+/* The geographic SVG has its own palette, including the actual label halos. */
+html[data-theme=dark] .biLayeredMap .biGeographicMap{background:linear-gradient(145deg,#122033,#192c43);border-color:#3c526c}
+html[data-theme=dark] .biLayeredMap .biGeographicMap .frRegion path{stroke:#7890ac;stroke-width:1.25}
+html[data-theme=dark] .biLayeredMap .biGeographicMap .bi-l0 path{fill:#1b2c40}
+html[data-theme=dark] .biLayeredMap .biGeographicMap .bi-l1 path{fill:#233e59}
+html[data-theme=dark] .biLayeredMap .biGeographicMap .bi-l2 path{fill:#2c4e70}
+html[data-theme=dark] .biLayeredMap .biGeographicMap .bi-l3 path{fill:#365e86}
+html[data-theme=dark] .biLayeredMap .biGeographicMap .bi-l4 path{fill:#416e9a}
+html[data-theme=dark] .biLayeredMap:has([data-action="bi-map-back-france"]) .biGeographicMap .frRegion path{fill:#284562;stroke:#90a8c2}
+html[data-theme=dark] .biLayeredMap .biGeographicMap .frRegion:hover path,html[data-theme=dark] .biLayeredMap .biGeographicMap .frRegion:focus-visible path{fill:#4679aa;stroke:#c1dcfa;stroke-width:2}
+html[data-theme=dark] .biLayeredMap .biEntityMarker{--entity:#d0e5ff}
+html[data-theme=dark] .biLayeredMap .biEntityMarker[data-entity-kind=sie]{--entity:#7fe2ce}
+html[data-theme=dark] .biLayeredMap .biEntityMarker[data-entity-kind=control]{--entity:#ffd09a}
+html[data-theme=dark] .biLayeredMap .biEntityMarker[data-entity-kind=tribunal]{--entity:#dac1ff}
+html[data-theme=dark] .biMapCanvas .biEntityMarker .biEntityName{fill:var(--entity);stroke:#122033;paint-order:stroke;stroke-linejoin:round}
+html[data-theme=dark] .biMapCanvas .biRegionName{fill:#e3efff;stroke:#122033;paint-order:stroke}
+html[data-theme=dark] .biLayeredMap .biEntityMarker>circle:not(.biEntityHit),html[data-theme=dark] .biLayeredMap .biEntityMarker>rect,html[data-theme=dark] .biLayeredMap .biEntityMarker>path{stroke:#122033}
+html[data-theme=dark] .biLayeredMap .biEntityMarker[data-location-basis=region]>path{fill:#283749;stroke:#ffd09a}
+html[data-theme=dark] .biMapCanvas :is(.biEntityLeader,.biAnchorLeader){stroke:#a5bedb}
+html[data-theme=dark] .biMapCanvas .biDependencyLine{stroke:#adc5e2}
+html[data-theme=dark] .biMapCanvas .biDirectionCoverageLine{stroke:#eebd82}
+html[data-theme=dark] .biLayeredMap :is(.biMapLayerChoice,.biUnlocatedMarker){background:#1b2e46;color:#dbe9fa;border-color:#405a78}
+html[data-theme=dark] .biLayeredMap .biMapLayerChoice:has(input:checked){background:#29466b;color:#e5efff;border-color:#719bc9}
+html[data-theme=dark] .biLayeredMap :is(.biEntityRow,.biEntityRelation){color:#d5e4f6}
+html[data-theme=dark] .biLayeredMap :is(.biEntityRow:hover,.biEntityRow:focus-visible,.biEntityRow.biEntitySelected){background:#294568;border-color:#648db9}
+html[data-theme=dark] .biLayeredMap :is(.biEntityRow small,.biDirectoryGroup h4,.biDirectoryGroup h4>span,.biMapLocationNote,.biDirectorySearch,.biMapEntityDetail>p,.biMapEntityDetail h4,.biLayerColor,.biDirectionLegend){color:#b1c5de}
+html[data-theme=dark] .biLayeredMap .biUnlocatedDirections{background:#263346;border-color:#b39365;color:#ebcfab}
+html[data-theme=dark] :is(.sgDossierGroup,.trackerSync,.portfolioActivity){background:var(--panel);border-color:var(--line);color:var(--text)}
+html[data-theme=dark] :is(.sgDossierGroup>header,.trackerCounts>div,.trackerDrop){background:#213149;color:var(--text);border-color:var(--line)}
+html[data-theme=dark] .sgAnnualRow{border-color:var(--line)}
+html[data-theme=dark] .biMapCanvas .biMapZoomTools button{background:#243b58;color:#d8e8fc;border-color:#526e91}
+html[data-theme=dark] .biMapCanvas .biMapZoomTools button:disabled{opacity:.45}

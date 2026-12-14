@@ -1,0 +1,80 @@
+.biLayeredMap{min-width:0;color:#243c56}
+.biExecutivePrimary:has(.biLayeredMap){grid-template-columns:minmax(0,1fr)}
+.biLayeredMap .biGeoHeader{gap:12px}
+.biLayerColor{display:flex;align-items:center;gap:8px;font-size:12px;color:#53677e}
+.biLayerColor select{max-width:180px;min-height:34px;border:1px solid #d5dfe9;border-radius:7px;padding:5px 8px;background:#fff;color:#233f5c;font:inherit}
+.biMapLayerBar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:4px 0 14px;border-bottom:1px solid #e2e9f0}
+.biMapLayerBar>span{font-size:12px;color:#53677e;margin-right:3px}
+.biMapLayerChoice{display:flex;align-items:center;gap:7px;min-height:34px;padding:6px 10px;border:1px solid #d6e0eb;border-radius:8px;font-size:12px;cursor:pointer;background:white;box-sizing:border-box}
+.biMapLayerChoice:has(input:checked){background:#f0f6fd;border-color:#90afd7;color:#213f67}
+.biMapLayerChoice input{margin:0;width:14px;height:14px;accent-color:#305b92}
+.biMapLayerChoice:focus-within{outline:2px solid #7da5d8;outline-offset:2px}
+.biLayerSymbol{font-style:normal;line-height:1;font-size:13px;flex-shrink:0;width:14px;text-align:center}
+.biLayerSymbol.city{color:#2c5d9c}.biLayerSymbol.sie{color:#127b76}.biLayerSymbol.control{color:#a66318}.biLayerSymbol.tribunal{color:#7951b0}
+.biMapWorkspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,29%);gap:18px;align-items:start;margin-top:6px}
+.biMapCanvas{min-width:0;position:relative}
+.biLayeredMap .biGeographicMap{padding:0;background:linear-gradient(135deg,#f6f9fd,#edf3f9);border:1px solid #d9e3ef;border-radius:12px;overflow:hidden}
+.biLayeredMap .biGeographicMap>svg{display:block;width:100%;height:490px;margin:0;overflow:hidden}
+.biLayeredMap .biGeographicMap .frRegion path{stroke:#a9bcd2;stroke-width:1.15;stroke-linejoin:round}
+.biLayeredMap .biGeographicMap .bi-l0 path{fill:#f5f7fb}
+.biLayeredMap:has([data-action="bi-map-back-france"]) .biGeographicMap .frRegion path{fill:#e9f0f8;stroke:#a6bed9}
+.biLayeredMap .biGeographicMap .frRegion:hover path,.biLayeredMap .biGeographicMap .frRegion:focus-visible path{fill:#d8e7fa;stroke:#507caf;stroke-width:2}
+.biRegionLabels[hidden]{display:none}
+.biRegionName{font-weight:650;fill:#29445f;stroke:#fff;paint-order:stroke;pointer-events:none;stroke-linejoin:round}
+.biEntityMarker{--entity:#2c5d9c;cursor:pointer;outline:none}
+.biEntityMarker[data-entity-kind=sie]{--entity:#127b76}
+.biEntityMarker[data-entity-kind=control]{--entity:#a66318}
+.biEntityMarker[data-entity-kind=tribunal]{--entity:#7951b0}
+.biLayeredMap .biEntityMarker>circle:not(.biEntityHit),.biEntityMarker>rect,.biEntityMarker>path{fill:var(--entity);stroke:#fff;stroke-width:1.8;vector-effect:non-scaling-stroke}
+.biLayeredMap .biEntityMarker>.biEntityHit{fill:transparent;stroke:transparent;pointer-events:all}
+.biEntityMarker .biEntityName{fill:var(--entity);stroke:#fff;paint-order:stroke;font-weight:650;stroke-linejoin:round;pointer-events:visiblePainted}
+.biEntityLeader,.biAnchorLeader{stroke:#8d9eb4;stroke-width:.65;vector-effect:non-scaling-stroke;pointer-events:none}
+.biAnchorLeader{stroke-dasharray:2 3}
+.biEntityMarker:focus-visible>.biEntityHit,.biEntityMarker:hover>.biEntityHit{stroke:var(--entity);stroke-width:1.5;vector-effect:non-scaling-stroke;fill:#ffffff55}
+.biDependencyLine{stroke:#8c9eb4;stroke-width:1;stroke-dasharray:3 4;opacity:.28;vector-effect:non-scaling-stroke;pointer-events:none}
+.biDependencyLine.biLinkActive{stroke:#315d94;stroke-width:2;opacity:1;stroke-dasharray:none}
+.biDependencyLine.biDirectionCoverageLine{stroke:#a96d27;stroke-width:1.8;stroke-dasharray:4 5;opacity:.7}
+.biDependencyLine.biDirectionCoverageLine.biLinkActive{stroke:#955a13;stroke-width:2.5;stroke-dasharray:4 5;opacity:1}
+.biLayeredMap .biEntityMarker[data-location-basis=region]>path{fill:#fff9ed;stroke:#a66318;stroke-width:2}
+.biDirectionLegend{display:flex;flex-wrap:wrap;gap:8px 18px;padding:10px 0;font-size:11px;color:#6a5c43;line-height:1.5}
+.biDirectionLegend>span{display:inline-flex;align-items:center;gap:7px}
+.biDirectionLegendPoint{font-style:normal;color:#a66318}
+.biDirectionLegendDash{display:inline-block;width:24px;border-top:2px dashed #a66318}
+.biUnlocatedDirections{padding:10px 12px;border:1px dashed #d6bf99;border-radius:9px;background:#fffcf7;font-size:12px;color:#73562e}
+.biUnlocatedDirections>div{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
+.biUnlocatedMarker{display:flex;align-items:center;flex-wrap:wrap;gap:6px;border:1px solid #e0cba9;border-radius:6px;background:#fff;padding:7px 9px;font:inherit;color:#705127;cursor:pointer;max-width:100%;text-align:left}
+.biUnlocatedMarker>span{min-width:0;overflow-wrap:anywhere}.biUnlocatedMarker>i{font-style:normal}.biUnlocatedMarker>small{color:#766a59}
+.biUnlocatedMarker:focus-visible,.biUnlocatedMarker.biEntitySelected{outline:2px solid #b7813a;outline-offset:2px}
+.biEntityLocation{font-size:11px;color:#806234;line-height:1.5}
+.biMapHasFocus .biEntityMarker:not(.biEntityRelated){opacity:.22}
+.biEntitySelected .biEntityName,.biEntityRelated .biEntityName{font-weight:800}
+.biMapLocationNote{font-size:11px;line-height:1.5;color:#62758a;margin:9px 0 0}
+.biMapDirectory{min-width:0;padding-top:6px}
+.biDirectorySearch{display:grid;gap:5px;font-size:12px;color:#53677e}
+.biDirectorySearch input{font:inherit;color:#243c56;border:1px solid #d2deea;border-radius:8px;min-height:36px;max-width:100%;width:100%;padding:7px 10px;box-sizing:border-box}
+.biDirectorySearch input:focus-visible{outline:2px solid #7da5d8;outline-offset:2px}
+.biDirectoryResults{max-height:355px;overflow:auto;overscroll-behavior:contain;margin:10px 0;padding:0 5px 0 0;scrollbar-width:thin}
+.biDirectoryGroup{margin-bottom:12px}
+.biDirectoryGroup h4{display:flex;align-items:center;gap:7px;font-size:12px;color:#425c77;margin:8px 0 5px;font-weight:650}
+.biDirectoryGroup h4>span{margin-left:auto;font-variant-numeric:tabular-nums;color:#62758a}
+.biEntityRow{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;text-align:left;border:1px solid transparent;border-radius:7px;padding:8px;background:transparent;cursor:pointer;color:#2b435e;font:inherit;min-height:37px;box-sizing:border-box}
+.biEntityRow[hidden]{display:none}
+.biEntityRow>span{display:grid;gap:3px;min-width:0}
+.biEntityRow b{font-size:12px;font-weight:550;overflow-wrap:anywhere;line-height:1.4}
+.biEntityRow small{font-size:11px;color:#64768a;overflow-wrap:anywhere;line-height:1.4}
+.biEntityRow em{font-size:12px;font-style:normal;font-variant-numeric:tabular-nums;flex-shrink:0}
+.biEntityRow:hover,.biEntityRow:focus-visible,.biEntityRow.biEntitySelected{background:#edf4fd;border-color:#c1d5ed;outline:none}
+.biDirectoryEmpty{font-size:12px;color:#66788c;padding:5px 8px;line-height:1.5}
+.biMapEntityDetail{border-top:1px solid #dce5ee;padding-top:12px;font-size:12px;line-height:1.5;min-width:0}
+.biMapEntityDetail>p{color:#65778c;margin:5px 0 10px}
+.biEntityDetailHead{display:flex;align-items:flex-start;gap:7px;line-height:1.5}
+.biEntityDetailHead>b{overflow-wrap:anywhere}
+.biEntityDetailHead>span{padding-top:3px}
+.biEntityDetailHead>[data-map-clear-focus]{margin-left:auto;flex-shrink:0;min-width:28px;min-height:28px;padding:2px 6px;line-height:1}
+.biMapEntityDetail h4{font-size:12px;margin:14px 0 6px;color:#526b86}
+.biEntityRelation{display:flex;align-items:flex-start;width:100%;gap:7px;text-align:left;border:0;background:transparent;color:#304e71;font:inherit;font-size:12px;line-height:1.5;padding:6px 0;cursor:pointer}
+.biEntityRelation>span{flex:1;min-width:0;overflow-wrap:anywhere}.biEntityRelation>b{font-weight:550}.biEntityRelation>i{padding-top:3px}
+.biEntityRelation:hover,.biEntityRelation:focus-visible{color:#143b76;text-decoration:underline}
+@media(max-width:1000px){.biMapWorkspace{grid-template-columns:minmax(0,1fr) 220px;gap:12px}.biLayeredMap .biGeographicMap>svg{height:440px}}
+@media(max-width:720px){.biMapWorkspace{grid-template-columns:minmax(0,1fr)}.biLayeredMap .biGeographicMap>svg{height:420px}.biDirectoryResults{max-height:230px}.biMapDirectory{border-top:1px solid #e0e8f0;padding-top:14px}.biMapLayerBar{gap:6px}.biMapLayerChoice{padding:6px 8px}.biLayerColor{flex-wrap:wrap}.biMapLayerBar>.btn{margin-left:0}}
+@media(max-width:380px){.biLayeredMap .biGeographicMap>svg{height:350px}.biMapLayerBar>span{flex-basis:100%}}

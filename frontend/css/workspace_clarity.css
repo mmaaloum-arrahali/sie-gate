@@ -1,0 +1,21 @@
+.compactMore{border:1px solid #d8e1f0;border-radius:12px;margin:12px 0;background:#fff;padding:12px 16px}
+.compactMore>summary{font-weight:700;color:#183660;cursor:pointer;font-size:14px;list-style:revert}
+.compactMore>.section{padding:12px 0;border:0;box-shadow:none;margin:0;background:transparent}
+.compactMore .sectionHead{display:none}
+.compactMore .actorDetailKpis{margin:12px 0 0}
+.compactQuickAccess{margin:14px 0;padding:12px 16px;gap:12px}
+.requestQuestionSection{margin:16px 0;padding:16px;border:1px solid #d8e1f0;border-radius:12px;background:#f9fbff}
+.requestThemeList{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.requestThemeList article,.requestDashboardList article{border:1px solid #d9e5f3;border-radius:10px;background:#fff;padding:12px}
+.requestThemeList p,.requestDashboardList p{line-height:1.5;font-size:13px;white-space:normal;overflow-wrap:anywhere}
+.requestThemeHead{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.requestThemeHead span{font-size:12px;color:#576a86}
+.requestThemeTags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.requestThemeTags span{font-size:12px;padding:5px 9px;border:1px solid #cfdcf5;border-radius:16px;background:#f1f6ff;color:#274e85}
+.requestDashboardList article{margin:8px 0;display:flex;gap:16px;align-items:center;justify-content:space-between}
+.requestDashboardList small{display:block;margin-top:4px;color:#5e7089}
+@media(max-width:700px){.requestThemeList{grid-template-columns:1fr}.requestDashboardList article{display:block}.requestDashboardList button{margin-top:8px}}
+
+.actorReturnToDossier{margin:0 0 12px;align-self:flex-start}
+.questionActionRow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.questionActionRow small{margin-right:4px;color:#61718a}

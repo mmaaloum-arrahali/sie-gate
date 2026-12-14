@@ -1,0 +1,90 @@
+/* Chronologie et connaissances : synthèse d'abord, preuves au clic. */
+.compactTimeline{display:grid;gap:10px;margin:6px 0 16px}
+.compactTimelineIntro{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 12px;border-radius:10px;background:#f2f6fd;color:#23385d}
+.compactTimelineIntro strong{font-size:13px}
+.compactTimelineIntro small{font-size:11px;max-width:64%;color:#617391}
+.compactStepGroup{border:1px solid #dce5f1;background:#fff;border-radius:12px;overflow:hidden}
+.compactStepGroup[open]{border-color:#afc7ef;box-shadow:0 2px 10px rgba(30,60,110,.045)}
+.compactStepGroup>summary{list-style:none;display:flex;gap:12px;align-items:center;min-height:70px;padding:12px 14px;cursor:pointer}
+.compactStepGroup>summary::-webkit-details-marker,.compactKnowledgeCard summary::-webkit-details-marker{display:none}
+.compactStepGroup>summary:hover{background:#f8faff}
+.compactStepMarker{width:24px;height:24px;flex-shrink:0;border-radius:100%;display:flex;align-items:center;justify-content:center;background:#e8f0fc;color:#3159aa;font-weight:800;font-size:11px}
+.compactStepSummary{min-width:0;flex:1}
+.compactStepHeadline{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.compactStepHeadline strong{font-size:13px;color:#122847}
+.compactCount{font-size:11px;color:#3157a8;background:#edf3ff;border-radius:20px;padding:3px 9px}
+.compactStepPeriod{display:block;font-size:11px;color:#61738e;margin-top:4px}
+.compactStepSummary p{font-size:12px;color:#384f6e;margin:4px 0 0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:740px}
+.compactStepTags{display:flex;flex-wrap:wrap;gap:5px;max-width:30%;justify-content:flex-end}
+.compactExpandHint{font-size:11px;color:#3157a8;white-space:nowrap}
+.compactStepGroup[open] .compactExpandHint span{display:inline-block;transform:rotate(180deg)}
+.compactStepOccurrences{border-top:1px solid #e5ebf4;background:#fafcff;padding:2px 13px 9px 50px}
+.compactStepOccurrence{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:14px;align-items:start;padding:13px 0;border-bottom:1px solid #e6ecf4}
+.compactStepOccurrence:last-child{border-bottom:0}
+.compactStepDate{color:#24549e;font-weight:750;font-size:11px;white-space:nowrap}
+.compactStepDescription p{font-size:12px;line-height:1.6;margin:0 0 4px;color:#1b3453;white-space:pre-wrap;overflow-wrap:anywhere}
+.compactStepDescription small{font-size:11px;color:#6a7b94;display:block}
+.compactStepActions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.compactStepActions .btn{font-size:11px}
+.compactStepDocuments{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:8px}
+.compactStepDocuments span{font-size:11px;color:#556783}
+.compactKnowledgeEngine .sectionHead h2{margin-bottom:4px}
+.compactKnowledgeStats{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 13px}
+.compactKnowledgeStats span{font-size:12px;color:#526781;background:#f0f5fd;border-radius:9px;padding:9px 13px}
+.compactKnowledgeStats b{font-size:16px;color:#173e77;margin-right:5px}
+.compactKnowledgeCaution{font-size:12px;background:#f7f9fc;border:1px solid #e5eaf4;border-radius:8px;padding:11px 13px;color:#445571}
+.compactKnowledgeCard{background:#fff;border:1px solid #dce5f2;border-radius:12px;padding:14px 16px;margin:10px 0}
+.compactKnowledgeCardTitle{display:flex;align-items:start;justify-content:space-between;gap:20px}
+.compactKnowledgeCardTitle small{font-size:11px;color:#5c6d86}
+.compactKnowledgeCardTitle h3{font-size:15px!important;margin:4px 0 6px!important;color:#183556}
+.compactKnowledgeCardTitle p{font-size:12px;margin:0;color:#4c6182}
+.compactKnowledgeCardTitle>strong{font-size:18px;color:#183d7d;background:#f1f5fd;border-radius:10px;padding:6px 12px}
+.compactKnowledgeCard>details{margin-top:10px;border-top:1px solid #edf0f7;padding-top:10px}
+.compactKnowledgeCard summary,.compactKnowledgeMore>summary,.compactLearningMore>summary{cursor:pointer;color:#2854a2;font-weight:650;font-size:12px}
+.compactKnowledgeEvidence{display:grid;gap:9px;margin-top:12px}
+.compactKnowledgeEvidence>p{font-size:12px;line-height:1.6;color:#435670}
+.compactKnowledgeSource{padding:10px;border:1px solid #e6ebf4;border-radius:8px;display:grid;gap:5px}
+.compactKnowledgeSource button{justify-self:start}
+.compactKnowledgeSource span,.compactKnowledgeSource small{font-size:11px;color:#6b7b90}
+.compactKnowledgeSource p{margin:0;font-size:12px;color:#2c405b}
+.compactKnowledgeGap{display:flex;align-items:center;gap:10px;font-size:12px;flex-wrap:wrap}
+.compactKnowledgeGap>span{color:#5c6e8a}
+.compactKnowledgeMore{margin-top:12px;padding:12px;border:1px solid #e1e8f4;border-radius:9px}
+.compactFavorable{display:flex;gap:12px;margin:10px 0;align-items:center;font-size:12px}
+.compactKnowledgeDisclaimer{font-size:11px;color:#69788a;margin:15px 0 0}
+.compactLearningMore{margin:14px 0;border:1px solid #dce5f2;border-radius:12px;padding:15px;background:#f8faff}
+.compactLearningMoreContent{padding:15px 0 0}
+.compactLearningMoreContent .section{margin:0 0 16px;background:#fff}
+@media(max-width:900px){.compactStepGroup>summary{flex-wrap:wrap}.compactStepTags{max-width:none;justify-content:flex-start;padding-left:38px}.compactExpandHint{margin-left:auto}.compactTimelineIntro{display:block}.compactTimelineIntro small{display:block;max-width:none;margin-top:5px}.compactStepOccurrences{padding-left:14px}.compactStepOccurrence{grid-template-columns:1fr;gap:5px}.compactStepActions{justify-content:flex-start}.compactStepSummary p{white-space:normal}}
+
+.timelineEvidenceRow,.timelineWarnings,.timelineSourceActions{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px;min-width:0}
+.timelineEvidence{font-size:11px;font-weight:650;line-height:1.45;border:1px solid #d4dfef;border-radius:6px;padding:3px 7px;color:#304966;background:#f2f5f9;overflow-wrap:anywhere}
+.timelineEvidence[data-evidence="document"]{background:#eaf6ee;border-color:#b9d9c3;color:#245c3c}
+.timelineEvidence[data-evidence="human"]{background:#f2edfc;border-color:#d5c6ef;color:#5a3d8b}
+.timelineEvidence[data-evidence="tracking"]{background:#edf3fc;border-color:#c6d8f1;color:#2b5487}
+.timelineEvidence[data-evidence="to_confirm"]{background:#fff5e8;border-color:#edcca0;color:#775013}
+.timelineUncertainty{display:block;font-size:11px;line-height:1.5;color:#784f16;background:#fff7eb;border-left:2px solid #d6a454;padding:3px 7px;overflow-wrap:anywhere}
+.timelineDocumentSource{display:flex;align-items:center;flex-wrap:wrap;gap:7px;min-width:0}
+.timelineDocumentSource>span{overflow-wrap:anywhere}
+.timelineMissingSource{margin-top:7px;color:#785826!important}
+.compactStepDescription,.compactStepActions{min-width:0}
+.compactStepGroup>summary:focus-visible,.compactTimeline button:focus-visible,.compactTimeline a:focus-visible{outline:3px solid #285aca;outline-offset:3px}
+.timelineSourceRecord{display:grid;grid-template-columns:minmax(100px,150px) minmax(0,1fr);gap:8px 16px;font-size:13px;line-height:1.55}
+.timelineSourceRecord dt{font-weight:700;color:#3e5576}.timelineSourceRecord dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;color:#203b5f}
+.timelineSourceCorrection{background:#f5f1fc;border:1px solid #d8ceee;border-radius:8px;padding:12px;margin:15px 0;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:650px){
+ .compactTimeline,.compactStepGroup,.compactStepSummary{min-width:0;max-width:100%}
+ .compactStepGroup>summary{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;padding:12px}
+ .compactStepSummary{grid-column:2}.compactStepMarker{align-self:start}
+ .compactStepTags{grid-column:2;max-width:100%;padding-left:0;justify-content:flex-start}
+ .compactExpandHint{grid-column:2;justify-self:end;margin:0}
+ .compactStepOccurrences{padding:3px 12px 10px}
+ .compactStepOccurrence{gap:8px}
+ .compactStepHeadline strong{overflow-wrap:anywhere}
+ .compactTimeline button,.compactTimeline a{min-height:44px;white-space:normal;text-align:left}
+ .compactStepActions{width:100%;justify-content:flex-start}
+ .compactStepActions .btn{flex:1 1 130px}
+ .timelineSourceActions{display:grid;grid-template-columns:minmax(0,1fr)}
+ .timelineDocumentSource{width:100%}.timelineDocumentSource>span{flex-basis:100%}
+ .timelineSourceRecord{grid-template-columns:minmax(0,1fr);gap:3px}.timelineSourceRecord dd{margin-bottom:8px}
+}

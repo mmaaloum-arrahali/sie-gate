@@ -1,0 +1,19 @@
+/* Fenêtre DigiBot intégrée : aucun proxy ni interception des identifiants. */
+.digibotInlineFrame{margin:12px 0 18px;border:1px solid #c7d8f4;border-radius:14px;overflow:hidden;background:#fff}
+.digibotFrameHead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;background:#f1f5fd}
+.digibotInlineFrame iframe{width:100%;height:520px;display:block;border:0;background:#f8fafc}
+.digibotInlineFrame p{font-size:12px;color:#53637a;padding:10px 14px;margin:0;line-height:1.5}
+.govIssueActions{display:flex;flex-direction:column;align-items:stretch;gap:7px;min-width:145px}
+.anomalyItem.reviewed{opacity:.82}.govShowReviewed{display:inline-flex;align-items:center;gap:7px;margin-right:15px;font-size:12px}
+.govShowReviewed input{width:16px;height:16px}
+@media(max-width:760px){.digibotInlineFrame iframe{height:420px}.govIssueActions{width:100%;flex-direction:row;flex-wrap:wrap}}
+
+.sourceCorrectionDialog{border:1px solid #d8e2f0;border-radius:13px;padding:20px;width:min(690px,94vw);box-shadow:0 24px 60px #0b15322b}
+.sourceCorrectionDialog::backdrop{background:#0b1a3566}
+.sourceCorrectionDialog textarea{display:block;width:100%;margin:15px 0;border:1px solid #b7c9e0;border-radius:8px;padding:10px;font:inherit;font-size:13px}
+.digibotReadyStrip{padding:13px 16px;background:#eff5ff;border:1px solid #d5e3fc;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:14px;margin:12px 0}
+.digibotReadyStrip>div:first-child{display:flex;flex-direction:column;gap:4px}.digibotReadyStrip b{font-size:13px}.digibotReadyStrip small{font-size:12px;color:#5d708b;line-height:1.5}.digibotReadyActions{display:flex;gap:8px;flex-wrap:wrap}
+.digibotPrompt textarea{min-height:125px}.localAiPanel .digibotResponse{min-height:96px}
+@media(max-width:760px){.digibotReadyStrip{align-items:stretch;flex-direction:column}}
+
+.digibotDocumentView{margin:10px 0 16px;padding:7px;border:1px solid #d1dced;border-radius:10px;background:#f1f5fa}.digibotDocumentView iframe{width:100%;height:510px;border:0;border-radius:6px;background:white}

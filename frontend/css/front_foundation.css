@@ -1,0 +1,36 @@
+/* Front consolidation foundation: keyboard usability, explicit failures, scalable tables. */
+.dataReliabilityBanner{position:sticky;top:0;z-index:105;display:flex;align-items:center;gap:14px;padding:12px 16px;background:#fff4df;border:1px solid #e4a734;border-radius:12px;color:#623b05;margin:12px 0}
+.dataReliabilityBanner[hidden]{display:none}
+.dataReliabilityBanner>div{flex:1;min-width:0}
+.dataReliabilityBanner strong{font-size:14px}
+.dataReliabilityBanner p{font-size:12px;line-height:1.45;margin:3px 0 0;overflow-wrap:anywhere}
+.dataReliabilityBanner button{cursor:pointer;background:#fff;border:1px solid #d9a44b;border-radius:8px;padding:8px 12px;color:#573500;font-size:12px}
+.caseOpenLink{background:none;border:0;color:#142c62;padding:2px 0;text-align:left;cursor:pointer;font:inherit;line-height:1.4}
+.caseOpenLink:hover{text-decoration:underline}
+.casePagination{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap;padding:15px 7px;color:#34476b;font-size:13px}
+.casePagination button{background:white;border:1px solid #b7c9e8;color:#193e82;border-radius:8px;padding:8px 12px;font-size:13px;cursor:pointer}
+.casePagination button:disabled{opacity:.45;cursor:default}
+.caseWorkTable td{vertical-align:middle}
+:where(button,a,input,select,textarea,summary,[tabindex="0"]):focus-visible{outline:3px solid #2563eb!important;outline-offset:3px}
+.consultantTabPane[hidden]{display:none!important}
+.caseWorkTable [tabindex="0"]:focus-visible{outline-offset:-2px}
+/* Practical minimum font size for interactive data: override historical microtype only in work views. */
+.caseWorkTable :is(td,td small,td span,td b),.qualityQueueCard :is(small,span,button),.govPagination,.govIssueScope,.actorDossier small{font-size:12px;line-height:1.45}
+@media(max-width:600px){.dataReliabilityBanner{flex-wrap:wrap}.casePagination{justify-content:center}}
+
+.rpcFunnel{margin:14px 0;padding:18px;border:1px solid #cfdbf0;border-radius:14px;background:#fff}
+.rpcFunnelSteps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.rpcFunnelSteps article{display:flex;flex-direction:column;padding:14px;background:#f5f8fd;border-radius:10px;gap:5px}
+.rpcFunnelSteps article small{color:#526688;font-size:12px}
+.rpcFunnelSteps article b{font-size:25px;color:#162b53}
+.rpcFunnelSteps article span{font-size:13px;color:#253b5f}
+.rpcFunnel details{margin-top:10px;font-size:13px}
+@media(max-width:650px){.rpcFunnelSteps{grid-template-columns:1fr}}
+
+/* Orange signals an unresolved/contested amount, not a final adverse court judgment. */
+.biTable .badMoney,.financeTable .badAmount{color:#995414}
+.qualityHeroKpis button{min-width:112px;padding:12px;border:1px solid #c7d5eb;border-radius:12px;background:#fff;text-align:left;color:#263c65;cursor:pointer}
+.qualityHeroKpis button:hover{border-color:#2563eb;background:#f4f8ff}
+.qualityHeroKpis button small{display:block;font-size:12px;color:#425a7b}
+.qualityHeroKpis button b{display:block;margin-top:5px;font-size:23px}
+.qualityFieldSummary button{display:inline-flex;align-items:center;padding:7px 10px;border-radius:999px;background:#fff;border:1px solid #c7d5eb;font-size:12px;color:#263e68;cursor:pointer}

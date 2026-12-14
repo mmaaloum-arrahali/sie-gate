@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>IP Boussole — Digibot</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0f1117; color: #cbd5e1; font: 14px/1.5 'Segoe UI', sans-serif; }
+  main { max-width: 560px; margin: 40px auto; padding: 0 16px; }
+  h1 { font-size: 18px; color: #f1f5f9; margin: 0 0 4px; }
+  p.sub { margin: 0 0 24px; color: #94a3b8; }
+  .row { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+  button { padding: 8px 14px; border-radius: 6px; border: 1px solid #22d3ee; background: transparent; color: #22d3ee; cursor: pointer; font: inherit; }
+  button:disabled { opacity: .5; cursor: default; }
+  #etat { margin-top: 24px; padding: 12px 14px; border-radius: 10px; border: 1px solid #334155; background: #161b26; }
+  .ok { color: #34d399; } .ko { color: #fb5d7a; } .neutre { color: #94a3b8; }
+  small { color: #94a3b8; display: block; margin-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>IP Boussole — Digibot</h1>
+  <p class="sub">Permet à IP Boussole (version web, sur ce poste) d'utiliser Digibot avec ta session Leyton. Rien à configurer.</p>
+
+  <div class="row">
+    <button id="connexion">Se connecter à Digibot</button>
+    <button id="tester">Tester</button>
+  </div>
+
+  <div id="etat"><span class="neutre">État inconnu : « Tester ».</span></div>
+
+  <h2 style="font-size:15px;color:#f1f5f9;margin:32px 0 4px">Dernières erreurs</h2>
+  <p class="sub" style="margin-bottom:8px">Les 20 dernières, sans le contenu des demandes. À me transmettre si Digibot décroche.</p>
+  <div class="row" style="margin-top:0">
+    <button id="journal-maj">Actualiser</button>
+    <button id="journal-copier">Copier</button>
+    <button id="journal-vider">Vider</button>
+  </div>
+  <div id="journal" style="margin-top:12px;font:12px/1.5 Consolas,monospace;white-space:pre-wrap;color:#94a3b8"></div>
+
+  <small>Dans IP Boussole, le bouton « Se connecter à Digibot » (en haut à droite) fait la même chose. Si IP Boussole ne voit pas l'extension, recharge sa page.</small>
+</main>
+<script type="module" src="options.js"></script>
+</body>
+</html>

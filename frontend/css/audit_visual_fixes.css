@@ -1,0 +1,11 @@
+/* Keep source notes legible and allow manager actions to wrap on small screens. */
+.biScopeNeutral,
+.compactTimelineIntro small,
+.compactStepDescription small{color:#52647c}
+
+@media(max-width:760px){
+ .familyPageHeader .consultantCaseTitle{display:grid;grid-template-columns:minmax(0,1fr);max-width:100%}
+ .familyPageHeader .consultantCaseTitle>div{min-width:0;max-width:100%}
+ .familyPageHeader .consultantHeaderActions{flex-wrap:wrap;max-width:100%;min-width:0}
+ .familyPageHeader .consultantHeaderActions>.btn{flex:1 1 130px;min-width:0;max-width:100%;min-height:44px;white-space:normal;overflow-wrap:anywhere}
+}

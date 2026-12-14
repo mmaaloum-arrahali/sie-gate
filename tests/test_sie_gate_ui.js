@@ -1,0 +1,31 @@
+/* Rendering contracts without a browser; does not replace visual acceptance. */
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const context={console,API:{profile:()=>({role: 'manager'})},state:{},document:{addEventListener(){}},IPBox:{extend(){}},esc:x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')};
+vm.createContext(context);
+let source=fs.readFileSync(path.join(__dirname,'../frontend/js/sie_gate_refonte.js'),'utf8');
+source=source.replace(/\}\)\(\);\s*$/, 'globalThis.renderForTest={record,stepForm,dossierCard};})();');
+vm.runInContext(source,context);
+const x={family_id:'a',company:'<script>bad</script>',fiscal_year:'2023',device:'CIR',procedures:['CF'],decision:'en_cours',source_count:0};
+const record=context.renderForTest.record(x);
+assert(!record.includes('<script>'));
+assert(record.includes('&lt;script&gt;'));
+const form=context.renderForTest.stepForm(x,null);
+assert(form.includes('<option value="CF" selected>'));
+assert(!form.includes('<option value="DIC" selected>'));
+const presumed=context.renderForTest.record({...x,decision:'refuse_redresse',decision_basis:'inference_recours_ta_a_confirmer'});
+assert(presumed.includes('Position avant recours · à confirmer'));
+assert(presumed.includes('sgState presumed'));
+const compact=context.renderForTest.dossierCard({family_id:'a',company:'Alpha',records:[{...x,decision:'refuse_redresse',decision_basis:'inference_recours_ta_a_confirmer'}]});
+assert(compact.match(/<summary>(.*?)<\/summary>/)[1].includes('Position avant recours · à confirmer'));
+// Render the real BI structure, substituting only data widgets outside this layout test.
+let html='';context.$=()=>({set innerHTML(v){html=v}});context.fmt=String;context.state.biFilters={};
+vm.runInContext(fs.readFileSync(path.join(__dirname,'../frontend/js/bi.js'),'utf8'),context);
+for(const name of ['pageHead','biFiltersHtml','biScopeSummary','biKpis','biDetailedNumbers','biIntegratedMap','biVisualSummary','biSmartRules','biQualification','biPostureTable','sieLookupPanel'])context[name]=()=>'';
+context.state.biLens='decisions';context.renderBIBody({families:[]});
+assert(html.indexOf('biExecutivePrimary')<html.indexOf('analysisAdvanced'));
+assert(html.includes('id="sgAnnualHost"'));
+assert(!html.includes('Dossiers du périmètre'));
+console.log('9 contrôles de rendu / personnalisation OK');
+const timeline=context.biMilestoneTimeline({milestone_timeline:{method:'Dossiers distincts',lanes:[{type:'DIC',label:'DIC',count:2,stages:[{code:'dic_request',label:'DIC reçue',count:2},{code:'dic_response',label:'Réponse',count:1}]},{type:'CF',label:'CF',count:0,stages:[]}]}});
+assert(timeline.includes('2 dossiers'));assert(timeline.includes('data-bi-stage="dic_response"'));assert(timeline.includes('data-bi-timeline="CF" disabled'));
+console.log('3 contrôles de frise BI OK');

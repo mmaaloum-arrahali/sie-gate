@@ -1,0 +1,4092 @@
+{
+ "version": "NAF2025",
+ "retrieved_at": "2026-11-18",
+ "source_url": "https://www.insee.fr/fr/information/8617910",
+ "divisions": [
+  {
+   "code": "01",
+   "label": "Culture et production animale, chasse et services annexes"
+  },
+  {
+   "code": "02",
+   "label": "Sylviculture et exploitation forestière"
+  },
+  {
+   "code": "03",
+   "label": "Pêche et aquaculture"
+  },
+  {
+   "code": "05",
+   "label": "Extraction de houille et de lignite"
+  },
+  {
+   "code": "06",
+   "label": "Extraction d’hydrocarbures"
+  },
+  {
+   "code": "07",
+   "label": "Extraction de minerais métalliques"
+  },
+  {
+   "code": "08",
+   "label": "Autres industries extractives"
+  },
+  {
+   "code": "09",
+   "label": "Activités de soutien aux industries extractives"
+  },
+  {
+   "code": "10",
+   "label": "Industries alimentaires"
+  },
+  {
+   "code": "11",
+   "label": "Fabrication de boissons"
+  },
+  {
+   "code": "12",
+   "label": "Fabrication de produits à base de tabac"
+  },
+  {
+   "code": "13",
+   "label": "Fabrication de textiles"
+  },
+  {
+   "code": "14",
+   "label": "Industrie de l’habillement"
+  },
+  {
+   "code": "15",
+   "label": "Fabrication de cuir, d’articles en cuir et de produits similaires dans d’autres matières"
+  },
+  {
+   "code": "16",
+   "label": "Travail du bois et fabrication d’articles en bois et en liège, à l’exception des meubles ; fabrication d’articles en vannerie et sparterie"
+  },
+  {
+   "code": "17",
+   "label": "Industrie du papier et du carton"
+  },
+  {
+   "code": "18",
+   "label": "Imprimerie et reproduction d’enregistrements"
+  },
+  {
+   "code": "19",
+   "label": "Cokéfaction et raffinage"
+  },
+  {
+   "code": "20",
+   "label": "Industrie chimique"
+  },
+  {
+   "code": "21",
+   "label": "Industrie pharmaceutique"
+  },
+  {
+   "code": "22",
+   "label": "Fabrication de produits en caoutchouc et en plastique"
+  },
+  {
+   "code": "23",
+   "label": "Fabrication d’autres produits minéraux non métalliques"
+  },
+  {
+   "code": "24",
+   "label": "Métallurgie"
+  },
+  {
+   "code": "25",
+   "label": "Fabrication de produits métalliques, à l’exception des machines et des équipements"
+  },
+  {
+   "code": "26",
+   "label": "Fabrication de produits informatiques, électroniques et optiques"
+  },
+  {
+   "code": "27",
+   "label": "Fabrication d’équipements électriques"
+  },
+  {
+   "code": "28",
+   "label": "Fabrication de machines et équipements n.c.a."
+  },
+  {
+   "code": "29",
+   "label": "Industrie automobile"
+  },
+  {
+   "code": "30",
+   "label": "Fabrication d’autres matériels de transport"
+  },
+  {
+   "code": "31",
+   "label": "Fabrication de meubles"
+  },
+  {
+   "code": "32",
+   "label": "Autres industries manufacturières"
+  },
+  {
+   "code": "33",
+   "label": "Réparation, entretien et installation de machines et d’équipements"
+  },
+  {
+   "code": "35",
+   "label": "Production et distribution d’électricité, de gaz, de vapeur et d’air conditionné"
+  },
+  {
+   "code": "36",
+   "label": "Captage, traitement et distribution d’eau"
+  },
+  {
+   "code": "37",
+   "label": "Collecte et traitement des eaux usées"
+  },
+  {
+   "code": "38",
+   "label": "Collecte, valorisation et élimination des déchets"
+  },
+  {
+   "code": "39",
+   "label": "Activités de dépollution et autres activités de service de gestion des déchets"
+  },
+  {
+   "code": "41",
+   "label": "Construction de bâtiments résidentiels et non résidentiels"
+  },
+  {
+   "code": "42",
+   "label": "Génie civil"
+  },
+  {
+   "code": "43",
+   "label": "Travaux de construction spécialisés"
+  },
+  {
+   "code": "46",
+   "label": "Commerce de gros"
+  },
+  {
+   "code": "47",
+   "label": "Commerce de détail"
+  },
+  {
+   "code": "49",
+   "label": "Transports terrestres et transports par conduites"
+  },
+  {
+   "code": "50",
+   "label": "Transport par eau"
+  },
+  {
+   "code": "51",
+   "label": "Transports aériens"
+  },
+  {
+   "code": "52",
+   "label": "Entreposage et services auxiliaires des transports"
+  },
+  {
+   "code": "53",
+   "label": "Activités de poste et de courrier"
+  },
+  {
+   "code": "55",
+   "label": "Hébergement"
+  },
+  {
+   "code": "56",
+   "label": "Activités de service de restauration"
+  },
+  {
+   "code": "58",
+   "label": "Activités d’édition"
+  },
+  {
+   "code": "59",
+   "label": "Production de films cinématographiques, de vidéos et de programmes de télévision ; enregistrement sonore et édition musicale"
+  },
+  {
+   "code": "60",
+   "label": "Activités de programmation, de diffusion, d’agence de presse et autres activités de distribution de contenu"
+  },
+  {
+   "code": "61",
+   "label": "Télécommunications"
+  },
+  {
+   "code": "62",
+   "label": "Programmation, conseil et autres activités informatiques"
+  },
+  {
+   "code": "63",
+   "label": "Infrastructure informatique, traitement de données et autres activités de service d’information"
+  },
+  {
+   "code": "64",
+   "label": "Activités de services financiers, hors assurance et fonds de pension"
+  },
+  {
+   "code": "65",
+   "label": "Assurance, réassurance et fonds de pension, à l’exclusion de la sécurité sociale obligatoire"
+  },
+  {
+   "code": "66",
+   "label": "Activités auxiliaires d’activités de services financiers et d’assurance"
+  },
+  {
+   "code": "68",
+   "label": "Activités immobilières"
+  },
+  {
+   "code": "69",
+   "label": "Activités juridiques et comptables"
+  },
+  {
+   "code": "70",
+   "label": "Activités des sièges sociaux et conseil de gestion"
+  },
+  {
+   "code": "71",
+   "label": "Activités d’architecture et d’ingénierie ; activités de contrôle et analyses techniques"
+  },
+  {
+   "code": "72",
+   "label": "Recherche et développement scientifique"
+  },
+  {
+   "code": "73",
+   "label": "Activités de publicité, d’études de marché et de relations publiques"
+  },
+  {
+   "code": "74",
+   "label": "Autres activités spécialisées, scientifiques et techniques"
+  },
+  {
+   "code": "75",
+   "label": "Activités vétérinaires"
+  },
+  {
+   "code": "77",
+   "label": "Activités de location et location-bail"
+  },
+  {
+   "code": "78",
+   "label": "Activités liées à l’emploi"
+  },
+  {
+   "code": "79",
+   "label": "Activités d’agence de voyage, de voyagiste, de service de réservation et de services connexes"
+  },
+  {
+   "code": "80",
+   "label": "Activités d’investigation et de sécurité"
+  },
+  {
+   "code": "81",
+   "label": "Activités de services pour les bâtiments et l’aménagement paysager"
+  },
+  {
+   "code": "82",
+   "label": "Activités de service de bureau, de soutien administratif et d’autre soutien aux entreprises"
+  },
+  {
+   "code": "84",
+   "label": "Administration publique et défense ; sécurité sociale obligatoire"
+  },
+  {
+   "code": "85",
+   "label": "Enseignement"
+  },
+  {
+   "code": "86",
+   "label": "Activités pour la santé humaine"
+  },
+  {
+   "code": "87",
+   "label": "Activités de soins en établissement résidentiel"
+  },
+  {
+   "code": "88",
+   "label": "Activités d’action sociale sans hébergement"
+  },
+  {
+   "code": "90",
+   "label": "Activités de création artistique et de spectacle"
+  },
+  {
+   "code": "91",
+   "label": "Bibliothèques, archives, musées et autres activités culturelles"
+  },
+  {
+   "code": "92",
+   "label": "Activités de jeux d’argent et de paris"
+  },
+  {
+   "code": "93",
+   "label": "Activités sportives et activités récréatives et de loisirs"
+  },
+  {
+   "code": "94",
+   "label": "Activités des organisations associatives"
+  },
+  {
+   "code": "95",
+   "label": "Réparation et entretien d’ordinateurs, de biens personnels et domestiques et d’automobiles et motocycles"
+  },
+  {
+   "code": "96",
+   "label": "Activités de services aux personnes"
+  },
+  {
+   "code": "97",
+   "label": "Activités des ménages en tant qu’employeurs de personnel domestique"
+  },
+  {
+   "code": "98",
+   "label": "Activités indifférenciées des ménages en tant que producteurs de biens et services pour usage propre"
+  },
+  {
+   "code": "99",
+   "label": "Activités des organisations et organismes extraterritoriaux"
+  }
+ ],
+ "activities": [
+  {
+   "code": "01.11Y",
+   "label": "Culture de céréales, à l’exception du riz, de légumineuses et de graines oléagineuses",
+   "division": "01"
+  },
+  {
+   "code": "01.12Y",
+   "label": "Culture du riz",
+   "division": "01"
+  },
+  {
+   "code": "01.13Y",
+   "label": "Culture de légumes, de melons, de racines et de tubercules",
+   "division": "01"
+  },
+  {
+   "code": "01.14Y",
+   "label": "Culture de la canne à sucre",
+   "division": "01"
+  },
+  {
+   "code": "01.15Y",
+   "label": "Culture du tabac",
+   "division": "01"
+  },
+  {
+   "code": "01.16Y",
+   "label": "Culture de plantes à fibres",
+   "division": "01"
+  },
+  {
+   "code": "01.19Y",
+   "label": "Autres cultures non permanentes",
+   "division": "01"
+  },
+  {
+   "code": "01.21Y",
+   "label": "Culture de la vigne",
+   "division": "01"
+  },
+  {
+   "code": "01.22Y",
+   "label": "Culture de fruits tropicaux et subtropicaux",
+   "division": "01"
+  },
+  {
+   "code": "01.23Y",
+   "label": "Culture d’agrumes",
+   "division": "01"
+  },
+  {
+   "code": "01.24Y",
+   "label": "Culture de fruits à pépins et à noyau",
+   "division": "01"
+  },
+  {
+   "code": "01.25Y",
+   "label": "Culture d’autres fruits d’arbres ou d’arbustes et de fruits à coque",
+   "division": "01"
+  },
+  {
+   "code": "01.26Y",
+   "label": "Culture de fruits oléagineux",
+   "division": "01"
+  },
+  {
+   "code": "01.27Y",
+   "label": "Culture de plantes à boissons",
+   "division": "01"
+  },
+  {
+   "code": "01.28Y",
+   "label": "Culture de plantes à épices, aromatiques, médicinales et pharmaceutiques",
+   "division": "01"
+  },
+  {
+   "code": "01.29Y",
+   "label": "Autres cultures permanentes",
+   "division": "01"
+  },
+  {
+   "code": "01.30Y",
+   "label": "Reproduction de plantes",
+   "division": "01"
+  },
+  {
+   "code": "01.41Y",
+   "label": "Élevage de vaches laitières",
+   "division": "01"
+  },
+  {
+   "code": "01.42Y",
+   "label": "Élevage d’autres bovins et de buffles",
+   "division": "01"
+  },
+  {
+   "code": "01.43Y",
+   "label": "Élevage de chevaux et d’autres équidés",
+   "division": "01"
+  },
+  {
+   "code": "01.44Y",
+   "label": "Élevage de chameaux et d’autres camélidés",
+   "division": "01"
+  },
+  {
+   "code": "01.45Y",
+   "label": "Élevage d’ovins et de caprins",
+   "division": "01"
+  },
+  {
+   "code": "01.46Y",
+   "label": "Élevage de porcins",
+   "division": "01"
+  },
+  {
+   "code": "01.47Y",
+   "label": "Élevage de volailles",
+   "division": "01"
+  },
+  {
+   "code": "01.48G",
+   "label": "Apiculture",
+   "division": "01"
+  },
+  {
+   "code": "01.48H",
+   "label": "Élevage d'autres animaux destinés à la consommation",
+   "division": "01"
+  },
+  {
+   "code": "01.48J",
+   "label": "Élevage d'animaux de compagnie et d'autres animaux n.c.a.",
+   "division": "01"
+  },
+  {
+   "code": "01.50Y",
+   "label": "Culture et élevage associés",
+   "division": "01"
+  },
+  {
+   "code": "01.61Y",
+   "label": "Activités de soutien aux cultures",
+   "division": "01"
+  },
+  {
+   "code": "01.62Y",
+   "label": "Activités de soutien à la production animale",
+   "division": "01"
+  },
+  {
+   "code": "01.63Y",
+   "label": "Traitement primaire des récoltes et traitement des semences",
+   "division": "01"
+  },
+  {
+   "code": "01.70Y",
+   "label": "Chasse, piégeage et activités de service connexes",
+   "division": "01"
+  },
+  {
+   "code": "02.10Y",
+   "label": "Sylviculture et autres activités forestières",
+   "division": "02"
+  },
+  {
+   "code": "02.20Y",
+   "label": "Exploitation forestière",
+   "division": "02"
+  },
+  {
+   "code": "02.30Y",
+   "label": "Récolte de produits forestiers non ligneux poussant à l’état sauvage",
+   "division": "02"
+  },
+  {
+   "code": "02.40Y",
+   "label": "Activités de soutien à l’exploitation forestière",
+   "division": "02"
+  },
+  {
+   "code": "03.11Y",
+   "label": "Pêche en mer",
+   "division": "03"
+  },
+  {
+   "code": "03.12Y",
+   "label": "Pêche en eau douce",
+   "division": "03"
+  },
+  {
+   "code": "03.21Y",
+   "label": "Aquaculture en mer",
+   "division": "03"
+  },
+  {
+   "code": "03.22Y",
+   "label": "Aquaculture en eau douce",
+   "division": "03"
+  },
+  {
+   "code": "03.30Y",
+   "label": "Activités de soutien à la pêche et l’aquaculture",
+   "division": "03"
+  },
+  {
+   "code": "05.10Y",
+   "label": "Extraction de houille",
+   "division": "05"
+  },
+  {
+   "code": "05.20Y",
+   "label": "Extraction de lignite",
+   "division": "05"
+  },
+  {
+   "code": "06.10Y",
+   "label": "Extraction de pétrole brut",
+   "division": "06"
+  },
+  {
+   "code": "06.20Y",
+   "label": "Extraction de gaz naturel",
+   "division": "06"
+  },
+  {
+   "code": "07.10Y",
+   "label": "Extraction de minerais de fer",
+   "division": "07"
+  },
+  {
+   "code": "07.21Y",
+   "label": "Extraction de minerais d’uranium et de thorium",
+   "division": "07"
+  },
+  {
+   "code": "07.29Y",
+   "label": "Extraction d’autres minerais de métaux non ferreux",
+   "division": "07"
+  },
+  {
+   "code": "08.11Y",
+   "label": "Extraction de pierres ornementales, de calcaire industriel, de gypse, d’ardoise et d’autres pierres",
+   "division": "08"
+  },
+  {
+   "code": "08.12Y",
+   "label": "Exploitation de gravières et sablières, extraction d’argiles et de kaolin",
+   "division": "08"
+  },
+  {
+   "code": "08.91Y",
+   "label": "Extraction de minéraux chimiques et d’engrais minéraux",
+   "division": "08"
+  },
+  {
+   "code": "08.92Y",
+   "label": "Extraction de tourbe",
+   "division": "08"
+  },
+  {
+   "code": "08.93Y",
+   "label": "Production de sel",
+   "division": "08"
+  },
+  {
+   "code": "08.99Y",
+   "label": "Autres activités extractives n.c.a.",
+   "division": "08"
+  },
+  {
+   "code": "09.10Y",
+   "label": "Activités de soutien à l’extraction d’hydrocarbures",
+   "division": "09"
+  },
+  {
+   "code": "09.90Y",
+   "label": "Activités de soutien aux autres industries extractives",
+   "division": "09"
+  },
+  {
+   "code": "10.11Y",
+   "label": "Transformation et conservation de la viande, à l’exception de la viande de volaille",
+   "division": "10"
+  },
+  {
+   "code": "10.12Y",
+   "label": "Transformation et conservation de la viande de volaille",
+   "division": "10"
+  },
+  {
+   "code": "10.13G",
+   "label": "Préparation industrielle de produits à base de viande",
+   "division": "10"
+  },
+  {
+   "code": "10.13H",
+   "label": "Préparation de produits à base de viande associée à leur vente au détail",
+   "division": "10"
+  },
+  {
+   "code": "10.20Y",
+   "label": "Transformation et conservation de poisson, de crustacés et de mollusques",
+   "division": "10"
+  },
+  {
+   "code": "10.31Y",
+   "label": "Transformation et conservation de pommes de terre",
+   "division": "10"
+  },
+  {
+   "code": "10.32Y",
+   "label": "Préparation de jus de fruits et légumes",
+   "division": "10"
+  },
+  {
+   "code": "10.39G",
+   "label": "Autre transformation et conservation de légumes",
+   "division": "10"
+  },
+  {
+   "code": "10.39H",
+   "label": "Autre transformation et conservation de fruits",
+   "division": "10"
+  },
+  {
+   "code": "10.41Y",
+   "label": "Fabrication d’huiles et graisses",
+   "division": "10"
+  },
+  {
+   "code": "10.42Y",
+   "label": "Fabrication de margarine et graisses comestibles similaires",
+   "division": "10"
+  },
+  {
+   "code": "10.51G",
+   "label": "Fabrication de lait liquide, crèmes de lait et laits fermentés",
+   "division": "10"
+  },
+  {
+   "code": "10.51H",
+   "label": "Fabrication de fromage",
+   "division": "10"
+  },
+  {
+   "code": "10.51J",
+   "label": "Fabrication de beurre et d'autres produits laitiers",
+   "division": "10"
+  },
+  {
+   "code": "10.52Y",
+   "label": "Fabrication de crèmes glacées et autres glaces alimentaires",
+   "division": "10"
+  },
+  {
+   "code": "10.61G",
+   "label": "Meunerie",
+   "division": "10"
+  },
+  {
+   "code": "10.61H",
+   "label": "Autres activités du travail des grains",
+   "division": "10"
+  },
+  {
+   "code": "10.62Y",
+   "label": "Fabrication de produits amylacés",
+   "division": "10"
+  },
+  {
+   "code": "10.71G",
+   "label": "Fabrication industrielle de pain et de pâtisserie fraîche",
+   "division": "10"
+  },
+  {
+   "code": "10.71H",
+   "label": "Fabrication de pain et d'autres produits de boulangerie-pâtisserie associée à leur vente au détail",
+   "division": "10"
+  },
+  {
+   "code": "10.71J",
+   "label": "Fabrication de pâtisserie fraîche associée à sa vente au détail",
+   "division": "10"
+  },
+  {
+   "code": "10.72Y",
+   "label": "Fabrication de biscuits, biscottes et pâtisseries de conservation",
+   "division": "10"
+  },
+  {
+   "code": "10.73Y",
+   "label": "Fabrication de pâtes alimentaires",
+   "division": "10"
+  },
+  {
+   "code": "10.81Y",
+   "label": "Fabrication de sucre",
+   "division": "10"
+  },
+  {
+   "code": "10.82Y",
+   "label": "Fabrication de cacao, de chocolat et de produits de confiserie",
+   "division": "10"
+  },
+  {
+   "code": "10.83Y",
+   "label": "Transformation du thé et du café",
+   "division": "10"
+  },
+  {
+   "code": "10.84Y",
+   "label": "Fabrication de condiments et assaisonnements",
+   "division": "10"
+  },
+  {
+   "code": "10.85Y",
+   "label": "Fabrication de plats préparés",
+   "division": "10"
+  },
+  {
+   "code": "10.86Y",
+   "label": "Fabrication d’aliments homogénéisés et diététiques",
+   "division": "10"
+  },
+  {
+   "code": "10.89Y",
+   "label": "Fabrication d’autres produits alimentaires n.c.a.",
+   "division": "10"
+  },
+  {
+   "code": "10.91Y",
+   "label": "Fabrication d’aliments pour animaux de ferme",
+   "division": "10"
+  },
+  {
+   "code": "10.92Y",
+   "label": "Fabrication d’aliments pour animaux de compagnie",
+   "division": "10"
+  },
+  {
+   "code": "11.01Y",
+   "label": "Production de boissons alcoolisées distillées",
+   "division": "11"
+  },
+  {
+   "code": "11.02G",
+   "label": "Fabrication de vins effervescents",
+   "division": "11"
+  },
+  {
+   "code": "11.02H",
+   "label": "Fabrication de vins non effervescents",
+   "division": "11"
+  },
+  {
+   "code": "11.03Y",
+   "label": "Fabrication de cidre et autres boissons fermentées à base de fruits",
+   "division": "11"
+  },
+  {
+   "code": "11.04Y",
+   "label": "Production d’autres boissons fermentées non distillées",
+   "division": "11"
+  },
+  {
+   "code": "11.05Y",
+   "label": "Fabrication de bière",
+   "division": "11"
+  },
+  {
+   "code": "11.06Y",
+   "label": "Fabrication de malt",
+   "division": "11"
+  },
+  {
+   "code": "11.07G",
+   "label": "Industrie des eaux de table",
+   "division": "11"
+  },
+  {
+   "code": "11.07H",
+   "label": "Production d'autres boissons non alcoolisées",
+   "division": "11"
+  },
+  {
+   "code": "12.00Y",
+   "label": "Fabrication de produits à base de tabac",
+   "division": "12"
+  },
+  {
+   "code": "13.10Y",
+   "label": "Préparation de fibres textiles et filature",
+   "division": "13"
+  },
+  {
+   "code": "13.20Y",
+   "label": "Tissage",
+   "division": "13"
+  },
+  {
+   "code": "13.30Y",
+   "label": "Ennoblissement textile",
+   "division": "13"
+  },
+  {
+   "code": "13.91Y",
+   "label": "Fabrication d’étoffes à mailles",
+   "division": "13"
+  },
+  {
+   "code": "13.92Y",
+   "label": "Fabrication de textiles ménagers et d’articles d’ameublement confectionnés",
+   "division": "13"
+  },
+  {
+   "code": "13.93Y",
+   "label": "Fabrication de tapis et moquettes",
+   "division": "13"
+  },
+  {
+   "code": "13.94Y",
+   "label": "Fabrication de ficelles, cordes et filets",
+   "division": "13"
+  },
+  {
+   "code": "13.95Y",
+   "label": "Fabrication de textiles non-tissés et articles non-tissés",
+   "division": "13"
+  },
+  {
+   "code": "13.96Y",
+   "label": "Fabrication d’autres textiles techniques et industriels",
+   "division": "13"
+  },
+  {
+   "code": "13.99Y",
+   "label": "Fabrication d’autres textiles n.c.a.",
+   "division": "13"
+  },
+  {
+   "code": "14.10Y",
+   "label": "Fabrication d’articles à mailles",
+   "division": "14"
+  },
+  {
+   "code": "14.21Y",
+   "label": "Fabrication de vêtements de dessus",
+   "division": "14"
+  },
+  {
+   "code": "14.22Y",
+   "label": "Fabrication de vêtements de dessous",
+   "division": "14"
+  },
+  {
+   "code": "14.23Y",
+   "label": "Fabrication de vêtements de travail",
+   "division": "14"
+  },
+  {
+   "code": "14.24Y",
+   "label": "Fabrication de vêtements en cuir et en fourrure",
+   "division": "14"
+  },
+  {
+   "code": "14.29Y",
+   "label": "Fabrication d’autres articles d’habillement et accessoires n.c.a.",
+   "division": "14"
+  },
+  {
+   "code": "15.11Y",
+   "label": "Tannage, apprêt et teinture des cuirs et des fourrures",
+   "division": "15"
+  },
+  {
+   "code": "15.12Y",
+   "label": "Fabrication de bagages, de maroquinerie, sellerie et bourrellerie, en toutes matières",
+   "division": "15"
+  },
+  {
+   "code": "15.20Y",
+   "label": "Fabrication de chaussures",
+   "division": "15"
+  },
+  {
+   "code": "16.11Y",
+   "label": "Sciage et rabotage du bois",
+   "division": "16"
+  },
+  {
+   "code": "16.12Y",
+   "label": "Façonnage et finition du bois",
+   "division": "16"
+  },
+  {
+   "code": "16.21Y",
+   "label": "Fabrication de placage et de panneaux de bois",
+   "division": "16"
+  },
+  {
+   "code": "16.22Y",
+   "label": "Fabrication de parquets assemblés",
+   "division": "16"
+  },
+  {
+   "code": "16.23Y",
+   "label": "Fabrication de charpentes et d’autres menuiseries",
+   "division": "16"
+  },
+  {
+   "code": "16.24Y",
+   "label": "Fabrication d’emballages en bois",
+   "division": "16"
+  },
+  {
+   "code": "16.25Y",
+   "label": "Fabrication de portes et fenêtres en bois",
+   "division": "16"
+  },
+  {
+   "code": "16.26Y",
+   "label": "Fabrication de combustibles solides à partir de biomasse végétale",
+   "division": "16"
+  },
+  {
+   "code": "16.27Y",
+   "label": "Finition de produits en bois",
+   "division": "16"
+  },
+  {
+   "code": "16.28Y",
+   "label": "Fabrication d’objets divers en bois, d’objets en liège, vannerie et sparterie",
+   "division": "16"
+  },
+  {
+   "code": "17.11Y",
+   "label": "Fabrication de pâte à papier",
+   "division": "17"
+  },
+  {
+   "code": "17.12Y",
+   "label": "Fabrication de papier et de carton",
+   "division": "17"
+  },
+  {
+   "code": "17.21Y",
+   "label": "Fabrication de papier et carton ondulés et d’emballages en papier ou en carton",
+   "division": "17"
+  },
+  {
+   "code": "17.22Y",
+   "label": "Fabrication d’articles en papier à usage sanitaire ou domestique",
+   "division": "17"
+  },
+  {
+   "code": "17.23Y",
+   "label": "Fabrication d’articles de papeterie",
+   "division": "17"
+  },
+  {
+   "code": "17.24Y",
+   "label": "Fabrication de papiers peints",
+   "division": "17"
+  },
+  {
+   "code": "17.25Y",
+   "label": "Fabrication d’autres articles en papier ou en carton",
+   "division": "17"
+  },
+  {
+   "code": "18.11Y",
+   "label": "Imprimerie de journaux",
+   "division": "18"
+  },
+  {
+   "code": "18.12Y",
+   "label": "Autres activités d’imprimerie",
+   "division": "18"
+  },
+  {
+   "code": "18.13Y",
+   "label": "Activités de pré-presse",
+   "division": "18"
+  },
+  {
+   "code": "18.14Y",
+   "label": "Reliure et activités connexes",
+   "division": "18"
+  },
+  {
+   "code": "18.20Y",
+   "label": "Reproduction d’enregistrements",
+   "division": "18"
+  },
+  {
+   "code": "19.10Y",
+   "label": "Cokéfaction",
+   "division": "19"
+  },
+  {
+   "code": "19.20Y",
+   "label": "Raffinage du pétrole et fabrication de produits à base de combustibles fossiles",
+   "division": "19"
+  },
+  {
+   "code": "20.11Y",
+   "label": "Fabrication de gaz industriels",
+   "division": "20"
+  },
+  {
+   "code": "20.12Y",
+   "label": "Fabrication de colorants et de pigments",
+   "division": "20"
+  },
+  {
+   "code": "20.13Y",
+   "label": "Fabrication d’autres produits chimiques inorganiques de base",
+   "division": "20"
+  },
+  {
+   "code": "20.14Y",
+   "label": "Fabrication d’autres produits chimiques organiques de base",
+   "division": "20"
+  },
+  {
+   "code": "20.15Y",
+   "label": "Fabrication de produits azotés et d’engrais",
+   "division": "20"
+  },
+  {
+   "code": "20.16Y",
+   "label": "Fabrication de matières plastiques de base",
+   "division": "20"
+  },
+  {
+   "code": "20.17Y",
+   "label": "Fabrication de caoutchouc synthétique",
+   "division": "20"
+  },
+  {
+   "code": "20.20Y",
+   "label": "Fabrication de pesticides, de désinfectants et d’autres produits agrochimiques",
+   "division": "20"
+  },
+  {
+   "code": "20.30Y",
+   "label": "Fabrication de peintures, vernis, encres et mastics",
+   "division": "20"
+  },
+  {
+   "code": "20.41Y",
+   "label": "Fabrication de savons, détergents et produits d’entretien",
+   "division": "20"
+  },
+  {
+   "code": "20.42Y",
+   "label": "Fabrication de parfums et de produits pour la toilette",
+   "division": "20"
+  },
+  {
+   "code": "20.51Y",
+   "label": "Fabrication de biocarburants liquides",
+   "division": "20"
+  },
+  {
+   "code": "20.59Y",
+   "label": "Fabrication d’autres produits chimiques n.c.a.",
+   "division": "20"
+  },
+  {
+   "code": "20.60Y",
+   "label": "Fabrication de fibres artificielles ou synthétiques",
+   "division": "20"
+  },
+  {
+   "code": "21.10Y",
+   "label": "Fabrication de produits pharmaceutiques de base",
+   "division": "21"
+  },
+  {
+   "code": "21.20Y",
+   "label": "Fabrication de préparations pharmaceutiques",
+   "division": "21"
+  },
+  {
+   "code": "22.11Y",
+   "label": "Fabrication et rechapage de pneus en caoutchouc et fabrication de chambres à air",
+   "division": "22"
+  },
+  {
+   "code": "22.12Y",
+   "label": "Fabrication d’autres articles en caoutchouc",
+   "division": "22"
+  },
+  {
+   "code": "22.21Y",
+   "label": "Fabrication de plaques, feuilles, tubes et profilés en matières plastiques",
+   "division": "22"
+  },
+  {
+   "code": "22.22Y",
+   "label": "Fabrication d’emballages en matières plastiques",
+   "division": "22"
+  },
+  {
+   "code": "22.23Y",
+   "label": "Fabrication de portes et fenêtres en matières plastiques",
+   "division": "22"
+  },
+  {
+   "code": "22.24Y",
+   "label": "Fabrication d’éléments en matières plastiques pour la construction",
+   "division": "22"
+  },
+  {
+   "code": "22.25Y",
+   "label": "Façonnage et finition de produits en matières plastiques",
+   "division": "22"
+  },
+  {
+   "code": "22.26Y",
+   "label": "Fabrication d’autres articles en matières plastiques",
+   "division": "22"
+  },
+  {
+   "code": "23.11Y",
+   "label": "Fabrication de verre plat",
+   "division": "23"
+  },
+  {
+   "code": "23.12Y",
+   "label": "Façonnage et transformation du verre plat",
+   "division": "23"
+  },
+  {
+   "code": "23.13Y",
+   "label": "Fabrication de verre creux",
+   "division": "23"
+  },
+  {
+   "code": "23.14Y",
+   "label": "Fabrication de fibres de verre",
+   "division": "23"
+  },
+  {
+   "code": "23.15Y",
+   "label": "Fabrication et façonnage d’autres articles en verre, y compris verre technique",
+   "division": "23"
+  },
+  {
+   "code": "23.20Y",
+   "label": "Fabrication de produits réfractaires",
+   "division": "23"
+  },
+  {
+   "code": "23.31Y",
+   "label": "Fabrication de carreaux en céramique",
+   "division": "23"
+  },
+  {
+   "code": "23.32Y",
+   "label": "Fabrication de briques, tuiles et produits de construction, en terre cuite",
+   "division": "23"
+  },
+  {
+   "code": "23.41Y",
+   "label": "Fabrication d’articles céramiques à usage domestique ou ornemental",
+   "division": "23"
+  },
+  {
+   "code": "23.42Y",
+   "label": "Fabrication d’appareils sanitaires en céramique",
+   "division": "23"
+  },
+  {
+   "code": "23.43Y",
+   "label": "Fabrication d’isolateurs et pièces isolantes en céramique",
+   "division": "23"
+  },
+  {
+   "code": "23.44Y",
+   "label": "Fabrication d’autres produits céramiques à usage technique",
+   "division": "23"
+  },
+  {
+   "code": "23.45Y",
+   "label": "Fabrication d’autres produits céramiques",
+   "division": "23"
+  },
+  {
+   "code": "23.51Y",
+   "label": "Fabrication de ciment",
+   "division": "23"
+  },
+  {
+   "code": "23.52Y",
+   "label": "Fabrication de chaux et plâtre",
+   "division": "23"
+  },
+  {
+   "code": "23.61Y",
+   "label": "Fabrication d’éléments en béton pour la construction",
+   "division": "23"
+  },
+  {
+   "code": "23.62Y",
+   "label": "Fabrication d’éléments en plâtre pour la construction",
+   "division": "23"
+  },
+  {
+   "code": "23.63Y",
+   "label": "Fabrication de béton prêt à l’emploi",
+   "division": "23"
+  },
+  {
+   "code": "23.64Y",
+   "label": "Fabrication de mortiers et de bétons secs",
+   "division": "23"
+  },
+  {
+   "code": "23.65Y",
+   "label": "Fabrication d’ouvrages en fibre-ciment",
+   "division": "23"
+  },
+  {
+   "code": "23.66Y",
+   "label": "Fabrication d’autres ouvrages en béton, en ciment ou en plâtre",
+   "division": "23"
+  },
+  {
+   "code": "23.70Y",
+   "label": "Taille, façonnage et finissage de pierres",
+   "division": "23"
+  },
+  {
+   "code": "23.91Y",
+   "label": "Fabrication de produits abrasifs",
+   "division": "23"
+  },
+  {
+   "code": "23.99Y",
+   "label": "Fabrication d’autres produits minéraux non métalliques n.c.a.",
+   "division": "23"
+  },
+  {
+   "code": "24.10Y",
+   "label": "Sidérurgie",
+   "division": "24"
+  },
+  {
+   "code": "24.20Y",
+   "label": "Fabrication de tubes, tuyaux, profilés creux et accessoires correspondants en acier",
+   "division": "24"
+  },
+  {
+   "code": "24.31Y",
+   "label": "Étirage à froid de barres",
+   "division": "24"
+  },
+  {
+   "code": "24.32Y",
+   "label": "Laminage à froid de feuillards",
+   "division": "24"
+  },
+  {
+   "code": "24.33Y",
+   "label": "Profilage à froid par formage ou pliage",
+   "division": "24"
+  },
+  {
+   "code": "24.34Y",
+   "label": "Tréfilage à froid",
+   "division": "24"
+  },
+  {
+   "code": "24.41Y",
+   "label": "Production de métaux précieux",
+   "division": "24"
+  },
+  {
+   "code": "24.42Y",
+   "label": "Métallurgie de l’aluminium",
+   "division": "24"
+  },
+  {
+   "code": "24.43Y",
+   "label": "Métallurgie du plomb, du zinc ou de l’étain",
+   "division": "24"
+  },
+  {
+   "code": "24.44Y",
+   "label": "Métallurgie du cuivre",
+   "division": "24"
+  },
+  {
+   "code": "24.45Y",
+   "label": "Métallurgie des autres métaux non ferreux",
+   "division": "24"
+  },
+  {
+   "code": "24.46Y",
+   "label": "Élaboration et transformation de matières nucléaires",
+   "division": "24"
+  },
+  {
+   "code": "24.51Y",
+   "label": "Fonderie de fonte",
+   "division": "24"
+  },
+  {
+   "code": "24.52Y",
+   "label": "Fonderie d’acier",
+   "division": "24"
+  },
+  {
+   "code": "24.53Y",
+   "label": "Fonderie de métaux légers",
+   "division": "24"
+  },
+  {
+   "code": "24.54Y",
+   "label": "Fonderie d’autres métaux non ferreux",
+   "division": "24"
+  },
+  {
+   "code": "25.11Y",
+   "label": "Fabrication de structures métalliques et de parties de structures",
+   "division": "25"
+  },
+  {
+   "code": "25.12Y",
+   "label": "Fabrication de portes et fenêtres en métal",
+   "division": "25"
+  },
+  {
+   "code": "25.21Y",
+   "label": "Fabrication de radiateurs et de chaudières pour le chauffage central",
+   "division": "25"
+  },
+  {
+   "code": "25.22Y",
+   "label": "Fabrication d’autres réservoirs, citernes et conteneurs métalliques",
+   "division": "25"
+  },
+  {
+   "code": "25.30Y",
+   "label": "Fabrication d’armes et de munitions",
+   "division": "25"
+  },
+  {
+   "code": "25.40Y",
+   "label": "Forgeage et façonnage de métal ; métallurgie des poudres",
+   "division": "25"
+  },
+  {
+   "code": "25.51Y",
+   "label": "Revêtement des métaux",
+   "division": "25"
+  },
+  {
+   "code": "25.52Y",
+   "label": "Traitement thermique des métaux",
+   "division": "25"
+  },
+  {
+   "code": "25.53Y",
+   "label": "Usinage des métaux",
+   "division": "25"
+  },
+  {
+   "code": "25.61Y",
+   "label": "Fabrication de coutellerie",
+   "division": "25"
+  },
+  {
+   "code": "25.62Y",
+   "label": "Fabrication de serrures et de ferrures",
+   "division": "25"
+  },
+  {
+   "code": "25.63Y",
+   "label": "Fabrication d’outillage",
+   "division": "25"
+  },
+  {
+   "code": "25.91Y",
+   "label": "Fabrication de fûts et emballages métalliques similaires",
+   "division": "25"
+  },
+  {
+   "code": "25.92Y",
+   "label": "Fabrication d’emballages métalliques légers",
+   "division": "25"
+  },
+  {
+   "code": "25.93Y",
+   "label": "Fabrication d’articles en fils métalliques, de chaînes et de ressorts",
+   "division": "25"
+  },
+  {
+   "code": "25.94Y",
+   "label": "Fabrication de vis et de boulons",
+   "division": "25"
+  },
+  {
+   "code": "25.99Y",
+   "label": "Fabrication d’autres produits métalliques n.c.a.",
+   "division": "25"
+  },
+  {
+   "code": "26.11Y",
+   "label": "Fabrication de composants électroniques",
+   "division": "26"
+  },
+  {
+   "code": "26.12Y",
+   "label": "Fabrication de cartes électroniques assemblées",
+   "division": "26"
+  },
+  {
+   "code": "26.20Y",
+   "label": "Fabrication d’ordinateurs et d’équipements périphériques",
+   "division": "26"
+  },
+  {
+   "code": "26.30Y",
+   "label": "Fabrication d’équipements de communication",
+   "division": "26"
+  },
+  {
+   "code": "26.40Y",
+   "label": "Fabrication de produits électroniques grand public",
+   "division": "26"
+  },
+  {
+   "code": "26.51Y",
+   "label": "Fabrication d’instruments et d’appareils de mesure, d’essai et de navigation",
+   "division": "26"
+  },
+  {
+   "code": "26.52Y",
+   "label": "Horlogerie",
+   "division": "26"
+  },
+  {
+   "code": "26.60Y",
+   "label": "Fabrication d’équipements d’irradiation médicale, d’équipements électromédicaux et électrothérapeutiques",
+   "division": "26"
+  },
+  {
+   "code": "26.70Y",
+   "label": "Fabrication de matériels optique et photographique et de supports magnétiques et optiques",
+   "division": "26"
+  },
+  {
+   "code": "27.11Y",
+   "label": "Fabrication de moteurs, génératrices et transformateurs électriques",
+   "division": "27"
+  },
+  {
+   "code": "27.12Y",
+   "label": "Fabrication de matériel de distribution et de commande électrique",
+   "division": "27"
+  },
+  {
+   "code": "27.20Y",
+   "label": "Fabrication de piles et d’accumulateurs électriques",
+   "division": "27"
+  },
+  {
+   "code": "27.31Y",
+   "label": "Fabrication de câbles de fibres optiques",
+   "division": "27"
+  },
+  {
+   "code": "27.32Y",
+   "label": "Fabrication d’autres fils et câbles électroniques ou électriques",
+   "division": "27"
+  },
+  {
+   "code": "27.33Y",
+   "label": "Fabrication de matériel d’installation électrique",
+   "division": "27"
+  },
+  {
+   "code": "27.40Y",
+   "label": "Fabrication d’appareils d’éclairage",
+   "division": "27"
+  },
+  {
+   "code": "27.51Y",
+   "label": "Fabrication d’appareils électroménagers",
+   "division": "27"
+  },
+  {
+   "code": "27.52Y",
+   "label": "Fabrication d’appareils ménagers non électriques",
+   "division": "27"
+  },
+  {
+   "code": "27.90Y",
+   "label": "Fabrication d’autres matériels électriques",
+   "division": "27"
+  },
+  {
+   "code": "28.11Y",
+   "label": "Fabrication de moteurs et turbines, à l’exception des moteurs d’avions et de véhicules",
+   "division": "28"
+  },
+  {
+   "code": "28.12Y",
+   "label": "Fabrication d’équipements de transmission de puissance hydrauliques et pneumatiques",
+   "division": "28"
+  },
+  {
+   "code": "28.13G",
+   "label": "Fabrication d'autres pompes",
+   "division": "28"
+  },
+  {
+   "code": "28.13H",
+   "label": "Fabrication d'autres compresseurs",
+   "division": "28"
+  },
+  {
+   "code": "28.14Y",
+   "label": "Fabrication d’autres articles de robinetterie",
+   "division": "28"
+  },
+  {
+   "code": "28.15Y",
+   "label": "Fabrication de roulements et de transmissions mécaniques",
+   "division": "28"
+  },
+  {
+   "code": "28.21Y",
+   "label": "Fabrication de fours et brûleurs et d’équipements fixes de chauffage domestique",
+   "division": "28"
+  },
+  {
+   "code": "28.22Y",
+   "label": "Fabrication de matériel de levage et de manutention",
+   "division": "28"
+  },
+  {
+   "code": "28.23Y",
+   "label": "Fabrication de machines et d’équipements de bureau (à l’exception des ordinateurs et équipements périphériques)",
+   "division": "28"
+  },
+  {
+   "code": "28.24Y",
+   "label": "Fabrication d’outillage portatif à moteur incorporé",
+   "division": "28"
+  },
+  {
+   "code": "28.25Y",
+   "label": "Fabrication d’équipements aérauliques et frigorifiques industriels",
+   "division": "28"
+  },
+  {
+   "code": "28.29Y",
+   "label": "Fabrication de machines diverses d’usage général",
+   "division": "28"
+  },
+  {
+   "code": "28.30Y",
+   "label": "Fabrication de machines agricoles et forestières",
+   "division": "28"
+  },
+  {
+   "code": "28.41Y",
+   "label": "Fabrication de machines-outils pour le formage et le travail des métaux",
+   "division": "28"
+  },
+  {
+   "code": "28.42Y",
+   "label": "Fabrication d’autres machines-outils",
+   "division": "28"
+  },
+  {
+   "code": "28.91Y",
+   "label": "Fabrication de machines pour la métallurgie",
+   "division": "28"
+  },
+  {
+   "code": "28.92Y",
+   "label": "Fabrication de machines pour l’extraction ou la construction",
+   "division": "28"
+  },
+  {
+   "code": "28.93Y",
+   "label": "Fabrication de machines pour l’industrie agro-alimentaire",
+   "division": "28"
+  },
+  {
+   "code": "28.94Y",
+   "label": "Fabrication de machines pour les industries textiles et du cuir",
+   "division": "28"
+  },
+  {
+   "code": "28.95Y",
+   "label": "Fabrication de machines pour les industries du papier et du carton",
+   "division": "28"
+  },
+  {
+   "code": "28.96Y",
+   "label": "Fabrication de machines pour le travail du caoutchouc ou des plastiques",
+   "division": "28"
+  },
+  {
+   "code": "28.97Y",
+   "label": "Fabrication de machines de fabrication additive",
+   "division": "28"
+  },
+  {
+   "code": "28.99Y",
+   "label": "Fabrication d’autres machines d’usage spécifique n.c.a.",
+   "division": "28"
+  },
+  {
+   "code": "29.10Y",
+   "label": "Construction de véhicules automobiles",
+   "division": "29"
+  },
+  {
+   "code": "29.20Y",
+   "label": "Fabrication de carrosseries de véhicules automobiles ; fabrication de remorques et de semi-remorques",
+   "division": "29"
+  },
+  {
+   "code": "29.31Y",
+   "label": "Fabrication d’équipements électriques et électroniques automobiles",
+   "division": "29"
+  },
+  {
+   "code": "29.32Y",
+   "label": "Fabrication d’autres équipements automobiles",
+   "division": "29"
+  },
+  {
+   "code": "30.11Y",
+   "label": "Construction de navires et de structures flottantes civiles",
+   "division": "30"
+  },
+  {
+   "code": "30.12Y",
+   "label": "Construction de bateaux de plaisance",
+   "division": "30"
+  },
+  {
+   "code": "30.13Y",
+   "label": "Construction de bateaux et navires militaires",
+   "division": "30"
+  },
+  {
+   "code": "30.20Y",
+   "label": "Construction de locomotives et d’autre matériel ferroviaire roulant",
+   "division": "30"
+  },
+  {
+   "code": "30.31Y",
+   "label": "Construction aéronautique et spatiale civile",
+   "division": "30"
+  },
+  {
+   "code": "30.32Y",
+   "label": "Construction aéronautique et spatiale militaire",
+   "division": "30"
+  },
+  {
+   "code": "30.40Y",
+   "label": "Construction de véhicules militaires de combat",
+   "division": "30"
+  },
+  {
+   "code": "30.91Y",
+   "label": "Fabrication de motocycles",
+   "division": "30"
+  },
+  {
+   "code": "30.92Y",
+   "label": "Fabrication de bicyclettes et de véhicules pour invalides",
+   "division": "30"
+  },
+  {
+   "code": "30.99Y",
+   "label": "Fabrication d’autres équipements de transport n.c.a.",
+   "division": "30"
+  },
+  {
+   "code": "31.00G",
+   "label": "Fabrication de meubles à destination de professionnels",
+   "division": "31"
+  },
+  {
+   "code": "31.00H",
+   "label": "Fabrication de meubles de cuisine et salle de bain",
+   "division": "31"
+  },
+  {
+   "code": "31.00J",
+   "label": "Fabrication d'autres meubles domestiques, de sommiers et de matelas",
+   "division": "31"
+  },
+  {
+   "code": "32.11Y",
+   "label": "Frappe de monnaie",
+   "division": "32"
+  },
+  {
+   "code": "32.12Y",
+   "label": "Fabrication d’articles de joaillerie et bijouterie",
+   "division": "32"
+  },
+  {
+   "code": "32.13Y",
+   "label": "Fabrication d’articles de bijouterie fantaisie et articles similaires",
+   "division": "32"
+  },
+  {
+   "code": "32.20Y",
+   "label": "Fabrication d’instruments de musique",
+   "division": "32"
+  },
+  {
+   "code": "32.30Y",
+   "label": "Fabrication d’articles de sport",
+   "division": "32"
+  },
+  {
+   "code": "32.40Y",
+   "label": "Fabrication de jeux et jouets",
+   "division": "32"
+  },
+  {
+   "code": "32.50Y",
+   "label": "Fabrication d’instruments et de fournitures à usage médical et dentaire",
+   "division": "32"
+  },
+  {
+   "code": "32.91Y",
+   "label": "Fabrication d’articles de brosserie",
+   "division": "32"
+  },
+  {
+   "code": "32.99Y",
+   "label": "Autres activités manufacturières n.c.a.",
+   "division": "32"
+  },
+  {
+   "code": "33.11Y",
+   "label": "Réparation et entretien d’ouvrages en métaux",
+   "division": "33"
+  },
+  {
+   "code": "33.12Y",
+   "label": "Réparation et entretien de machines",
+   "division": "33"
+  },
+  {
+   "code": "33.13Y",
+   "label": "Réparation et entretien de matériels électroniques et optiques",
+   "division": "33"
+  },
+  {
+   "code": "33.14Y",
+   "label": "Réparation et entretien d’équipements électriques",
+   "division": "33"
+  },
+  {
+   "code": "33.15Y",
+   "label": "Réparation et entretien de bateaux et navires civils",
+   "division": "33"
+  },
+  {
+   "code": "33.16Y",
+   "label": "Réparation et entretien d’aéronefs et d’engins spatiaux civils",
+   "division": "33"
+  },
+  {
+   "code": "33.17Y",
+   "label": "Réparation et entretien d’autres équipements de transport civils",
+   "division": "33"
+  },
+  {
+   "code": "33.18G",
+   "label": "Réparation et entretien d’aéronefs et d’engins spatiaux militaires",
+   "division": "33"
+  },
+  {
+   "code": "33.18H",
+   "label": "Réparation et entretien de véhicules de combat, de navires et de bateaux militaires",
+   "division": "33"
+  },
+  {
+   "code": "33.19Y",
+   "label": "Réparation et entretien d’autres équipements",
+   "division": "33"
+  },
+  {
+   "code": "33.20Y",
+   "label": "Installation de machines et d’équipements industriels",
+   "division": "33"
+  },
+  {
+   "code": "35.11Y",
+   "label": "Production d’électricité à partir de sources non renouvelables",
+   "division": "35"
+  },
+  {
+   "code": "35.12Y",
+   "label": "Production d’électricité à partir de sources renouvelables",
+   "division": "35"
+  },
+  {
+   "code": "35.13Y",
+   "label": "Transport d’électricité",
+   "division": "35"
+  },
+  {
+   "code": "35.14Y",
+   "label": "Distribution d’électricité",
+   "division": "35"
+  },
+  {
+   "code": "35.15G",
+   "label": "Exploitation d'installations de recharge pour véhicules électriques",
+   "division": "35"
+  },
+  {
+   "code": "35.15H",
+   "label": "Autre commerce d’électricité",
+   "division": "35"
+  },
+  {
+   "code": "35.16Y",
+   "label": "Stockage de l’électricité",
+   "division": "35"
+  },
+  {
+   "code": "35.21Y",
+   "label": "Production de gaz",
+   "division": "35"
+  },
+  {
+   "code": "35.22Y",
+   "label": "Distribution de combustibles gazeux par conduites",
+   "division": "35"
+  },
+  {
+   "code": "35.23Y",
+   "label": "Commerce de combustibles gazeux par conduites",
+   "division": "35"
+  },
+  {
+   "code": "35.24Y",
+   "label": "Stockage de gaz dans le cadre de services d’approvisionnement en réseau",
+   "division": "35"
+  },
+  {
+   "code": "35.30Y",
+   "label": "Production et distribution de vapeur et d’air conditionné",
+   "division": "35"
+  },
+  {
+   "code": "35.40Y",
+   "label": "Activités des courtiers et agents pour l’électricité et le gaz naturel",
+   "division": "35"
+  },
+  {
+   "code": "36.00Y",
+   "label": "Captage, traitement et distribution d’eau",
+   "division": "36"
+  },
+  {
+   "code": "37.00Y",
+   "label": "Collecte et traitement des eaux usées",
+   "division": "37"
+  },
+  {
+   "code": "38.11Y",
+   "label": "Collecte des déchets non dangereux",
+   "division": "38"
+  },
+  {
+   "code": "38.12Y",
+   "label": "Collecte des déchets dangereux",
+   "division": "38"
+  },
+  {
+   "code": "38.21Y",
+   "label": "Récupération de matériaux",
+   "division": "38"
+  },
+  {
+   "code": "38.22Y",
+   "label": "Valorisation énergétique",
+   "division": "38"
+  },
+  {
+   "code": "38.23Y",
+   "label": "Autre valorisation des déchets",
+   "division": "38"
+  },
+  {
+   "code": "38.31Y",
+   "label": "Incinération sans récupération d’énergie",
+   "division": "38"
+  },
+  {
+   "code": "38.32Y",
+   "label": "Mise en décharge ou stockage permanent",
+   "division": "38"
+  },
+  {
+   "code": "38.33Y",
+   "label": "Autre élimination des déchets",
+   "division": "38"
+  },
+  {
+   "code": "39.00Y",
+   "label": "Activités de dépollution et autres activités de service de gestion des déchets",
+   "division": "39"
+  },
+  {
+   "code": "41.00G",
+   "label": "Construction de maisons individuelles",
+   "division": "41"
+  },
+  {
+   "code": "41.00H",
+   "label": "Construction d'autres bâtiments",
+   "division": "41"
+  },
+  {
+   "code": "42.11Y",
+   "label": "Construction de routes et autoroutes",
+   "division": "42"
+  },
+  {
+   "code": "42.12Y",
+   "label": "Construction de voies ferrées de surface et souterraines",
+   "division": "42"
+  },
+  {
+   "code": "42.13G",
+   "label": "Construction de ponts et de viaducs",
+   "division": "42"
+  },
+  {
+   "code": "42.13H",
+   "label": "Construction de tunnels",
+   "division": "42"
+  },
+  {
+   "code": "42.21Y",
+   "label": "Construction de réseaux pour fluides",
+   "division": "42"
+  },
+  {
+   "code": "42.22Y",
+   "label": "Construction de réseaux électriques et de télécommunications",
+   "division": "42"
+  },
+  {
+   "code": "42.91Y",
+   "label": "Construction d’ouvrages maritimes et fluviaux",
+   "division": "42"
+  },
+  {
+   "code": "42.99Y",
+   "label": "Construction d’autres ouvrages de génie civil n.c.a.",
+   "division": "42"
+  },
+  {
+   "code": "43.11Y",
+   "label": "Démolition",
+   "division": "43"
+  },
+  {
+   "code": "43.12G",
+   "label": "Travaux de terrassement courants et travaux préparatoires",
+   "division": "43"
+  },
+  {
+   "code": "43.12H",
+   "label": "Travaux de terrassement spécialisés ou de grande masse",
+   "division": "43"
+  },
+  {
+   "code": "43.13Y",
+   "label": "Forages et sondages",
+   "division": "43"
+  },
+  {
+   "code": "43.21G",
+   "label": "Travaux d'installation électrique dans tous locaux",
+   "division": "43"
+  },
+  {
+   "code": "43.21H",
+   "label": "Travaux d'installation électrique sur la voie",
+   "division": "43"
+  },
+  {
+   "code": "43.22G",
+   "label": "Travaux d'installation d'eau et de gaz en tous locaux",
+   "division": "43"
+  },
+  {
+   "code": "43.22H",
+   "label": "Travaux d'installation d'équipements thermiques et de climatisation",
+   "division": "43"
+  },
+  {
+   "code": "43.23Y",
+   "label": "Mise en place de l’isolation",
+   "division": "43"
+  },
+  {
+   "code": "43.24Y",
+   "label": "Autres travaux d’installation",
+   "division": "43"
+  },
+  {
+   "code": "43.31Y",
+   "label": "Travaux de plâtrerie",
+   "division": "43"
+  },
+  {
+   "code": "43.32G",
+   "label": "Travaux de menuiserie bois et PVC",
+   "division": "43"
+  },
+  {
+   "code": "43.32H",
+   "label": "Travaux de menuiserie métallique",
+   "division": "43"
+  },
+  {
+   "code": "43.33Y",
+   "label": "Travaux de revêtement des sols et des murs",
+   "division": "43"
+  },
+  {
+   "code": "43.34G",
+   "label": "Travaux de peinture",
+   "division": "43"
+  },
+  {
+   "code": "43.34H",
+   "label": "Travaux de vitrerie",
+   "division": "43"
+  },
+  {
+   "code": "43.35Y",
+   "label": "Autres travaux de finition",
+   "division": "43"
+  },
+  {
+   "code": "43.41G",
+   "label": "Travaux de charpente",
+   "division": "43"
+  },
+  {
+   "code": "43.41H",
+   "label": "Travaux de couverture par éléments",
+   "division": "43"
+  },
+  {
+   "code": "43.41J",
+   "label": "Travaux d'étanchéification pour la toiture",
+   "division": "43"
+  },
+  {
+   "code": "43.42G",
+   "label": "Travaux de montage d’éléments de construction préfabriqués pour bâtiments, en acier",
+   "division": "43"
+  },
+  {
+   "code": "43.42H",
+   "label": "Travaux de montage d’éléments de construction préfabriqués pour bâtiments, en bois",
+   "division": "43"
+  },
+  {
+   "code": "43.42J",
+   "label": "Autres travaux de construction spécialisés dans la construction de bâtiments n.c.a.",
+   "division": "43"
+  },
+  {
+   "code": "43.50Y",
+   "label": "Travaux de construction spécialisés en génie civil",
+   "division": "43"
+  },
+  {
+   "code": "43.60Y",
+   "label": "Activités de service d’intermédiation pour des travaux de construction spécialisés",
+   "division": "43"
+  },
+  {
+   "code": "43.91Y",
+   "label": "Travaux de maçonnerie et de pose de briques",
+   "division": "43"
+  },
+  {
+   "code": "43.99G",
+   "label": "Location avec opérateur d’équipement de construction",
+   "division": "43"
+  },
+  {
+   "code": "43.99H",
+   "label": "Tous les autres travaux de construction spécialisés n.c.a.",
+   "division": "43"
+  },
+  {
+   "code": "46.11Y",
+   "label": "Activités d’intermédiaire du commerce de gros en matières premières agricoles, animaux vivants, matières premières textiles et produits semi-finis",
+   "division": "46"
+  },
+  {
+   "code": "46.12Y",
+   "label": "Activités d’intermédiaire du commerce de gros en combustibles, minerais, métaux et produits chimiques",
+   "division": "46"
+  },
+  {
+   "code": "46.13Y",
+   "label": "Activités d’intermédiaire du commerce de gros en bois et matériaux de construction",
+   "division": "46"
+  },
+  {
+   "code": "46.14Y",
+   "label": "Activités d’intermédiaire du commerce de gros en machines, équipements industriels, navires et avions",
+   "division": "46"
+  },
+  {
+   "code": "46.15Y",
+   "label": "Activités d’intermédiaire du commerce de gros en meubles, biens domestiques et quincaillerie",
+   "division": "46"
+  },
+  {
+   "code": "46.16Y",
+   "label": "Activités d’intermédiaire du commerce de gros en textiles, habillement, fourrures, chaussures et articles en cuir",
+   "division": "46"
+  },
+  {
+   "code": "46.17G",
+   "label": "Activités d’intermédiation des centrales d’achat alimentaires",
+   "division": "46"
+  },
+  {
+   "code": "46.17H",
+   "label": "Autres activités d'intermédiaire du commerce de gros en denrées, boissons et tabac",
+   "division": "46"
+  },
+  {
+   "code": "46.18Y",
+   "label": "Activités d’intermédiaire spécialisé dans le commerce de gros d’autres produits spécifiques",
+   "division": "46"
+  },
+  {
+   "code": "46.19G",
+   "label": "Activités d’intermédiation des centrales d’achat non spécialisées",
+   "division": "46"
+  },
+  {
+   "code": "46.19H",
+   "label": "Autres activités d'intermédiaire non spécialisé du commerce de gros",
+   "division": "46"
+  },
+  {
+   "code": "46.21Y",
+   "label": "Commerce de gros de céréales, de tabac non manufacturé, de semences et d’aliments pour animaux",
+   "division": "46"
+  },
+  {
+   "code": "46.22Y",
+   "label": "Commerce de gros de fleurs et de plantes",
+   "division": "46"
+  },
+  {
+   "code": "46.23Y",
+   "label": "Commerce de gros d’animaux vivants",
+   "division": "46"
+  },
+  {
+   "code": "46.24Y",
+   "label": "Commerce de gros de cuirs et de peaux",
+   "division": "46"
+  },
+  {
+   "code": "46.31Y",
+   "label": "Commerce de gros de fruits et légumes",
+   "division": "46"
+  },
+  {
+   "code": "46.32G",
+   "label": "Commerce de gros de viandes et de produits à base de viande",
+   "division": "46"
+  },
+  {
+   "code": "46.32H",
+   "label": "Commerce de gros de poissons, crustacés et mollusques et de produits à base de poisson",
+   "division": "46"
+  },
+  {
+   "code": "46.33Y",
+   "label": "Commerce de gros de produits laitiers, œufs, huiles et matières grasses comestibles",
+   "division": "46"
+  },
+  {
+   "code": "46.34Y",
+   "label": "Commerce de gros de boissons",
+   "division": "46"
+  },
+  {
+   "code": "46.35Y",
+   "label": "Commerce de gros de produits à base de tabac",
+   "division": "46"
+  },
+  {
+   "code": "46.36Y",
+   "label": "Commerce de gros de sucre, chocolat et confiserie",
+   "division": "46"
+  },
+  {
+   "code": "46.37Y",
+   "label": "Commerce de gros de café, thé, cacao et épices",
+   "division": "46"
+  },
+  {
+   "code": "46.38Y",
+   "label": "Commerce de gros d’autres denrées alimentaires",
+   "division": "46"
+  },
+  {
+   "code": "46.39Y",
+   "label": "Commerce de gros non spécialisé de denrées, boissons et tabac",
+   "division": "46"
+  },
+  {
+   "code": "46.41Y",
+   "label": "Commerce de gros de textiles",
+   "division": "46"
+  },
+  {
+   "code": "46.42Y",
+   "label": "Commerce de gros d’habillement et de chaussures",
+   "division": "46"
+  },
+  {
+   "code": "46.43G",
+   "label": "Commerce de gros d’appareils de génie climatique",
+   "division": "46"
+  },
+  {
+   "code": "46.43H",
+   "label": "Commerce de gros d’autres appareils électroménagers",
+   "division": "46"
+  },
+  {
+   "code": "46.44Y",
+   "label": "Commerce de gros de vaisselle, verrerie et produits d’entretien",
+   "division": "46"
+  },
+  {
+   "code": "46.45Y",
+   "label": "Commerce de gros de parfumerie et de produits de beauté",
+   "division": "46"
+  },
+  {
+   "code": "46.46Y",
+   "label": "Commerce de gros de produits pharmaceutiques et médicaux",
+   "division": "46"
+  },
+  {
+   "code": "46.47Y",
+   "label": "Commerce de gros de meubles à usage domestique, de bureau et de magasin, de tapis et d’appareils d’éclairage",
+   "division": "46"
+  },
+  {
+   "code": "46.48Y",
+   "label": "Commerce de gros d’articles d’horlogerie et de bijouterie",
+   "division": "46"
+  },
+  {
+   "code": "46.49Y",
+   "label": "Commerce de gros d’autres biens domestiques",
+   "division": "46"
+  },
+  {
+   "code": "46.50Y",
+   "label": "Commerce de gros d’équipements de l’information et de la communication",
+   "division": "46"
+  },
+  {
+   "code": "46.61Y",
+   "label": "Commerce de gros de matériel agricole",
+   "division": "46"
+  },
+  {
+   "code": "46.62Y",
+   "label": "Commerce de gros de machines-outils",
+   "division": "46"
+  },
+  {
+   "code": "46.63Y",
+   "label": "Commerce de gros de machines pour l’extraction, la construction et le génie civil",
+   "division": "46"
+  },
+  {
+   "code": "46.64G",
+   "label": "Commerce de gros d’autre matériel électrique",
+   "division": "46"
+  },
+  {
+   "code": "46.64H",
+   "label": "Commerce de gros de matériels de manutention et de levage",
+   "division": "46"
+  },
+  {
+   "code": "46.64J",
+   "label": "Commerce de gros d’autres machines et équipements pour l’industrie et le transport",
+   "division": "46"
+  },
+  {
+   "code": "46.64K",
+   "label": "Commerce de gros d’autres machines et équipements pour le commerce et les services",
+   "division": "46"
+  },
+  {
+   "code": "46.71G",
+   "label": "Commerce de gros de véhicules automobiles légers (moins de 3,5 tonnes)",
+   "division": "46"
+  },
+  {
+   "code": "46.71H",
+   "label": "Commerce de gros d’autres véhicules automobiles",
+   "division": "46"
+  },
+  {
+   "code": "46.72Y",
+   "label": "Commerce de gros de pièces et accessoires de véhicules automobiles",
+   "division": "46"
+  },
+  {
+   "code": "46.73Y",
+   "label": "Commerce de gros de motocycles et de pièces et accessoires pour motocycles",
+   "division": "46"
+  },
+  {
+   "code": "46.81Y",
+   "label": "Commerce de gros de combustibles solides, liquides et gazeux et de produits annexes",
+   "division": "46"
+  },
+  {
+   "code": "46.82Y",
+   "label": "Commerce de gros de minerais et de métaux",
+   "division": "46"
+  },
+  {
+   "code": "46.83G",
+   "label": "Commerce de gros de bois et matériaux de construction",
+   "division": "46"
+  },
+  {
+   "code": "46.83H",
+   "label": "Commerce de gros d’appareils sanitaires",
+   "division": "46"
+  },
+  {
+   "code": "46.83J",
+   "label": "Commerce de gros de matériaux de décoration",
+   "division": "46"
+  },
+  {
+   "code": "46.84G",
+   "label": "Commerce de gros de quincaillerie et de matériel de bricolage",
+   "division": "46"
+  },
+  {
+   "code": "46.84H",
+   "label": "Commerce de gros de fournitures pour plomberie et chauffage",
+   "division": "46"
+  },
+  {
+   "code": "46.85Y",
+   "label": "Commerce de gros de produits chimiques",
+   "division": "46"
+  },
+  {
+   "code": "46.86Y",
+   "label": "Commerce de gros d’autres produits intermédiaires",
+   "division": "46"
+  },
+  {
+   "code": "46.87Y",
+   "label": "Commerce de gros de déchets et débris",
+   "division": "46"
+  },
+  {
+   "code": "46.89Y",
+   "label": "Autre commerce de gros spécialisé n.c.a.",
+   "division": "46"
+  },
+  {
+   "code": "46.90Y",
+   "label": "Commerce de gros non spécialisé",
+   "division": "46"
+  },
+  {
+   "code": "47.11G",
+   "label": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de moins de 120 m²",
+   "division": "47"
+  },
+  {
+   "code": "47.11H",
+   "label": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de 120 à 400 m² (supérette)",
+   "division": "47"
+  },
+  {
+   "code": "47.11J",
+   "label": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de 400 à 2500 m² (supermarché)",
+   "division": "47"
+  },
+  {
+   "code": "47.11K",
+   "label": "Commerce de détail non spécialisé à prédominance alimentaire en magasin de plus de 2500 m² (hypermarché)",
+   "division": "47"
+  },
+  {
+   "code": "47.11L",
+   "label": "Commerce de détail non spécialisé à prédominance alimentaire hors magasin",
+   "division": "47"
+  },
+  {
+   "code": "47.12G",
+   "label": "Autre commerce de détail non spécialisé en magasin de plus de 2500 m² (grand magasin)",
+   "division": "47"
+  },
+  {
+   "code": "47.12H",
+   "label": "Autre commerce de détail non spécialisé en magasin de moins de 2500 m² ou hors magasin",
+   "division": "47"
+  },
+  {
+   "code": "47.21Y",
+   "label": "Commerce de détail de fruits et légumes",
+   "division": "47"
+  },
+  {
+   "code": "47.22Y",
+   "label": "Commerce de détail de viande et de produits à base de viande",
+   "division": "47"
+  },
+  {
+   "code": "47.23Y",
+   "label": "Commerce de détail de poisson, de crustacés et de mollusques",
+   "division": "47"
+  },
+  {
+   "code": "47.24Y",
+   "label": "Commerce de détail de pain, de pâtisserie et de confiserie",
+   "division": "47"
+  },
+  {
+   "code": "47.25Y",
+   "label": "Commerce de détail de boissons",
+   "division": "47"
+  },
+  {
+   "code": "47.26Y",
+   "label": "Commerce de détail de produits à base de tabac",
+   "division": "47"
+  },
+  {
+   "code": "47.27G",
+   "label": "Commerce de détail de produits laitiers et d'œufs",
+   "division": "47"
+  },
+  {
+   "code": "47.27H",
+   "label": "Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a.",
+   "division": "47"
+  },
+  {
+   "code": "47.30Y",
+   "label": "Commerce de détail de carburants",
+   "division": "47"
+  },
+  {
+   "code": "47.40Y",
+   "label": "Commerce de détail d’équipements de l’information et de la communication",
+   "division": "47"
+  },
+  {
+   "code": "47.51Y",
+   "label": "Commerce de détail de textiles",
+   "division": "47"
+  },
+  {
+   "code": "47.52G",
+   "label": "Commerce de détail de quincaillerie, de matériaux de construction et de bricolage, de peinture et de verre en magasin de moins de 400 m²",
+   "division": "47"
+  },
+  {
+   "code": "47.52H",
+   "label": "Commerce de détail de quincaillerie, de matériaux de construction et de bricolage, de peinture et de verre en magasin de plus de 400 m² ou hors magasin",
+   "division": "47"
+  },
+  {
+   "code": "47.53Y",
+   "label": "Commerce de détail de tapis, moquettes et revêtements de murs et de sols",
+   "division": "47"
+  },
+  {
+   "code": "47.54Y",
+   "label": "Commerce de détail d’appareils électroménagers",
+   "division": "47"
+  },
+  {
+   "code": "47.55G",
+   "label": "Commerce de détail de meubles",
+   "division": "47"
+  },
+  {
+   "code": "47.55H",
+   "label": "Commerce de détail d'appareils d’éclairage, de vaisselle et d’autres équipements du foyer",
+   "division": "47"
+  },
+  {
+   "code": "47.61Y",
+   "label": "Commerce de détail de livres",
+   "division": "47"
+  },
+  {
+   "code": "47.62Y",
+   "label": "Commerce de détail de journaux et autres publications périodiques et de papeterie",
+   "division": "47"
+  },
+  {
+   "code": "47.63Y",
+   "label": "Commerce de détail d’articles de sport",
+   "division": "47"
+  },
+  {
+   "code": "47.64Y",
+   "label": "Commerce de détail de jeux et jouets",
+   "division": "47"
+  },
+  {
+   "code": "47.69Y",
+   "label": "Commerce de détail de biens culturels et de loisirs n.c.a.",
+   "division": "47"
+  },
+  {
+   "code": "47.71Y",
+   "label": "Commerce de détail d’habillement",
+   "division": "47"
+  },
+  {
+   "code": "47.72G",
+   "label": "Commerce de détail de chaussures",
+   "division": "47"
+  },
+  {
+   "code": "47.72H",
+   "label": "Commerce de détail de maroquinerie et d'articles de voyage",
+   "division": "47"
+  },
+  {
+   "code": "47.73Y",
+   "label": "Commerce de détail de produits pharmaceutiques",
+   "division": "47"
+  },
+  {
+   "code": "47.74G",
+   "label": "Commerce de détail d'optique",
+   "division": "47"
+  },
+  {
+   "code": "47.74H",
+   "label": "Commerce de détail d’autres articles médicaux et orthopédiques",
+   "division": "47"
+  },
+  {
+   "code": "47.75Y",
+   "label": "Commerce de détail de parfumerie et de produits de beauté",
+   "division": "47"
+  },
+  {
+   "code": "47.76Y",
+   "label": "Commerce de détail de fleurs, plantes, engrais, animaux de compagnie et aliments pour ces animaux",
+   "division": "47"
+  },
+  {
+   "code": "47.77Y",
+   "label": "Commerce de détail d’articles d’horlogerie et de bijouterie",
+   "division": "47"
+  },
+  {
+   "code": "47.78G",
+   "label": "Commerce de détail de charbons et combustibles",
+   "division": "47"
+  },
+  {
+   "code": "47.78H",
+   "label": "Commerce de détail spécialisé d’autres biens neufs n.c.a.",
+   "division": "47"
+  },
+  {
+   "code": "47.79G",
+   "label": "Commerce de détail d’antiquités et livres anciens",
+   "division": "47"
+  },
+  {
+   "code": "47.79H",
+   "label": "Commerce de détail d’autres biens d’occasion",
+   "division": "47"
+  },
+  {
+   "code": "47.81Y",
+   "label": "Commerce de détail de véhicules automobiles",
+   "division": "47"
+  },
+  {
+   "code": "47.82Y",
+   "label": "Commerce de détail de pièces et accessoires de véhicules automobiles",
+   "division": "47"
+  },
+  {
+   "code": "47.83Y",
+   "label": "Commerce de détail de motocycles et de pièces et accessoires de motocycles",
+   "division": "47"
+  },
+  {
+   "code": "47.91Y",
+   "label": "Activités de service d’intermédiation pour le commerce de détail non spécialisé",
+   "division": "47"
+  },
+  {
+   "code": "47.92G",
+   "label": "Activités de service d’intermédiation pour le commerce de détail de véhicules automobiles",
+   "division": "47"
+  },
+  {
+   "code": "47.92H",
+   "label": "Activités de service d’intermédiation pour le commerce de détail de journaux et de produits à base de tabac",
+   "division": "47"
+  },
+  {
+   "code": "47.92J",
+   "label": "Activités de service d'intermédiation pour le commerce de détail spécialisé d’autres biens",
+   "division": "47"
+  },
+  {
+   "code": "49.11Y",
+   "label": "Transport ferroviaire lourd de voyageurs",
+   "division": "49"
+  },
+  {
+   "code": "49.12Y",
+   "label": "Autre transport ferroviaire de voyageurs",
+   "division": "49"
+  },
+  {
+   "code": "49.20Y",
+   "label": "Transport ferroviaire de fret",
+   "division": "49"
+  },
+  {
+   "code": "49.31G",
+   "label": "Transport régulier urbain et suburbain de voyageurs par route",
+   "division": "49"
+  },
+  {
+   "code": "49.31H",
+   "label": "Autre transport régulier de voyageurs par route",
+   "division": "49"
+  },
+  {
+   "code": "49.32Y",
+   "label": "Transport non régulier de voyageurs par route",
+   "division": "49"
+  },
+  {
+   "code": "49.33G",
+   "label": "Transport de personnes par taxi",
+   "division": "49"
+  },
+  {
+   "code": "49.33H",
+   "label": "Autre transport de personnes sur demande par véhicule avec chauffeur",
+   "division": "49"
+  },
+  {
+   "code": "49.34Y",
+   "label": "Transport de voyageurs par téléphériques et remontées mécaniques",
+   "division": "49"
+  },
+  {
+   "code": "49.39Y",
+   "label": "Autre transport terrestre de voyageurs n.c.a.",
+   "division": "49"
+  },
+  {
+   "code": "49.41G",
+   "label": "Transport routier de fret longue distance",
+   "division": "49"
+  },
+  {
+   "code": "49.41H",
+   "label": "Transport routier de fret régional et de proximité",
+   "division": "49"
+  },
+  {
+   "code": "49.41J",
+   "label": "Location de camions avec chauffeur",
+   "division": "49"
+  },
+  {
+   "code": "49.42Y",
+   "label": "Services de déménagement",
+   "division": "49"
+  },
+  {
+   "code": "49.50Y",
+   "label": "Transport par conduites",
+   "division": "49"
+  },
+  {
+   "code": "50.10Y",
+   "label": "Transports maritimes et côtiers de passagers",
+   "division": "50"
+  },
+  {
+   "code": "50.20Y",
+   "label": "Transports maritimes et côtiers de fret",
+   "division": "50"
+  },
+  {
+   "code": "50.30Y",
+   "label": "Transports fluviaux de passagers",
+   "division": "50"
+  },
+  {
+   "code": "50.40Y",
+   "label": "Transports fluviaux de fret",
+   "division": "50"
+  },
+  {
+   "code": "51.10Y",
+   "label": "Transports aériens de passagers",
+   "division": "51"
+  },
+  {
+   "code": "51.21Y",
+   "label": "Transports aériens de fret",
+   "division": "51"
+  },
+  {
+   "code": "51.22Y",
+   "label": "Transports spatiaux",
+   "division": "51"
+  },
+  {
+   "code": "52.10G",
+   "label": "Entreposage et stockage frigorifique",
+   "division": "52"
+  },
+  {
+   "code": "52.10H",
+   "label": "Entreposage et stockage non frigorifique",
+   "division": "52"
+  },
+  {
+   "code": "52.21Y",
+   "label": "Services auxiliaires des transports terrestres",
+   "division": "52"
+  },
+  {
+   "code": "52.22Y",
+   "label": "Services auxiliaires des transports par eau",
+   "division": "52"
+  },
+  {
+   "code": "52.23Y",
+   "label": "Services auxiliaires des transports aériens",
+   "division": "52"
+  },
+  {
+   "code": "52.24G",
+   "label": "Manutention portuaire",
+   "division": "52"
+  },
+  {
+   "code": "52.24H",
+   "label": "Manutention non portuaire",
+   "division": "52"
+  },
+  {
+   "code": "52.25Y",
+   "label": "Activités de service logistique",
+   "division": "52"
+  },
+  {
+   "code": "52.26Y",
+   "label": "Autres activités de soutien pour les transports",
+   "division": "52"
+  },
+  {
+   "code": "52.31Y",
+   "label": "Activités de service d’intermédiation pour le transport de fret",
+   "division": "52"
+  },
+  {
+   "code": "52.32Y",
+   "label": "Activités de service d’intermédiation pour le transport de passagers",
+   "division": "52"
+  },
+  {
+   "code": "53.10Y",
+   "label": "Activités de poste dans le cadre d’une obligation de service universel",
+   "division": "53"
+  },
+  {
+   "code": "53.20G",
+   "label": "Livraison de colis",
+   "division": "53"
+  },
+  {
+   "code": "53.20H",
+   "label": "Livraison à domicile de repas et autres activités de poste et de courrier n.c.a.",
+   "division": "53"
+  },
+  {
+   "code": "53.30Y",
+   "label": "Activités de service d’intermédiation pour des activités de poste et de courrier",
+   "division": "53"
+  },
+  {
+   "code": "55.10Y",
+   "label": "Hôtels et hébergement similaire",
+   "division": "55"
+  },
+  {
+   "code": "55.20Y",
+   "label": "Hébergement touristique et autre hébergement de courte durée",
+   "division": "55"
+  },
+  {
+   "code": "55.30Y",
+   "label": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
+   "division": "55"
+  },
+  {
+   "code": "55.40Y",
+   "label": "Activités de service d’intermédiation pour l’hébergement",
+   "division": "55"
+  },
+  {
+   "code": "55.90Y",
+   "label": "Autres hébergements",
+   "division": "55"
+  },
+  {
+   "code": "56.11G",
+   "label": "Restauration traditionnelle",
+   "division": "56"
+  },
+  {
+   "code": "56.11H",
+   "label": "Cafétérias et autres libres services",
+   "division": "56"
+  },
+  {
+   "code": "56.11J",
+   "label": "Restauration de type rapide",
+   "division": "56"
+  },
+  {
+   "code": "56.12Y",
+   "label": "Activités de service de restauration mobile",
+   "division": "56"
+  },
+  {
+   "code": "56.21Y",
+   "label": "Activités de traiteur événementiel",
+   "division": "56"
+  },
+  {
+   "code": "56.22Y",
+   "label": "Activités de service contractuel de restauration et autres activités de service de restauration",
+   "division": "56"
+  },
+  {
+   "code": "56.30Y",
+   "label": "Activités de débit de boissons",
+   "division": "56"
+  },
+  {
+   "code": "56.40Y",
+   "label": "Activités de service d’intermédiation pour des activités de service de restauration",
+   "division": "56"
+  },
+  {
+   "code": "58.11Y",
+   "label": "Édition de livres",
+   "division": "58"
+  },
+  {
+   "code": "58.12Y",
+   "label": "Édition de journaux",
+   "division": "58"
+  },
+  {
+   "code": "58.13Y",
+   "label": "Édition de revues et de périodiques",
+   "division": "58"
+  },
+  {
+   "code": "58.19Y",
+   "label": "Autres activités d’édition, à l’exception de l’édition de logiciels",
+   "division": "58"
+  },
+  {
+   "code": "58.21Y",
+   "label": "Édition de jeux vidéo",
+   "division": "58"
+  },
+  {
+   "code": "58.29Y",
+   "label": "Édition d’autres logiciels",
+   "division": "58"
+  },
+  {
+   "code": "59.11G",
+   "label": "Production de films et programmes audiovisuels",
+   "division": "59"
+  },
+  {
+   "code": "59.11H",
+   "label": "Production de films institutionnels et publicitaires",
+   "division": "59"
+  },
+  {
+   "code": "59.11J",
+   "label": "Production de films pour le cinéma",
+   "division": "59"
+  },
+  {
+   "code": "59.11K",
+   "label": "Production de films et programmes d'animation",
+   "division": "59"
+  },
+  {
+   "code": "59.12Y",
+   "label": "Post-production de films cinématographiques, de vidéos et de programmes de télévision",
+   "division": "59"
+  },
+  {
+   "code": "59.13Y",
+   "label": "Distribution de films cinématographiques et de vidéos",
+   "division": "59"
+  },
+  {
+   "code": "59.14Y",
+   "label": "Projection de films cinématographiques",
+   "division": "59"
+  },
+  {
+   "code": "59.20Y",
+   "label": "Enregistrement sonore et édition musicale",
+   "division": "59"
+  },
+  {
+   "code": "60.10Y",
+   "label": "Radiodiffusion et activités de distribution de contenu audio",
+   "division": "60"
+  },
+  {
+   "code": "60.20G",
+   "label": "Programmation de télévision et télédiffusion",
+   "division": "60"
+  },
+  {
+   "code": "60.20H",
+   "label": "Édition de services de médias à la demande",
+   "division": "60"
+  },
+  {
+   "code": "60.31Y",
+   "label": "Activités d’agence de presse",
+   "division": "60"
+  },
+  {
+   "code": "60.39Y",
+   "label": "Autres activités de distribution de contenu",
+   "division": "60"
+  },
+  {
+   "code": "61.10Y",
+   "label": "Activités de télécommunications filaires, sans fil et satellitaires",
+   "division": "61"
+  },
+  {
+   "code": "61.20Y",
+   "label": "Activités de revente de télécommunications et activités de service d’intermédiation pour les télécommunications",
+   "division": "61"
+  },
+  {
+   "code": "61.90Y",
+   "label": "Autres activités de télécommunications",
+   "division": "61"
+  },
+  {
+   "code": "62.10Y",
+   "label": "Activités de programmation informatique",
+   "division": "62"
+  },
+  {
+   "code": "62.20G",
+   "label": "Conseil en systèmes et logiciels informatiques",
+   "division": "62"
+  },
+  {
+   "code": "62.20H",
+   "label": "Gestion d'installations informatiques et maintenance de systèmes et d’applications informatiques",
+   "division": "62"
+  },
+  {
+   "code": "62.90Y",
+   "label": "Autres activités de service informatique",
+   "division": "62"
+  },
+  {
+   "code": "63.10Y",
+   "label": "Infrastructure informatique, traitement de données, hébergement et activités connexes",
+   "division": "63"
+  },
+  {
+   "code": "63.91Y",
+   "label": "Activités de portail de recherche sur le web",
+   "division": "63"
+  },
+  {
+   "code": "63.92Y",
+   "label": "Autres activités de service d’information",
+   "division": "63"
+  },
+  {
+   "code": "64.11Y",
+   "label": "Activités de banque centrale",
+   "division": "64"
+  },
+  {
+   "code": "64.19Y",
+   "label": "Autre intermédiation monétaire",
+   "division": "64"
+  },
+  {
+   "code": "64.21Y",
+   "label": "Activités de société holding",
+   "division": "64"
+  },
+  {
+   "code": "64.22Y",
+   "label": "Activités de conduit de financement",
+   "division": "64"
+  },
+  {
+   "code": "64.31Y",
+   "label": "Activités de fonds d’investissement sur le marché monétaire ou non monétaire",
+   "division": "64"
+  },
+  {
+   "code": "64.32Y",
+   "label": "Activités de fiducie, comptes de patrimoine et d’agence",
+   "division": "64"
+  },
+  {
+   "code": "64.91Y",
+   "label": "Crédit-bail",
+   "division": "64"
+  },
+  {
+   "code": "64.92Y",
+   "label": "Autre distribution de crédit",
+   "division": "64"
+  },
+  {
+   "code": "64.99Y",
+   "label": "Autres activités des services financiers, hors assurance et fonds de pension, n.c.a.",
+   "division": "64"
+  },
+  {
+   "code": "65.11Y",
+   "label": "Assurance vie",
+   "division": "65"
+  },
+  {
+   "code": "65.12Y",
+   "label": "Assurances non-vie",
+   "division": "65"
+  },
+  {
+   "code": "65.20Y",
+   "label": "Réassurance",
+   "division": "65"
+  },
+  {
+   "code": "65.30Y",
+   "label": "Fonds de pension",
+   "division": "65"
+  },
+  {
+   "code": "66.11Y",
+   "label": "Administration de marchés financiers",
+   "division": "66"
+  },
+  {
+   "code": "66.12Y",
+   "label": "Courtage de valeurs mobilières et de matières premières",
+   "division": "66"
+  },
+  {
+   "code": "66.19G",
+   "label": "Activités des unités non productives support de patrimoine mobilier",
+   "division": "66"
+  },
+  {
+   "code": "66.19H",
+   "label": "Autres activités auxiliaires de services financiers, hors assurance et caisses de retraite, n.c.a.",
+   "division": "66"
+  },
+  {
+   "code": "66.21Y",
+   "label": "Évaluation des risques et dommages",
+   "division": "66"
+  },
+  {
+   "code": "66.22Y",
+   "label": "Activités des agents et courtiers d’assurances",
+   "division": "66"
+  },
+  {
+   "code": "66.29Y",
+   "label": "Activités auxiliaires d’assurance et de fonds de pension n.c.a.",
+   "division": "66"
+  },
+  {
+   "code": "66.30Y",
+   "label": "Activités de gestion de fonds",
+   "division": "66"
+  },
+  {
+   "code": "68.11Y",
+   "label": "Achat et vente de biens propres",
+   "division": "68"
+  },
+  {
+   "code": "68.12Y",
+   "label": "Promotion immobilière",
+   "division": "68"
+  },
+  {
+   "code": "68.20G",
+   "label": "Location de logements",
+   "division": "68"
+  },
+  {
+   "code": "68.20H",
+   "label": "Location et exploitation d'autres biens immobiliers propres ou loués",
+   "division": "68"
+  },
+  {
+   "code": "68.31Y",
+   "label": "Activités de service d’intermédiation pour les activités immobilières",
+   "division": "68"
+  },
+  {
+   "code": "68.32G",
+   "label": "Activités des unités non productives support de patrimoine immobilier",
+   "division": "68"
+  },
+  {
+   "code": "68.32H",
+   "label": "Autres activités immobilières pour compte de tiers n.c.a.",
+   "division": "68"
+  },
+  {
+   "code": "69.10Y",
+   "label": "Activités juridiques",
+   "division": "69"
+  },
+  {
+   "code": "69.20Y",
+   "label": "Activités de comptabilité, de tenue de comptes et d’audit ; conseil fiscal",
+   "division": "69"
+  },
+  {
+   "code": "70.10Y",
+   "label": "Activités des sièges sociaux",
+   "division": "70"
+  },
+  {
+   "code": "70.20Y",
+   "label": "Activités de conseil pour les affaires et autre conseil de gestion",
+   "division": "70"
+  },
+  {
+   "code": "71.11Y",
+   "label": "Activités d’architecture",
+   "division": "71"
+  },
+  {
+   "code": "71.12Y",
+   "label": "Activités d’ingénierie et de conseil technique connexe",
+   "division": "71"
+  },
+  {
+   "code": "71.20G",
+   "label": "Contrôle technique des véhicules",
+   "division": "71"
+  },
+  {
+   "code": "71.20H",
+   "label": "Analyses, essais et inspections techniques",
+   "division": "71"
+  },
+  {
+   "code": "72.10G",
+   "label": "Recherche et développement en biotechnologies",
+   "division": "72"
+  },
+  {
+   "code": "72.10H",
+   "label": "Recherche et développement en autres sciences physiques et naturelles",
+   "division": "72"
+  },
+  {
+   "code": "72.20Y",
+   "label": "Recherche et développement en sciences humaines et sociales",
+   "division": "72"
+  },
+  {
+   "code": "73.11Y",
+   "label": "Activités d’agence de publicité",
+   "division": "73"
+  },
+  {
+   "code": "73.12Y",
+   "label": "Régie publicitaire de médias",
+   "division": "73"
+  },
+  {
+   "code": "73.20Y",
+   "label": "Études de marché et sondages",
+   "division": "73"
+  },
+  {
+   "code": "73.30Y",
+   "label": "Activités de relations publiques et de communication",
+   "division": "73"
+  },
+  {
+   "code": "74.11Y",
+   "label": "Activités de design pour la création de mode ou les produits industriels",
+   "division": "74"
+  },
+  {
+   "code": "74.12Y",
+   "label": "Activités de design graphique et de communication visuelle",
+   "division": "74"
+  },
+  {
+   "code": "74.13Y",
+   "label": "Activités de design d’intérieur",
+   "division": "74"
+  },
+  {
+   "code": "74.14Y",
+   "label": "Autres activités spécialisées de design",
+   "division": "74"
+  },
+  {
+   "code": "74.20Y",
+   "label": "Activités photographiques",
+   "division": "74"
+  },
+  {
+   "code": "74.30Y",
+   "label": "Activités de traduction et d’interprétation",
+   "division": "74"
+  },
+  {
+   "code": "74.91Y",
+   "label": "Activités de courtage et de marketing de brevets",
+   "division": "74"
+  },
+  {
+   "code": "74.99Y",
+   "label": "Toutes les autres activités spécialisées, scientifiques et techniques n.c.a.",
+   "division": "74"
+  },
+  {
+   "code": "75.00Y",
+   "label": "Activités vétérinaires",
+   "division": "75"
+  },
+  {
+   "code": "77.11Y",
+   "label": "Location et location-bail de voitures et véhicules automobiles légers",
+   "division": "77"
+  },
+  {
+   "code": "77.12Y",
+   "label": "Location et location-bail de camions",
+   "division": "77"
+  },
+  {
+   "code": "77.21Y",
+   "label": "Location et location-bail d’articles de loisirs et de sport",
+   "division": "77"
+  },
+  {
+   "code": "77.22Y",
+   "label": "Location et location-bail d’autres biens personnels et domestiques",
+   "division": "77"
+  },
+  {
+   "code": "77.31Y",
+   "label": "Location et location-bail de matériel agricole",
+   "division": "77"
+  },
+  {
+   "code": "77.32Y",
+   "label": "Location et location-bail de machines et équipements pour la construction et le génie civil",
+   "division": "77"
+  },
+  {
+   "code": "77.33Y",
+   "label": "Location et location-bail de machines et équipements de bureau et d’ordinateurs",
+   "division": "77"
+  },
+  {
+   "code": "77.34Y",
+   "label": "Location et location-bail de matériels de transport par eau",
+   "division": "77"
+  },
+  {
+   "code": "77.35Y",
+   "label": "Location et location-bail de matériels de transport aérien",
+   "division": "77"
+  },
+  {
+   "code": "77.39Y",
+   "label": "Location et location-bail d’autres machines, équipements et biens n.c.a.",
+   "division": "77"
+  },
+  {
+   "code": "77.40G",
+   "label": "Services de franchise ou de licence de marques",
+   "division": "77"
+  },
+  {
+   "code": "77.40H",
+   "label": "Autre location-bail de propriété intellectuelle et de produits similaires, à l'exception des œuvres soumises à copyright",
+   "division": "77"
+  },
+  {
+   "code": "77.51Y",
+   "label": "Activités de service d’intermédiation pour la location et la location-bail de voitures, camping-cars et caravanes",
+   "division": "77"
+  },
+  {
+   "code": "77.52Y",
+   "label": "Activités de service d’intermédiation pour la location et la location-bail d’autres biens corporels et d’immobilisations incorporelles non financières",
+   "division": "77"
+  },
+  {
+   "code": "78.10Y",
+   "label": "Activités des agences de placement de main-d’œuvre",
+   "division": "78"
+  },
+  {
+   "code": "78.20G",
+   "label": "Activités d’agence de travail temporaire",
+   "division": "78"
+  },
+  {
+   "code": "78.20H",
+   "label": "Autre mise à disposition de ressources humaines",
+   "division": "78"
+  },
+  {
+   "code": "79.11Y",
+   "label": "Activités d’agence de voyage",
+   "division": "79"
+  },
+  {
+   "code": "79.12Y",
+   "label": "Activités de voyagiste",
+   "division": "79"
+  },
+  {
+   "code": "79.90Y",
+   "label": "Autres activités de service de réservation et activités connexes",
+   "division": "79"
+  },
+  {
+   "code": "80.01Y",
+   "label": "Activités d’investigation et de sécurité privée",
+   "division": "80"
+  },
+  {
+   "code": "80.09Y",
+   "label": "Activités de sécurité n.c.a.",
+   "division": "80"
+  },
+  {
+   "code": "81.10Y",
+   "label": "Activités de soutien combinées pour les installations",
+   "division": "81"
+  },
+  {
+   "code": "81.21Y",
+   "label": "Nettoyage courant des bâtiments",
+   "division": "81"
+  },
+  {
+   "code": "81.22Y",
+   "label": "Autres activités de nettoyage des bâtiments et nettoyage industriel",
+   "division": "81"
+  },
+  {
+   "code": "81.23G",
+   "label": "Désinfection, désinsectisation, dératisation",
+   "division": "81"
+  },
+  {
+   "code": "81.23H",
+   "label": "Autres activités de nettoyage n.c.a.",
+   "division": "81"
+  },
+  {
+   "code": "81.30Y",
+   "label": "Activités de service d’aménagement paysager",
+   "division": "81"
+  },
+  {
+   "code": "82.10Y",
+   "label": "Activités de service de bureau et de soutien administratif",
+   "division": "82"
+  },
+  {
+   "code": "82.20Y",
+   "label": "Activités de centre d’appels",
+   "division": "82"
+  },
+  {
+   "code": "82.30Y",
+   "label": "Organisation de salons professionnels et congrès",
+   "division": "82"
+  },
+  {
+   "code": "82.40Y",
+   "label": "Activités de service d’intermédiation pour des services de soutien aux entreprises n.c.a.",
+   "division": "82"
+  },
+  {
+   "code": "82.91Y",
+   "label": "Activités d’agence de recouvrement et de bureau de crédit",
+   "division": "82"
+  },
+  {
+   "code": "82.92Y",
+   "label": "Activités de conditionnement",
+   "division": "82"
+  },
+  {
+   "code": "82.99Y",
+   "label": "Autres activités de service de soutien aux entreprises n.c.a.",
+   "division": "82"
+  },
+  {
+   "code": "84.11Y",
+   "label": "Activités d’administration publique générale",
+   "division": "84"
+  },
+  {
+   "code": "84.12Y",
+   "label": "Réglementation des soins de santé, de l’enseignement, des services culturels et des autres services sociaux",
+   "division": "84"
+  },
+  {
+   "code": "84.13Y",
+   "label": "Réglementation et contribution à l’amélioration de l’efficacité des activités économiques",
+   "division": "84"
+  },
+  {
+   "code": "84.21Y",
+   "label": "Affaires étrangères",
+   "division": "84"
+  },
+  {
+   "code": "84.22Y",
+   "label": "Défense",
+   "division": "84"
+  },
+  {
+   "code": "84.23Y",
+   "label": "Justice",
+   "division": "84"
+  },
+  {
+   "code": "84.24Y",
+   "label": "Activités d’ordre public et de sécurité civile",
+   "division": "84"
+  },
+  {
+   "code": "84.25Y",
+   "label": "Activités de service d’incendie et de secours",
+   "division": "84"
+  },
+  {
+   "code": "84.30G",
+   "label": "Activités générales de sécurité sociale",
+   "division": "84"
+  },
+  {
+   "code": "84.30H",
+   "label": "Gestion des retraites complémentaires",
+   "division": "84"
+  },
+  {
+   "code": "84.30J",
+   "label": "Distribution sociale de revenus",
+   "division": "84"
+  },
+  {
+   "code": "85.10Y",
+   "label": "Enseignement pré-primaire",
+   "division": "85"
+  },
+  {
+   "code": "85.20Y",
+   "label": "Enseignement primaire",
+   "division": "85"
+  },
+  {
+   "code": "85.31Y",
+   "label": "Enseignement secondaire général",
+   "division": "85"
+  },
+  {
+   "code": "85.32Y",
+   "label": "Enseignement secondaire professionnel",
+   "division": "85"
+  },
+  {
+   "code": "85.33Y",
+   "label": "Enseignement post-secondaire non supérieur",
+   "division": "85"
+  },
+  {
+   "code": "85.40Y",
+   "label": "Enseignement supérieur",
+   "division": "85"
+  },
+  {
+   "code": "85.51Y",
+   "label": "Enseignement de disciplines sportives et d’activités de loisirs",
+   "division": "85"
+  },
+  {
+   "code": "85.52Y",
+   "label": "Enseignement culturel",
+   "division": "85"
+  },
+  {
+   "code": "85.53Y",
+   "label": "Enseignement de la conduite",
+   "division": "85"
+  },
+  {
+   "code": "85.59G",
+   "label": "Formation continue d'adultes",
+   "division": "85"
+  },
+  {
+   "code": "85.59H",
+   "label": "Tous les autres enseignements n.c.a.",
+   "division": "85"
+  },
+  {
+   "code": "85.61Y",
+   "label": "Activités de service d’intermédiation dans le domaine de l’appui scolaire et du tutorat",
+   "division": "85"
+  },
+  {
+   "code": "85.69Y",
+   "label": "Activités de soutien à l’enseignement n.c.a.",
+   "division": "85"
+  },
+  {
+   "code": "86.10Y",
+   "label": "Activités hospitalières",
+   "division": "86"
+  },
+  {
+   "code": "86.21Y",
+   "label": "Activités de médecine générale",
+   "division": "86"
+  },
+  {
+   "code": "86.22Y",
+   "label": "Activités de médecine spécialisée",
+   "division": "86"
+  },
+  {
+   "code": "86.23Y",
+   "label": "Activités de soins dentaires",
+   "division": "86"
+  },
+  {
+   "code": "86.91Y",
+   "label": "Activités d’imagerie médicale et de laboratoire d’analyse médicale",
+   "division": "86"
+  },
+  {
+   "code": "86.92Y",
+   "label": "Transport de patients par ambulance",
+   "division": "86"
+  },
+  {
+   "code": "86.93Y",
+   "label": "Activités des psychologues et psychothérapeutes, à l’exception des médecins",
+   "division": "86"
+  },
+  {
+   "code": "86.94G",
+   "label": "Activités de soins infirmiers",
+   "division": "86"
+  },
+  {
+   "code": "86.94H",
+   "label": "Activités de maïeutique",
+   "division": "86"
+  },
+  {
+   "code": "86.95Y",
+   "label": "Activités de physiothérapie",
+   "division": "86"
+  },
+  {
+   "code": "86.96Y",
+   "label": "Activités de médecine traditionnelle, complémentaire et alternative",
+   "division": "86"
+  },
+  {
+   "code": "86.97Y",
+   "label": "Activités de service d’intermédiation pour les services médicaux, dentaires et autres services pour la santé humaine",
+   "division": "86"
+  },
+  {
+   "code": "86.99Y",
+   "label": "Autres activités pour la santé humaine n.c.a.",
+   "division": "86"
+  },
+  {
+   "code": "87.10G",
+   "label": "Activités d’hébergement médicalisé pour personnes âgées",
+   "division": "87"
+  },
+  {
+   "code": "87.10H",
+   "label": "Activités d’hébergement médicalisé pour enfants en situation de handicap",
+   "division": "87"
+  },
+  {
+   "code": "87.10J",
+   "label": "Activités d’hébergement médicalisé pour adultes en situation de handicap et autres activités d’hébergement médicalisé",
+   "division": "87"
+  },
+  {
+   "code": "87.20G",
+   "label": "Activités d’hébergement social pour personnes souffrant de maladie mentale",
+   "division": "87"
+  },
+  {
+   "code": "87.20H",
+   "label": "Activités d’hébergement social pour personnes souffrant de toxicomanie",
+   "division": "87"
+  },
+  {
+   "code": "87.30G",
+   "label": "Activités d’hébergement social pour personnes âgées",
+   "division": "87"
+  },
+  {
+   "code": "87.30H",
+   "label": "Activités d’hébergement social pour personnes en situation de handicap physique",
+   "division": "87"
+  },
+  {
+   "code": "87.91Y",
+   "label": "Activités de service d’intermédiation pour des activités de soins en établissement résidentiel",
+   "division": "87"
+  },
+  {
+   "code": "87.99G",
+   "label": "Activités d’hébergement social pour enfants en difficulté",
+   "division": "87"
+  },
+  {
+   "code": "87.99H",
+   "label": "Activités d’hébergement social pour adultes et familles en difficulté et autres activités d’hébergement social n.c.a.",
+   "division": "87"
+  },
+  {
+   "code": "88.10G",
+   "label": "Activités d’action sociale à domicile",
+   "division": "88"
+  },
+  {
+   "code": "88.10H",
+   "label": "Activités d’accueil ou d’accompagnement sans hébergement d’adultes en situation de handicap ou de personnes âgées",
+   "division": "88"
+  },
+  {
+   "code": "88.10J",
+   "label": "Activités de réadaptation professionnelle et réinsertion, aide par le travail",
+   "division": "88"
+  },
+  {
+   "code": "88.91G",
+   "label": "Accueil de jeunes enfants en structure collective",
+   "division": "88"
+  },
+  {
+   "code": "88.91H",
+   "label": "Accueil de jeunes enfants à domicile",
+   "division": "88"
+  },
+  {
+   "code": "88.91J",
+   "label": "Accueil ou accompagnement sans hébergement d’enfants en situation de handicap",
+   "division": "88"
+  },
+  {
+   "code": "88.99G",
+   "label": "Autre accueil ou accompagnement sans hébergement d’enfants et d’adolescents",
+   "division": "88"
+  },
+  {
+   "code": "88.99H",
+   "label": "Toutes les autres activités d’action sociale sans hébergement n.c.a.",
+   "division": "88"
+  },
+  {
+   "code": "90.11Y",
+   "label": "Activités de création littéraire et de composition musicale",
+   "division": "90"
+  },
+  {
+   "code": "90.12Y",
+   "label": "Activités de création en arts visuels",
+   "division": "90"
+  },
+  {
+   "code": "90.13Y",
+   "label": "Autres activités de création artistique",
+   "division": "90"
+  },
+  {
+   "code": "90.20Y",
+   "label": "Activités de spectacle",
+   "division": "90"
+  },
+  {
+   "code": "90.31G",
+   "label": "Gestion d’installations et de lieux de production et de diffusion des arts visuels",
+   "division": "90"
+  },
+  {
+   "code": "90.31H",
+   "label": "Gestion de salles de spectacle vivant",
+   "division": "90"
+  },
+  {
+   "code": "90.39G",
+   "label": "Activités de production et organisation d'évènements culturels",
+   "division": "90"
+  },
+  {
+   "code": "90.39H",
+   "label": "Activités de soutien technique aux spectacles et aux événements culturels",
+   "division": "90"
+  },
+  {
+   "code": "91.11Y",
+   "label": "Activités des bibliothèques",
+   "division": "91"
+  },
+  {
+   "code": "91.12Y",
+   "label": "Activités des centres d’archives",
+   "division": "91"
+  },
+  {
+   "code": "91.21Y",
+   "label": "Activités des musées et collections",
+   "division": "91"
+  },
+  {
+   "code": "91.22Y",
+   "label": "Activité des monuments et sites historiques",
+   "division": "91"
+  },
+  {
+   "code": "91.30Y",
+   "label": "Conservation, restauration et autres activités de soutien pour la préservation du patrimoine culturel",
+   "division": "91"
+  },
+  {
+   "code": "91.41Y",
+   "label": "Activités de gestion de jardins botaniques et zoologiques",
+   "division": "91"
+  },
+  {
+   "code": "91.42Y",
+   "label": "Activités de gestion de réserves naturelles",
+   "division": "91"
+  },
+  {
+   "code": "92.00Y",
+   "label": "Activités de jeux d’argent et de paris",
+   "division": "92"
+  },
+  {
+   "code": "93.11Y",
+   "label": "Gestion d’installations sportives",
+   "division": "93"
+  },
+  {
+   "code": "93.12Y",
+   "label": "Activités des clubs de sports",
+   "division": "93"
+  },
+  {
+   "code": "93.13Y",
+   "label": "Activités des centres de fitness",
+   "division": "93"
+  },
+  {
+   "code": "93.19Y",
+   "label": "Autres activités sportives n.c.a.",
+   "division": "93"
+  },
+  {
+   "code": "93.21Y",
+   "label": "Activités des parcs d’attractions et parcs à thème",
+   "division": "93"
+  },
+  {
+   "code": "93.29Y",
+   "label": "Activités récréatives et de loisirs n.c.a.",
+   "division": "93"
+  },
+  {
+   "code": "94.11Y",
+   "label": "Activités des organisations patronales et des chambres représentatives",
+   "division": "94"
+  },
+  {
+   "code": "94.12Y",
+   "label": "Activités des organisations professionnelles",
+   "division": "94"
+  },
+  {
+   "code": "94.20Y",
+   "label": "Activités des syndicats de salariés",
+   "division": "94"
+  },
+  {
+   "code": "94.91Y",
+   "label": "Activités des organisations religieuses",
+   "division": "94"
+  },
+  {
+   "code": "94.92Y",
+   "label": "Activités des organisations politiques",
+   "division": "94"
+  },
+  {
+   "code": "94.99Y",
+   "label": "Activités des organisations associatives n.c.a.",
+   "division": "94"
+  },
+  {
+   "code": "95.10Y",
+   "label": "Réparation et entretien d’ordinateurs et d’équipements de communication",
+   "division": "95"
+  },
+  {
+   "code": "95.21Y",
+   "label": "Réparation et entretien de produits électroniques grand public",
+   "division": "95"
+  },
+  {
+   "code": "95.22Y",
+   "label": "Réparation et entretien d’appareils électroménagers et d’équipements pour la maison et le jardin",
+   "division": "95"
+  },
+  {
+   "code": "95.23Y",
+   "label": "Réparation et entretien de chaussures et d’articles en cuir",
+   "division": "95"
+  },
+  {
+   "code": "95.24Y",
+   "label": "Réparation et entretien de meubles et d’équipements du foyer",
+   "division": "95"
+  },
+  {
+   "code": "95.25Y",
+   "label": "Réparation et entretien d’articles d’horlogerie et de bijouterie",
+   "division": "95"
+  },
+  {
+   "code": "95.29G",
+   "label": "Réparation et entretien de cycles et autres engins de la mobilité douce",
+   "division": "95"
+  },
+  {
+   "code": "95.29H",
+   "label": "Réparation et entretien de tous les autres biens personnels ou domestiques n.c.a.",
+   "division": "95"
+  },
+  {
+   "code": "95.31G",
+   "label": "Réparation et entretien de véhicules automobiles légers (moins de 3,5 tonnes)",
+   "division": "95"
+  },
+  {
+   "code": "95.31H",
+   "label": "Réparation et entretien d'autres véhicules automobiles",
+   "division": "95"
+  },
+  {
+   "code": "95.32Y",
+   "label": "Réparation et entretien de motocycles",
+   "division": "95"
+  },
+  {
+   "code": "95.40Y",
+   "label": "Activités de service d’intermédiation pour la réparation et l’entretien d’ordinateurs, de biens personnels et domestiques et d’automobiles et motocycles",
+   "division": "95"
+  },
+  {
+   "code": "96.10G",
+   "label": "Blanchisserie-teinturerie de gros",
+   "division": "96"
+  },
+  {
+   "code": "96.10H",
+   "label": "Blanchisserie-teinturerie de détail",
+   "division": "96"
+  },
+  {
+   "code": "96.21G",
+   "label": "Coiffure et activités de barbier en salon",
+   "division": "96"
+  },
+  {
+   "code": "96.21H",
+   "label": "Coiffure et activités de barbier hors salon",
+   "division": "96"
+  },
+  {
+   "code": "96.22Y",
+   "label": "Soins de beauté et autres activités de traitement esthétique",
+   "division": "96"
+  },
+  {
+   "code": "96.23Y",
+   "label": "Activités de spa, de sauna et de bain de vapeur",
+   "division": "96"
+  },
+  {
+   "code": "96.30Y",
+   "label": "Services funéraires et activités connexes",
+   "division": "96"
+  },
+  {
+   "code": "96.40Y",
+   "label": "Activités de service d’intermédiation pour des services aux personnes",
+   "division": "96"
+  },
+  {
+   "code": "96.91Y",
+   "label": "Activités d’offre de services domestiques aux personnes",
+   "division": "96"
+  },
+  {
+   "code": "96.99G",
+   "label": "Services pour animaux de compagnie",
+   "division": "96"
+  },
+  {
+   "code": "96.99H",
+   "label": "Toutes les autres activités de service aux personnes n.c.a.",
+   "division": "96"
+  },
+  {
+   "code": "97.00Y",
+   "label": "Activités des ménages en tant qu’employeurs de personnel domestique",
+   "division": "97"
+  },
+  {
+   "code": "98.10Y",
+   "label": "Activités indifférenciées des ménages en tant que producteurs de biens pour usage propre",
+   "division": "98"
+  },
+  {
+   "code": "98.20Y",
+   "label": "Activités indifférenciées des ménages en tant que producteurs de services pour usage propre",
+   "division": "98"
+  },
+  {
+   "code": "99.00Y",
+   "label": "Activités des organisations et organismes extraterritoriaux",
+   "division": "99"
+  }
+ ]
+}
